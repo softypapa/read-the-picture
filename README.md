@@ -6,7 +6,7 @@ A five-minute classroom reading game. Choose Basic, Intermediate, Advanced or Po
 Select **Guess Mode** next to the level picker. Read the single description while the artwork is hidden, and have the class describe what they imagine. **Reveal picture** lets everyone compare their ideas with the painting. This mode has 20 straightforward scenes in its own shuffled deck and keeps its place when switching back to Match.
 
 ## Country Mode
-Choose **Country Mode** and show the class a real photograph. Ask which country it shows and what detail supports their guess. There are three choices. As in Match, wrong guesses are crossed out and the teacher can reveal the answer at any time. The reveal names the place and explains a visible clue. **Photo credit** links to the original and reuse license. The deck shuffles on opening without repeating a photo before the end of a run.
+Choose **Country Mode** and show the class a real photograph. Ask which country it shows and what detail supports their guess. There are three choices. As in Match, wrong guesses are crossed out and the teacher can reveal the answer at any time. The reveal names the place and explains a visible clue. **Photo credit** links to the original and reuse license. The 100-photo deck covers 11 countries and shuffles on opening, with no repeat before the end of a run.
 
 ## Run
 Open index.html from the extracted folder, or use the single-file offline edition. Hosted on an HTTPS origin, the app has no accounts, tracking, ads or server. The first online visit downloads the full collection in the background so it can be played offline after the download completes. On iPhone, use Safari's Add to Home Screen if you want an app icon.

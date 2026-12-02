@@ -348,5 +348,2155 @@
       "Thailand",
       "Cambodia"
     ]
+  },
+  {
+    "country": "Myanmar",
+    "place": "U Bein Bridge, Amarapura, near Mandalay",
+    "title": "U Bein Bridge Mandalay 4",
+    "photographer": "kallerna",
+    "filename": "country-mm-ubein.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:U_Bein_Bridge_Mandalay_4.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A long wooden footbridge on thin posts crosses shallow water beside a covered shelter. U Bein Bridge, Amarapura, near Mandalay, Myanmar.",
+    "clue": "The long line of wooden posts and the shelter are part of U Bein Bridge at Taungthaman Lake near Mandalay.",
+    "hard": true,
+    "credit": "U Bein Bridge Mandalay 4 · kallerna · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "012983bc96b3189e94d06cd0f38d837984e599ab7abd210fa9da9075be786290",
+    "distractors": [
+      "Indonesia",
+      "Bangladesh"
+    ],
+    "image": "art/country-mm-ubein.jpg",
+    "neutralAlt": "A long wooden footbridge on thin posts crosses shallow water beside a covered shelter."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Kyaiktiyo Pagoda (Golden Rock), Mon State",
+    "title": "Mount Kyaiktiyo (the Golden Rock) 14",
+    "photographer": "Go-Myanmar",
+    "filename": "country-mm-kyaiktiyo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Kyaiktiyo_(the_Golden_Rock)_14.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A small gilded spire sits on an enormous rounded gold rock at the edge of a terrace. Kyaiktiyo Pagoda (Golden Rock), Mon State, Myanmar.",
+    "clue": "The gold-covered boulder with a small stupa perched on top is Golden Rock, a pilgrimage site in Mon State.",
+    "hard": true,
+    "credit": "Mount Kyaiktiyo (the Golden Rock) 14 · Go-Myanmar · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      772
+    ],
+    "sha256": "94233b93f0d80a1384fa5a4366c7cf5b3f7f774eb8605de65e4b2660be993d94",
+    "distractors": [
+      "Indonesia",
+      "Sri Lanka"
+    ],
+    "image": "art/country-mm-kyaiktiyo.jpg",
+    "neutralAlt": "A small gilded spire sits on an enormous rounded gold rock at the edge of a terrace."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Inle Lake, Shan State",
+    "title": "20160805 - Inle Lake, Myanmar - 8453 DxO",
+    "photographer": "Jakub Hałun",
+    "filename": "country-mm-inle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20160805_-_Inle_Lake,_Myanmar_-_8453_DxO.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A fisherman stands in a narrow boat with a large conical fishing net. Inle Lake, Shan State, Myanmar.",
+    "clue": "The narrow boat and conical net are associated with the Intha fishing tradition on Inle Lake in Shan State.",
+    "hard": true,
+    "credit": "20160805 - Inle Lake, Myanmar - 8453 DxO · Jakub Hałun · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      848
+    ],
+    "sha256": "e4baed8688a669b5372321cd183a14dc3abb9222c14502acd728a6f4811ba5c8",
+    "distractors": [
+      "Vietnam",
+      "Bangladesh"
+    ],
+    "image": "art/country-mm-inle.jpg",
+    "neutralAlt": "A fisherman stands in a narrow boat with a large conical fishing net."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Kuthodaw Pagoda, Mandalay",
+    "title": "Kuthodaw alt view",
+    "photographer": "Wagaung at English Wikipedia",
+    "filename": "country-mm-kuthodaw.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuthodaw_alt_view.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "White shrine buildings stand along a walkway, with gilded spires above them. Kuthodaw Pagoda, Mandalay, Myanmar.",
+    "clue": "The small white shrines surrounding Kuthodaw Pagoda in Mandalay house stone pages of a Buddhist text.",
+    "hard": true,
+    "credit": "Kuthodaw alt view · Wagaung at English Wikipedia · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "d0dd7713373d350569a06025bee242d449bf7cd57350fcbe99624bbb82e37394",
+    "distractors": [
+      "Sri Lanka",
+      "Nepal"
+    ],
+    "image": "art/country-mm-kuthodaw.jpg",
+    "neutralAlt": "White shrine buildings stand along a walkway, with gilded spires above them."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Hsinbyume Pagoda, Mingun, Sagaing Region",
+    "title": "Mya Thein Tan Pagoda, Min Kun",
+    "photographer": "Heinz_Htetz",
+    "filename": "country-mm-hsinbyume.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mya_Thein_Tan_Pagoda,_Min_Kun.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A white tower rises above broad concentric terraces surrounded by trees. Hsinbyume Pagoda, Mingun, Sagaing Region, Myanmar.",
+    "clue": "The wavy white terraces circling a central tower identify the Hsinbyume Pagoda in Mingun.",
+    "hard": true,
+    "credit": "Mya Thein Tan Pagoda, Min Kun · Heinz_Htetz · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "acf7a51db88547b60017ce751c8fca3611d91fa4219a08f1c260eae26706c2d3",
+    "distractors": [
+      "Sri Lanka",
+      "Vietnam"
+    ],
+    "image": "art/country-mm-hsinbyume.jpg",
+    "neutralAlt": "A white tower rises above broad concentric terraces surrounded by trees."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Mandalay Palace, Mandalay",
+    "title": "Mandalay Palace moat 04",
+    "photographer": "Christophe95",
+    "filename": "country-mm-mandalay.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandalay_Palace_moat_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A red wall and tiered-roof tower stand on the far bank of a broad moat. Mandalay Palace, Mandalay, Myanmar.",
+    "clue": "The moat runs outside the red walls of Mandalay Palace. Look for the tower's stacked roof across the water.",
+    "hard": true,
+    "credit": "Mandalay Palace moat 04 · Christophe95 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "3e15ce0a38cb1a7c1b39fb9c29627db0963ca1a21b76023acab1b33c56d98ea7",
+    "distractors": [
+      "Nepal",
+      "Japan"
+    ],
+    "image": "art/country-mm-mandalay.jpg",
+    "neutralAlt": "A red wall and tiered-roof tower stand on the far bank of a broad moat."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Mingun Pahtodawgyi, Sagaing Region",
+    "title": "Mingun Pahtodawgyi from the southeast",
+    "photographer": "Movingsaletoday, Rich Torres, Burlingame, California, USA",
+    "filename": "country-mm-mingun.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mingun_Pahtodawgyi_from_the_southeast.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A massive square brick structure with deep cracks stands on a low brick platform. Mingun Pahtodawgyi, Sagaing Region, Myanmar.",
+    "clue": "The huge unfinished brick base is Mingun Pahtodawgyi, an unfinished stupa near the Ayeyarwady River.",
+    "hard": true,
+    "credit": "Mingun Pahtodawgyi from the southeast · Movingsaletoday, Rich Torres, Burlingame, California, USA · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      958
+    ],
+    "sha256": "71f0594946301b6dbcfe860569720557769147425c7f1ef0c8738643c51192b2",
+    "distractors": [
+      "Bangladesh",
+      "Mexico"
+    ],
+    "image": "art/country-mm-mingun.jpg",
+    "neutralAlt": "A massive square brick structure with deep cracks stands on a low brick platform."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Taung Kalat monastery near Mount Popa, Mandalay Region",
+    "title": "Popa Taung Kalat (10808711216)",
+    "photographer": "ReflectedSerendipity from United Kingdom",
+    "filename": "country-mm-popa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Popa_Taung_Kalat_(10808711216).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Small gilded buildings crown a sheer-sided rock plug above a green plain. Taung Kalat monastery near Mount Popa, Mandalay Region, Myanmar.",
+    "clue": "The shrine complex sits right on top of Taung Kalat, the rock outcrop near Mount Popa.",
+    "hard": true,
+    "credit": "Popa Taung Kalat (10808711216) · ReflectedSerendipity from United Kingdom · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      768
+    ],
+    "sha256": "1a9dee0b8759645bc2baf742c805e18dded5d73af12031b748d9506c1bc9a10d",
+    "distractors": [
+      "Sri Lanka",
+      "Indonesia"
+    ],
+    "image": "art/country-mm-popa.jpg",
+    "neutralAlt": "Small gilded buildings crown a sheer-sided rock plug above a green plain."
+  },
+  {
+    "country": "Nepal",
+    "place": "Pashupatinath Temple complex, Kathmandu",
+    "title": "Pashupatinath Temple-2020",
+    "photographer": "Bijay Chaurasia",
+    "filename": "country-np-pashupati.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pashupatinath_Temple-2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A cluster of shrines surrounds a central pagoda with a broad gilded roof. Pashupatinath Temple complex, Kathmandu, Nepal.",
+    "clue": "The gilt-roofed shrine at the heart of this complex is Pashupatinath Temple in Kathmandu.",
+    "hard": true,
+    "credit": "Pashupatinath Temple-2020 · Bijay Chaurasia · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "sha256": "02c319218fcc33e13e1b6897ca365e74a047b5e22bea1e22aebc818eddfb1bc7",
+    "distractors": [
+      "Indonesia",
+      "Japan"
+    ],
+    "image": "art/country-np-pashupati.jpg",
+    "neutralAlt": "A cluster of shrines surrounds a central pagoda with a broad gilded roof."
+  },
+  {
+    "country": "Nepal",
+    "place": "Patan Durbar Square, Lalitpur",
+    "title": "Patan Durbar Square-2644",
+    "photographer": "Bijay Chaurasia",
+    "filename": "country-np-patan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Patan_Durbar_Square-2644.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Several richly carved temples with stacked roofs line a public square. Patan Durbar Square, Lalitpur, Nepal.",
+    "clue": "This is Patan Durbar Square in Lalitpur. Notice the mix of stone towers and tiered wooden roofs.",
+    "hard": true,
+    "credit": "Patan Durbar Square-2644 · Bijay Chaurasia · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "b23d3d795626f8be10083560b284812f8ce26b577c9d07c2ac88dfde9cfa3363",
+    "distractors": [
+      "Myanmar",
+      "Japan"
+    ],
+    "image": "art/country-np-patan.jpg",
+    "neutralAlt": "Several richly carved temples with stacked roofs line a public square."
+  },
+  {
+    "country": "Nepal",
+    "place": "Nyatapola Temple, Bhaktapur",
+    "title": "Nepal - Bhaktapur Nyatapola temple",
+    "photographer": "Göran Höglund (Kartläsarn)",
+    "filename": "country-np-bhaktapur.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nepal_-_Bhaktapur_Nyatapola_temple.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A five-tiered pagoda stands at the top of a staircase flanked by sculptures. Nyatapola Temple, Bhaktapur, Nepal.",
+    "clue": "The five tiers and statues on the stairway identify Nyatapola Temple in Bhaktapur.",
+    "hard": true,
+    "credit": "Nepal - Bhaktapur Nyatapola temple · Göran Höglund (Kartläsarn) · Wikimedia Commons · Resized",
+    "dimensions": [
+      1206,
+      960
+    ],
+    "sha256": "8d5c0b597706ee35e0e3613794e2f6b4c1f65dc444692d942046ebc6e872ef78",
+    "distractors": [
+      "Japan",
+      "Myanmar"
+    ],
+    "image": "art/country-np-bhaktapur.jpg",
+    "neutralAlt": "A five-tiered pagoda stands at the top of a staircase flanked by sculptures."
+  },
+  {
+    "country": "Nepal",
+    "place": "Phewa Lake, Pokhara, Gandaki Province",
+    "title": "Phewa Lake in Pokhara (15715573565)",
+    "photographer": "Jean-Marie Hullot from France",
+    "filename": "country-np-phewa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Phewa_Lake_in_Pokhara_(15715573565).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A deep blue lake curves between green hills below a range of snow-covered mountains. Phewa Lake, Pokhara, Gandaki Province, Nepal.",
+    "clue": "Phewa Lake sits beside Pokhara. The snowy Annapurna range rises in the distance.",
+    "hard": true,
+    "credit": "Phewa Lake in Pokhara (15715573565) · Jean-Marie Hullot from France · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "11efb35a0b641194556a7d4debb35354013c768599df78190faf0580ca9b3c73",
+    "distractors": [
+      "Vietnam",
+      "Japan"
+    ],
+    "image": "art/country-np-phewa.jpg",
+    "neutralAlt": "A deep blue lake curves between green hills below a range of snow-covered mountains."
+  },
+  {
+    "country": "Nepal",
+    "place": "Annapurna massif, Gandaki Province",
+    "title": "Bos grunniens at Letdar on Annapurna Circuit",
+    "photographer": "travelwayoflife",
+    "filename": "country-np-annapurna.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bos_grunniens_at_Letdar_on_Annapurna_Circuit.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "A shaggy horned animal stands on a trail beneath a steep snow-striped mountain. Annapurna massif, Gandaki Province, Nepal.",
+    "clue": "The yak is on the Annapurna Circuit near Letdar, high in the Nepalese Himalaya.",
+    "hard": true,
+    "credit": "Bos grunniens at Letdar on Annapurna Circuit · travelwayoflife · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "324aad9f48eb4fd0fa46e9ca058f31da1ce9aa1cf9b6ac46cf2be7e7e93291cf",
+    "distractors": [
+      "Japan",
+      "Mongolia"
+    ],
+    "image": "art/country-np-annapurna.jpg",
+    "neutralAlt": "A shaggy horned animal stands on a trail beneath a steep snow-striped mountain."
+  },
+  {
+    "country": "Nepal",
+    "place": "Maya Devi Temple, Lumbini, Lumbini Province",
+    "title": "Lumbini Maya Devi Temple 1",
+    "photographer": "Rangan Datta Wiki",
+    "filename": "country-np-lumbini.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lumbini_Maya_Devi_Temple_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A white rectangular shrine and its roofline reflect in a pool. Maya Devi Temple, Lumbini, Lumbini Province, Nepal.",
+    "clue": "The simple white building beside the pool is the Maya Devi Temple at Lumbini, a Buddhist pilgrimage site.",
+    "hard": true,
+    "credit": "Lumbini Maya Devi Temple 1 · Rangan Datta Wiki · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      792
+    ],
+    "sha256": "5918c58d8c6737d863d1425c796577265ebc8eefea4aa167c241ebb942385b22",
+    "distractors": [
+      "Sri Lanka",
+      "Myanmar"
+    ],
+    "image": "art/country-np-lumbini.jpg",
+    "neutralAlt": "A white rectangular shrine and its roofline reflect in a pool."
+  },
+  {
+    "country": "Nepal",
+    "place": "Muktinath Temple, Mustang District",
+    "title": "Muktinath temple mustang",
+    "photographer": "Dinesh 2016",
+    "filename": "country-np-muktinath.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Muktinath_temple_mustang.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A small tiered temple and white walls stand against steep, rocky mountains. Muktinath Temple, Mustang District, Nepal.",
+    "clue": "This pagoda is Muktinath Temple, a pilgrimage site high in Nepal's Mustang District.",
+    "hard": true,
+    "credit": "Muktinath temple mustang · Dinesh 2016 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "f24dbdd47080b9a4f11b1ad5c543eee4b195fc4731bdb50def185fa5ca09b647",
+    "distractors": [
+      "Mongolia",
+      "Japan"
+    ],
+    "image": "art/country-np-muktinath.jpg",
+    "neutralAlt": "A small tiered temple and white walls stand against steep, rocky mountains."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Galle Lighthouse, Galle Fort, Southern Province",
+    "title": "Lighthouse Galle, Sri Lanka",
+    "photographer": "Samal Nadeeshan",
+    "filename": "country-lk-galle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lighthouse_Galle,_Sri_Lanka.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A white lighthouse rises behind palms on top of a coastal stone wall. Galle Lighthouse, Galle Fort, Southern Province, Sri Lanka.",
+    "clue": "The lighthouse and palms stand on the ramparts of Galle Fort on Sri Lanka's southern coast.",
+    "hard": true,
+    "credit": "Lighthouse Galle, Sri Lanka · Samal Nadeeshan · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "e9edbc6fdf2454ad4e61e2c4e336d6714e261fb717e0f2b60a4ceaf2bcb9e30d",
+    "distractors": [
+      "Vietnam",
+      "Japan"
+    ],
+    "image": "art/country-lk-galle.jpg",
+    "neutralAlt": "A white lighthouse rises behind palms on top of a coastal stone wall."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Gal Vihara, Polonnaruwa",
+    "title": "Gal Vihara Polonnaruwa 1",
+    "photographer": "Philip Nalangan",
+    "filename": "country-lk-polonnaruwa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gal_Vihara_Polonnaruwa_1.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "A vast reclining figure, with its head on a carved pillow, is cut into striped stone. Gal Vihara, Polonnaruwa, Sri Lanka.",
+    "clue": "The reclining Buddha is carved directly into the rock at Gal Vihara in Polonnaruwa.",
+    "hard": true,
+    "credit": "Gal Vihara Polonnaruwa 1 · Philip Nalangan · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      841
+    ],
+    "sha256": "27c9d33f26e1454389bf60af8c8e926b8b30fa13ddd740c8e4d0fb4ebd4e8ce3",
+    "distractors": [
+      "Indonesia",
+      "Myanmar"
+    ],
+    "image": "art/country-lk-polonnaruwa.jpg",
+    "neutralAlt": "A vast reclining figure, with its head on a carved pillow, is cut into striped stone."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Lalbagh Fort, Dhaka",
+    "title": "Diwan-i-Am and Tomb of Pari Bibi with Garden - North-western View - Lalbagh Fort Complex - Dhaka 2015-05-31 2732",
+    "photographer": "Biswarup Ganguly",
+    "filename": "country-bd-lalbagh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Diwan-i-Am_and_Tomb_of_Pari_Bibi_with_Garden_-_North-western_View_-_Lalbagh_Fort_Complex_-_Dhaka_2015-05-31_2732.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "A pale salmon-colored gate and domed buildings face a wide green lawn. Lalbagh Fort, Dhaka, Bangladesh.",
+    "clue": "These Mughal-era buildings stand within Lalbagh Fort in Dhaka. Look for the dark central dome.",
+    "hard": true,
+    "credit": "Diwan-i-Am and Tomb of Pari Bibi with Garden - North-western View - Lalbagh Fort Complex - Dhaka 2015-05-31 2732 · Biswarup Ganguly · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      851
+    ],
+    "sha256": "9c6768ab211b5837a705592700db8c33482d39c11e0ce04e7c48abb2a96b9b13",
+    "distractors": [
+      "Myanmar",
+      "Uzbekistan"
+    ],
+    "image": "art/country-bd-lalbagh.jpg",
+    "neutralAlt": "A pale salmon-colored gate and domed buildings face a wide green lawn."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Ahsan Manzil, Dhaka",
+    "title": "Ahsan Manjl Pink Palace Old Dhaka Bangladesh - panoramio",
+    "photographer": "Hiroki Ogawa",
+    "filename": "country-bd-ahsan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahsan_Manjl_Pink_Palace_Old_Dhaka_Bangladesh_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "A pink palace with a central dome and broad staircase stands behind a lawn. Ahsan Manzil, Dhaka, Bangladesh.",
+    "clue": "The long pink front and sweeping staircase belong to Ahsan Manzil, the former palace in Old Dhaka.",
+    "hard": true,
+    "credit": "Ahsan Manjl Pink Palace Old Dhaka Bangladesh - panoramio · Hiroki Ogawa · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "a93d88e5761dcd109498ab50a096106442c7e87a7e470b2f81328eced27f17bc",
+    "distractors": [
+      "Sri Lanka",
+      "Mexico"
+    ],
+    "image": "art/country-bd-ahsan.jpg",
+    "neutralAlt": "A pink palace with a central dome and broad staircase stands behind a lawn."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Sixty Dome Mosque, Bagerhat",
+    "title": "Shat Gombuj Mosque 0016",
+    "photographer": "Belayet (User:Bellayet)",
+    "filename": "country-bd-bagerhat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shat_Gombuj_Mosque_0016.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "An elongated brick mosque with rows of small domes stands on a grassy lawn. Sixty Dome Mosque, Bagerhat, Bangladesh.",
+    "clue": "The rows of little domes belong to the Sixty Dome Mosque, in the historic mosque city of Bagerhat.",
+    "hard": true,
+    "credit": "Shat Gombuj Mosque 0016 · Belayet (User:Bellayet) · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "425a4a1b0fee4bdcd02889ae60d83013d159a64c52f2eeae5c7e9288bc2b470e",
+    "distractors": [
+      "Uzbekistan",
+      "Indonesia"
+    ],
+    "image": "art/country-bd-bagerhat.jpg",
+    "neutralAlt": "An elongated brick mosque with rows of small domes stands on a grassy lawn."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Somapura Mahavihara, Paharpur, Naogaon District",
+    "title": "Aerial view of Somapura Mahavihara",
+    "photographer": "Md. Ahsanul Haque Nayem",
+    "filename": "country-bd-somapura.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Somapura_Mahavihara.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "From above, layered brick ruins form a cross-shaped pattern on a green field. Somapura Mahavihara, Paharpur, Naogaon District, Bangladesh.",
+    "clue": "The cross-shaped layout is the central shrine of Somapura Mahavihara, the monastery ruins at Paharpur.",
+    "hard": true,
+    "credit": "Aerial view of Somapura Mahavihara · Md. Ahsanul Haque Nayem · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      862
+    ],
+    "sha256": "ec2138ca06a21d0769a376b53e8e02714a85a976d823f72b3ee2a27dd1cee4c1",
+    "distractors": [
+      "Indonesia",
+      "Myanmar"
+    ],
+    "image": "art/country-bd-somapura.jpg",
+    "neutralAlt": "From above, layered brick ruins form a cross-shaped pattern on a green field."
+  },
+  {
+    "country": "Nepal",
+    "place": "Chitwan National Park, southern Nepal",
+    "title": "Chitwan national park Rhinos",
+    "photographer": "Padamsunuwar16",
+    "filename": "country-np-chitwan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chitwan_national_park_Rhinos.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A large one-horned rhinoceros grazes among tall green plants. Chitwan National Park, southern Nepal, Nepal.",
+    "clue": "The single horn and thick skin folds identify a greater one-horned rhino. This one was photographed in Nepal's Chitwan National Park.",
+    "hard": true,
+    "credit": "Chitwan national park Rhinos · Padamsunuwar16 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      716
+    ],
+    "sha256": "cc89810a0a0125233f97d1942a3b7900390119eed49c092d1af24efa7246c439",
+    "distractors": [
+      "Nigeria",
+      "Sri Lanka"
+    ],
+    "image": "art/country-np-chitwan.jpg",
+    "neutralAlt": "A large one-horned rhinoceros grazes among tall green plants."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Ruwanwelisaya, Anuradhapura",
+    "title": "Ruwanwelisaya Stupa Anuradhapura 2017-10-15 (34)",
+    "photographer": "Z thomas",
+    "filename": "country-lk-ruwan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_Stupa_Anuradhapura_2017-10-15_(34).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A row of dark elephant sculptures stands in front of a long white wall. Ruwanwelisaya, Anuradhapura, Sri Lanka.",
+    "clue": "These elephant sculptures line a wall at Ruwanwelisaya Stupa in the ancient city of Anuradhapura.",
+    "hard": true,
+    "credit": "Ruwanwelisaya Stupa Anuradhapura 2017-10-15 (34) · Z thomas · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "e7b8e5e94c6bf13fafebea5beac56924d78413c9a5890f9f540a266b489a1574",
+    "distractors": [
+      "Myanmar",
+      "Nepal"
+    ],
+    "image": "art/country-lk-ruwan.jpg",
+    "neutralAlt": "A row of dark elephant sculptures stands in front of a long white wall."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Aukana Buddha, Anuradhapura District",
+    "title": "Avukana Buddha Statue 08",
+    "photographer": "Cherubino",
+    "filename": "country-lk-aukana.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Avukana_Buddha_Statue_08.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A tall standing figure is carved into rock at the end of a path lined by low walls. Aukana Buddha, Anuradhapura District, Sri Lanka.",
+    "clue": "The Buddha carved from the rock face is the Aukana Buddha, in Sri Lanka's Anuradhapura District.",
+    "hard": true,
+    "credit": "Avukana Buddha Statue 08 · Cherubino · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "f15e060080489cb5525071479a6e91d0e706423db87c8ded33762eda1237962e",
+    "distractors": [
+      "Myanmar",
+      "Indonesia"
+    ],
+    "image": "art/country-lk-aukana.jpg",
+    "neutralAlt": "A tall standing figure is carved into rock at the end of a path lined by low walls."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Cox's Bazar, southeastern Bangladesh",
+    "title": "Sea Beach View",
+    "photographer": "Fahimabrar420",
+    "filename": "country-bd-coxs.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_Beach_View.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Fishing boats with high curved ends sit in a row on a sandy beach. Cox's Bazar, southeastern Bangladesh, Bangladesh.",
+    "clue": "These curved wooden boats are on the Bay of Bengal shore at Cox's Bazar, in southeastern Bangladesh.",
+    "hard": true,
+    "credit": "Sea Beach View · Fahimabrar420 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "f1aadea46fd051099a21a52c2d411531cbba9a124d90aee9b3444653247c60cc",
+    "distractors": [
+      "Sri Lanka",
+      "Vietnam"
+    ],
+    "image": "art/country-bd-coxs.jpg",
+    "neutralAlt": "Fishing boats with high curved ends sit in a row on a sandy beach."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Dambulla Cave Temple, Matale District",
+    "title": "20160125 Sri Lanka 3851 Dambulla sRGB (25675664281)",
+    "photographer": "Dan Lundberg",
+    "filename": "country-lk-dambulla.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20160125_Sri_Lanka_3851_Dambulla_sRGB_(25675664281).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "A row of gilded figures stands beneath a painted cave ceiling beside a larger seated figure. Dambulla Cave Temple, Matale District, Sri Lanka.",
+    "clue": "The painted rock ceiling and rows of Buddha statues are inside one of the Dambulla cave temples.",
+    "hard": true,
+    "credit": "20160125 Sri Lanka 3851 Dambulla sRGB (25675664281) · Dan Lundberg · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "ba7e60bc8572f50a1174bcbdf81acf84e5e7b0e54c86e2b6de1af07a70043551",
+    "distractors": [
+      "Myanmar",
+      "Nepal"
+    ],
+    "image": "art/country-lk-dambulla.jpg",
+    "neutralAlt": "A row of gilded figures stands beneath a painted cave ceiling beside a larger seated figure."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Temple of the Sacred Tooth Relic, Kandy",
+    "title": "The Temple of Tooth relic in Kandy, Sri Lanka 3",
+    "photographer": "Rashod Korala",
+    "filename": "country-lk-tooth.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Tooth_relic_in_Kandy,_Sri_Lanka_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A path leads through a lawn to a white-walled complex with a many-sided tower and a tiled roof. Temple of the Sacred Tooth Relic, Kandy, Sri Lanka.",
+    "clue": "The many-sided building with the red roof is part of the Temple of the Sacred Tooth Relic in Kandy.",
+    "hard": true,
+    "credit": "The Temple of Tooth relic in Kandy, Sri Lanka 3 · Rashod Korala · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "d1197ff0ff2070371d7d932a48a1f34f59e76e62ecf2dce4a1d4f144146ce722",
+    "distractors": [
+      "Nepal",
+      "Myanmar"
+    ],
+    "image": "art/country-lk-tooth.jpg",
+    "neutralAlt": "A path leads through a lawn to a white-walled complex with a many-sided tower and a tiled roof."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Adam's Peak (Sri Pada), central highlands",
+    "title": "Adam's Peak - February 2020 (4)",
+    "photographer": "Rehman Abubakr",
+    "filename": "country-lk-adam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Adam%27s_Peak_-_February_2020_(4).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A steep green mountain with a compact summit rises above the surrounding treetops. Adam's Peak (Sri Pada), central highlands, Sri Lanka.",
+    "clue": "The distinctive peak is Sri Pada, also called Adam's Peak, a pilgrimage mountain in Sri Lanka's central highlands.",
+    "hard": true,
+    "credit": "Adam's Peak - February 2020 (4) · Rehman Abubakr · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "a38ce707a94f61939207810a2446e92de1961cd97a9d2e3d5e059330d371aa1a",
+    "distractors": [
+      "Japan",
+      "Indonesia"
+    ],
+    "image": "art/country-lk-adam.jpg",
+    "neutralAlt": "A steep green mountain with a compact summit rises above the surrounding treetops."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "World's End, Horton Plains National Park",
+    "title": "Worlds end in horton plains in sri lanka",
+    "photographer": "Pamuditha2000",
+    "filename": "country-lk-horton.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Worlds_end_in_horton_plains_in_sri_lanka.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A sheer reddish cliff drops into a forested valley beneath low cloud. World's End, Horton Plains National Park, Sri Lanka.",
+    "clue": "This steep drop is World’s End, an escarpment on the Horton Plains plateau in Sri Lanka.",
+    "hard": true,
+    "credit": "Worlds end in horton plains in sri lanka · Pamuditha2000 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "5b832b579847b498d66b09c6fcc800d67cc110d455471d7874ce8f740afafaa9",
+    "distractors": [
+      "Nepal",
+      "Mongolia"
+    ],
+    "image": "art/country-lk-horton.jpg",
+    "neutralAlt": "A sheer reddish cliff drops into a forested valley beneath low cloud."
+  },
+  {
+    "country": "Nigeria",
+    "place": "National Mosque, Abuja",
+    "title": "Grand Mosque Abuja (3329159414)",
+    "photographer": "Jeff Attaway",
+    "filename": "country-nigeria-abuja-mosque.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Mosque_Abuja_(3329159414).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A gold-roofed mosque with four slender minarets rises above the city trees. National Mosque, Abuja, Nigeria.",
+    "clue": "The gold dome and four slim minarets belong to the National Mosque in Abuja.",
+    "hard": true,
+    "credit": "Grand Mosque Abuja (3329159414) · Jeff Attaway · Wikimedia Commons · Resized",
+    "distractors": [
+      "Senegal",
+      "Bangladesh"
+    ],
+    "dimensions": [
+      1196,
+      548
+    ],
+    "sha256": "e54ea975884d8d2c48d7a978a634d004ad7282395c8ddc305b1fcc5e51ea9c10",
+    "image": "art/country-nigeria-abuja-mosque.jpg",
+    "neutralAlt": "A gold-roofed mosque with four slender minarets rises above the city trees."
+  },
+  {
+    "country": "Nigeria",
+    "place": "Olumo Rock, Abeokuta, Ogun State",
+    "title": "New Olumo Rock, Abeokuta",
+    "photographer": "'Yemi King",
+    "filename": "country-nigeria-olumo-rock.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Olumo_Rock,_Abeokuta.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A tall concrete lift tower stands beside stacked gray boulders and trees. Olumo Rock, Abeokuta, Ogun State, Nigeria.",
+    "clue": "The towers and walkways climb the granite boulders of Olumo Rock, in Abeokuta.",
+    "hard": true,
+    "credit": "New Olumo Rock, Abeokuta · 'Yemi King · Wikimedia Commons · Resized",
+    "distractors": [
+      "Ghana",
+      "Sri Lanka"
+    ],
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "be3609ac955c5b16b669b128abd8ff8c665fa67e7e10440bd464cfbac6f8ff7a",
+    "image": "art/country-nigeria-olumo-rock.jpg",
+    "neutralAlt": "A tall concrete lift tower stands beside stacked gray boulders and trees."
+  },
+  {
+    "country": "Nigeria",
+    "place": "Historic Kano city walls, Kano",
+    "title": "Ancient Walls of Kano Emirate 05",
+    "photographer": "Anasskoko",
+    "filename": "country-nigeria-kano-walls.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancient_Walls_of_Kano_Emirate_05.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A lane passes through a gap between tall, uneven earthen walls. Historic Kano city walls, Kano, Nigeria.",
+    "clue": "These thick earthen walls are part of the old city defenses of Kano.",
+    "hard": true,
+    "credit": "Ancient Walls of Kano Emirate 05 · Anasskoko · Wikimedia Commons · Resized",
+    "distractors": [
+      "Mali",
+      "Morocco"
+    ],
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "714c097fd75d2340c71d8b4910cd59611ba29b749f301c759846b94c3bb92a01",
+    "image": "art/country-nigeria-kano-walls.jpg",
+    "neutralAlt": "A lane passes through a gap between tall, uneven earthen walls."
+  },
+  {
+    "country": "Nigeria",
+    "place": "Kajuru Castle, Kaduna State",
+    "title": "Kajuru Castle",
+    "photographer": "Bela Becker",
+    "filename": "country-nigeria-kajuru-castle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kajuru_Castle.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A stone castle with square towers sits on rocks above a green valley. Kajuru Castle, Kaduna State, Nigeria.",
+    "clue": "The towers make this look European, but Kajuru Castle is on a rocky hill in Kaduna State.",
+    "hard": true,
+    "credit": "Kajuru Castle · Bela Becker · Wikimedia Commons · Resized",
+    "distractors": [
+      "Germany",
+      "Romania"
+    ],
+    "dimensions": [
+      1019,
+      672
+    ],
+    "sha256": "e652092496fa224a642d7c7fa2ffae0055b38756f716a3b2384cf6e50a96964b",
+    "image": "art/country-nigeria-kajuru-castle.jpg",
+    "neutralAlt": "A stone castle with square towers sits on rocks above a green valley."
+  },
+  {
+    "country": "Nigeria",
+    "place": "Idanre Hills, Ondo State",
+    "title": "Idanre hills",
+    "photographer": "The_AyeniPaul",
+    "filename": "country-nigeria-idanre-hills.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Idanre_hills.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A town sits in a green valley between steep rounded rock hills. Idanre Hills, Ondo State, Nigeria.",
+    "clue": "The tall rounded slopes around this town are the Idanre Hills, in Ondo State.",
+    "hard": true,
+    "credit": "Idanre hills · The_AyeniPaul · Wikimedia Commons · Resized",
+    "distractors": [
+      "Ghana",
+      "Cameroon"
+    ],
+    "dimensions": [
+      1072,
+      712
+    ],
+    "sha256": "5ffce1434d9d4ba0822c0a3aa6b0230bc357a98956cd1ff442c9ff7bddb0bfcf",
+    "image": "art/country-nigeria-idanre-hills.jpg",
+    "neutralAlt": "A town sits in a green valley between steep rounded rock hills."
+  },
+  {
+    "country": "Nigeria",
+    "place": "Third Mainland Bridge, Lagos Lagoon",
+    "title": "Third Mainland Bridge",
+    "photographer": "Zouzou Wizman",
+    "filename": "country-nigeria-third-mainland-bridge.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Third_Mainland_Bridge.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A narrow boat crosses the water in front of a concrete bridge. Third Mainland Bridge, Lagos Lagoon, Nigeria.",
+    "clue": "The long concrete bridge is the Third Mainland Bridge in Lagos. The boat is on Lagos Lagoon.",
+    "hard": true,
+    "credit": "Third Mainland Bridge · Zouzou Wizman · Wikimedia Commons · Resized",
+    "distractors": [
+      "Ghana",
+      "Bangladesh"
+    ],
+    "dimensions": [
+      1280,
+      397
+    ],
+    "sha256": "0e5e14ac48cfbc2607560bf5f3537bda5f85835c13ddf49631c9f3e0b1fe93b9",
+    "image": "art/country-nigeria-third-mainland-bridge.jpg",
+    "neutralAlt": "A narrow boat crosses the water in front of a concrete bridge."
+  },
+  {
+    "country": "Nigeria",
+    "place": "Wikki Warm Spring, Yankari Game Reserve, Bauchi State",
+    "title": "Wikki Warm Spring Spring in Yankari Game Reserve 02",
+    "photographer": "Kambai Akau",
+    "filename": "country-nigeria-wikki-spring.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikki_Warm_Spring_Spring_in_Yankari_Game_Reserve_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Clear turquoise water lies beside a curved stone edge below trees. Wikki Warm Spring, Yankari Game Reserve, Bauchi State, Nigeria.",
+    "clue": "The turquoise pool is Wikki Warm Spring, a natural spring in Yankari Game Reserve.",
+    "hard": true,
+    "credit": "Wikki Warm Spring Spring in Yankari Game Reserve 02 · Kambai Akau · Wikimedia Commons · Resized",
+    "distractors": [
+      "Kenya",
+      "Sri Lanka"
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "240803fe7ca7701fdf8d614bd10249d40f2baeda322818cd729c756fb004206b",
+    "image": "art/country-nigeria-wikki-spring.jpg",
+    "neutralAlt": "Clear turquoise water lies beside a curved stone edge below trees."
+  },
+  {
+    "country": "Uzbekistan",
+    "place": "Shah-i-Zinda, Samarkand",
+    "title": "Shohi-Zinda majmuasi (Shah-i-Zinda, Шахи-Зинда)",
+    "photographer": "Petar Milošević",
+    "filename": "country-uzbekistan-shah-i-zinda.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shohi-Zinda_majmuasi_(Shah-i-Zinda,_%D0%A8%D0%B0%D1%85%D0%B8-%D0%97%D0%B8%D0%BD%D0%B4%D0%B0).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A row of tan buildings has tall blue patterned entrances. A rounded dome rises behind the nearest one. Shah-i-Zinda, Samarkand, Uzbekistan.",
+    "clue": "These blue-tiled entrances lead to the mausoleums of Shah-i-Zinda in Samarkand.",
+    "hard": true,
+    "credit": "Shohi-Zinda majmuasi (Shah-i-Zinda, Шахи-Зинда) · Petar Milošević · Wikimedia Commons · Resized",
+    "distractors": [
+      "Iran",
+      "Kazakhstan"
+    ],
+    "dimensions": [
+      1092,
+      900
+    ],
+    "sha256": "c05c2f71d643a0f0d0e9621f230e1cc07add1f018af9b9b3dfb5d3bce8c04370",
+    "image": "art/country-uzbekistan-shah-i-zinda.jpg",
+    "neutralAlt": "A row of tan buildings has tall blue patterned entrances. A rounded dome rises behind the nearest one."
+  },
+  {
+    "country": "Uzbekistan",
+    "place": "Chorsu Bazaar, Tashkent",
+    "title": "Chorsu Bazaar in Tashkent",
+    "photographer": "Adam Harangozó",
+    "filename": "country-uzbekistan-chorsu-bazaar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chorsu_Bazaar_in_Tashkent.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A large circular building has a turquoise patterned dome and a row of white arches. Chorsu Bazaar, Tashkent, Uzbekistan.",
+    "clue": "This domed building houses Chorsu Bazaar in Tashkent. Look for the ring of white arches.",
+    "hard": true,
+    "credit": "Chorsu Bazaar in Tashkent · Adam Harangozó · Wikimedia Commons · Resized",
+    "distractors": [
+      "Kazakhstan",
+      "Azerbaijan"
+    ],
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "bc569199988f79678bf04504d3ac9655060107df796253f7767de16f1dfd810f",
+    "image": "art/country-uzbekistan-chorsu-bazaar.jpg",
+    "neutralAlt": "A large circular building has a turquoise patterned dome and a row of white arches."
+  },
+  {
+    "country": "Uzbekistan",
+    "place": "Bibi-Khanym Mosque, Samarkand",
+    "title": "Bibi-Khanym Mosque, Samarkand",
+    "photographer": "Bgag",
+    "filename": "country-uzbekistan-bibi-khanym.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bibi-Khanym_Mosque,_Samarkand.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "A large turquoise dome and patterned walls overlook a sunny stone courtyard. Bibi-Khanym Mosque, Samarkand, Uzbekistan.",
+    "clue": "This courtyard and tiled dome are part of the Bibi-Khanym Mosque in Samarkand.",
+    "hard": true,
+    "credit": "Bibi-Khanym Mosque, Samarkand · Bgag · Wikimedia Commons · Resized",
+    "distractors": [
+      "Iran",
+      "Turkmenistan"
+    ],
+    "dimensions": [
+      1280,
+      702
+    ],
+    "sha256": "0657f34b2a55e00103da0a234a61bde57869f39ec630e853d3a499eeed1bb945",
+    "image": "art/country-uzbekistan-bibi-khanym.jpg",
+    "neutralAlt": "A large turquoise dome and patterned walls overlook a sunny stone courtyard."
+  },
+  {
+    "country": "Uzbekistan",
+    "place": "Kosmonavtlar metro station, Tashkent",
+    "title": "Kosmonaut 6, Metrostation Kosmonavtlar in Taschkent",
+    "photographer": "Schokifaktor",
+    "filename": "country-uzbekistan-kosmonavtlar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kosmonaut_6,_Metrostation_Kosmonavtlar_in_Taschkent.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A circular portrait of a person in a space helmet hangs on a blue tiled subway wall. Kosmonavtlar metro station, Tashkent, Uzbekistan.",
+    "clue": "The space-themed portrait is at Kosmonavtlar, a metro station in Tashkent.",
+    "hard": true,
+    "credit": "Kosmonaut 6, Metrostation Kosmonavtlar in Taschkent · Schokifaktor · Wikimedia Commons · Resized",
+    "distractors": [
+      "Russia",
+      "Kazakhstan"
+    ],
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "daf6f0f6381da192ef670bf69cf32c3c8922f89364f38f552588da0541b33bfd",
+    "image": "art/country-uzbekistan-kosmonavtlar.jpg",
+    "neutralAlt": "A circular portrait of a person in a space helmet hangs on a blue tiled subway wall."
+  },
+  {
+    "country": "Uzbekistan",
+    "place": "Former Aral Sea shore near Moynaq, Karakalpakstan",
+    "title": "Moynaq, Aral Sea (6226807306)",
+    "photographer": "Arian Zwegers",
+    "filename": "country-uzbekistan-moynaq.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moynaq,_Aral_Sea_(6226807306).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Two rusty boats sit on pale sand far from the water. Former Aral Sea shore near Moynaq, Karakalpakstan, Uzbekistan.",
+    "clue": "These fishing boats sit on the former bed of the Aral Sea at Moynaq. The lake once reached this town.",
+    "hard": true,
+    "credit": "Moynaq, Aral Sea (6226807306) · Arian Zwegers · Wikimedia Commons · Resized",
+    "distractors": [
+      "Kazakhstan",
+      "Mongolia"
+    ],
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "ac3963c7d893f1365997932e018222977be3b75ffe46bdd5dddf024b704f81e8",
+    "image": "art/country-uzbekistan-moynaq.jpg",
+    "neutralAlt": "Two rusty boats sit on pale sand far from the water."
+  },
+  {
+    "country": "Uzbekistan",
+    "place": "Gur-e Amir, Samarkand",
+    "title": "Gur-e Amir 01",
+    "photographer": "Bgag",
+    "filename": "country-uzbekistan-gur-e-amir.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gur-e_Amir_01.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "A large ribbed blue dome stands between round towers behind a courtyard. Gur-e Amir, Samarkand, Uzbekistan.",
+    "clue": "The ribbed blue dome covers Gur-e Amir, the mausoleum of Timur in Samarkand.",
+    "hard": true,
+    "credit": "Gur-e Amir 01 · Bgag · Wikimedia Commons · Resized",
+    "distractors": [
+      "Iran",
+      "Afghanistan"
+    ],
+    "dimensions": [
+      1280,
+      736
+    ],
+    "sha256": "d8af3c2420b4f8ea7751b932c346cec267e97133dca7f3df9fa247bf646d6cf8",
+    "image": "art/country-uzbekistan-gur-e-amir.jpg",
+    "neutralAlt": "A large ribbed blue dome stands between round towers behind a courtyard."
+  },
+  {
+    "country": "Uzbekistan",
+    "place": "Chor Minor, Bukhara",
+    "title": "Chor Minor, Bukhara",
+    "photographer": "Bernard Gagnon",
+    "filename": "country-uzbekistan-chor-minor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chor_Minor,_Bukhara.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Four short towers with turquoise tops frame the pointed doorway of a small brick building. Chor Minor, Bukhara, Uzbekistan.",
+    "clue": "The four blue-topped towers are the clue: Chor Minor, in Bukhara, means four minarets.",
+    "hard": true,
+    "credit": "Chor Minor, Bukhara · Bernard Gagnon · Wikimedia Commons · Resized",
+    "distractors": [
+      "Iran",
+      "Turkmenistan"
+    ],
+    "dimensions": [
+      1280,
+      882
+    ],
+    "sha256": "99e2cb3c8d21a98dc8cf32f9d1aa9779d7202164fb45c9069932cf3f48ccae26",
+    "image": "art/country-uzbekistan-chor-minor.jpg",
+    "neutralAlt": "Four short towers with turquoise tops frame the pointed doorway of a small brick building."
+  },
+  {
+    "country": "Indonesia",
+    "place": "National Monument (Monas), Merdeka Square, Jakarta",
+    "title": "Monumen Nasional, Jakarta, Indonesia",
+    "photographer": "Ramayoni",
+    "filename": "country-indonesia-monas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monumen_Nasional,_Jakarta,_Indonesia.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A tall white monument stands in the middle of a leafy city square. National Monument (Monas), Merdeka Square, Jakarta, Indonesia.",
+    "clue": "This white tower is Monas, the National Monument at the center of Merdeka Square in Jakarta.",
+    "hard": false,
+    "credit": "Monumen Nasional, Jakarta, Indonesia · Ramayoni · Wikimedia Commons · Resized",
+    "distractors": [
+      "Vietnam",
+      "Japan"
+    ],
+    "dimensions": [
+      1280,
+      724
+    ],
+    "sha256": "e6ec8cbc61ad90e6de24e998ccfad97386613c25b866b4edcbb128ed74e51f3d",
+    "image": "art/country-indonesia-monas.jpg",
+    "neutralAlt": "A tall white monument stands in the middle of a leafy city square."
+  },
+  {
+    "country": "Indonesia",
+    "place": "Mount Bromo and the Tengger caldera, East Java",
+    "title": "Mount Bromo at sunrise, showing its volcanoes and Mount Semeru (background)",
+    "photographer": "Thomas Hirsch (Ravn)",
+    "filename": "country-indonesia-mount-bromo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Bromo_at_sunrise,_showing_its_volcanoes_and_Mount_Semeru_(background).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Volcanoes rise above a low layer of fog. A white plume comes from a crater. Mount Bromo and the Tengger caldera, East Java, Indonesia.",
+    "clue": "The steaming crater is Mount Bromo in East Java, with Mount Semeru in the distance.",
+    "hard": true,
+    "credit": "Mount Bromo at sunrise, showing its volcanoes and Mount Semeru (background) · Thomas Hirsch (Ravn) · Wikimedia Commons · Resized",
+    "distractors": [
+      "Japan",
+      "Philippines"
+    ],
+    "dimensions": [
+      1280,
+      679
+    ],
+    "sha256": "40be50774fd5db0b3e1bdb0d6c56ecb35fe7e6d8332d3eaad77d1c1e02a41dbb",
+    "image": "art/country-indonesia-mount-bromo.jpg",
+    "neutralAlt": "Volcanoes rise above a low layer of fog. A white plume comes from a crater."
+  },
+  {
+    "country": "Indonesia",
+    "place": "Prambanan temple complex, near Yogyakarta",
+    "title": "Yogyakarta Indonesia Prambanan-temple-complex-02",
+    "photographer": "CEphoto, Uwe Aranas",
+    "filename": "country-indonesia-prambanan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yogyakarta_Indonesia_Prambanan-temple-complex-02.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A row of tall pointed stone temples rises beyond green grass and low ruins. Prambanan temple complex, near Yogyakarta, Indonesia.",
+    "clue": "The tall pointed towers belong to the Hindu temple complex of Prambanan, near Yogyakarta.",
+    "hard": false,
+    "credit": "Yogyakarta Indonesia Prambanan-temple-complex-02 · CEphoto, Uwe Aranas · Wikimedia Commons · Resized",
+    "distractors": [
+      "Cambodia",
+      "Thailand"
+    ],
+    "dimensions": [
+      1280,
+      597
+    ],
+    "sha256": "9b41775be1475b9035b2accb1a83cfc011e4067fcb8c08a22415f53a74b77ce5",
+    "image": "art/country-indonesia-prambanan.jpg",
+    "neutralAlt": "A row of tall pointed stone temples rises beyond green grass and low ruins."
+  },
+  {
+    "country": "Indonesia",
+    "place": "Kete Kesu, North Toraja Regency, South Sulawesi",
+    "title": "Tana Toraja, Kete Kesu, tongkonan (6823189476)",
+    "photographer": "Arian Zwegers",
+    "filename": "country-indonesia-kete-kesu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tana_Toraja,_Kete_Kesu,_tongkonan_(6823189476).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A wooden house on posts has a long roof that rises sharply at both ends. Kete Kesu, North Toraja Regency, South Sulawesi, Indonesia.",
+    "clue": "These are tongkonan, traditional Toraja houses with tall, curved roofs, in Kete Kesu in South Sulawesi.",
+    "hard": true,
+    "credit": "Tana Toraja, Kete Kesu, tongkonan (6823189476) · Arian Zwegers · Wikimedia Commons · Resized",
+    "distractors": [
+      "Vietnam",
+      "Japan"
+    ],
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "58139950048be398aa88988f1e66bb83107cb438547fe0ed66b0a8ab3b9197f6",
+    "image": "art/country-indonesia-kete-kesu.jpg",
+    "neutralAlt": "A wooden house on posts has a long roof that rises sharply at both ends."
+  },
+  {
+    "country": "Indonesia",
+    "place": "Tanah Lot, Tabanan Regency, Bali",
+    "title": "Tanah Lot, Bali, Indonesia, 20220827 1015 1179",
+    "photographer": "Jakub Hałun",
+    "filename": "country-indonesia-tanah-lot.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tanah_Lot,_Bali,_Indonesia,_20220827_1015_1179.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Waves break beside a low dark rock topped with trees and small buildings. Tanah Lot, Tabanan Regency, Bali, Indonesia.",
+    "clue": "Tanah Lot is a seaside temple in Bali. Its buildings sit on a rocky outcrop reached at low tide.",
+    "hard": true,
+    "credit": "Tanah Lot, Bali, Indonesia, 20220827 1015 1179 · Jakub Hałun · Wikimedia Commons · Resized",
+    "distractors": [
+      "Sri Lanka",
+      "Japan"
+    ],
+    "dimensions": [
+      1280,
+      855
+    ],
+    "sha256": "390aee50ebc3f700be093d3e21fa344b4d5d947f6d13117500952822659012bc",
+    "image": "art/country-indonesia-tanah-lot.jpg",
+    "neutralAlt": "Waves break beside a low dark rock topped with trees and small buildings."
+  },
+  {
+    "country": "Indonesia",
+    "place": "Lok Baintan floating market, South Kalimantan",
+    "title": "Jukung Pasar Terapung",
+    "photographer": "Muhammad Haris",
+    "filename": "country-indonesia-lok-baintan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jukung_Pasar_Terapung.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "From above, small wooden boats crowd together with baskets of vegetables and fruit. Lok Baintan floating market, South Kalimantan, Indonesia.",
+    "clue": "The narrow jukung boats carrying produce belong to Lok Baintan floating market in South Kalimantan.",
+    "hard": true,
+    "credit": "Jukung Pasar Terapung · Muhammad Haris · Wikimedia Commons · Resized",
+    "distractors": [
+      "Vietnam",
+      "Bangladesh"
+    ],
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "c0d97e12d6a593e1171e34904e08b13e77c50374bab8ea9799feeed331904744",
+    "image": "art/country-indonesia-lok-baintan.jpg",
+    "neutralAlt": "From above, small wooden boats crowd together with baskets of vegetables and fruit."
+  },
+  {
+    "country": "Indonesia",
+    "place": "Kelingking Beach, Nusa Penida, Bali",
+    "title": "Wonderfull Nusa Penida",
+    "photographer": "Dini Rosyadah Tridya",
+    "filename": "country-indonesia-kelingking.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wonderfull_Nusa_Penida.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A steep green headland reaches over a strip of white sand and blue water. Kelingking Beach, Nusa Penida, Bali, Indonesia.",
+    "clue": "The headland shaped like a dinosaur’s head overlooks Kelingking Beach on Nusa Penida.",
+    "hard": true,
+    "credit": "Wonderfull Nusa Penida · Dini Rosyadah Tridya · Wikimedia Commons · Resized",
+    "distractors": [
+      "Philippines",
+      "Sri Lanka"
+    ],
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "d6766b2a99851cc137d67f730b08afd0c20f304dc4dcd6c041d82c9a2d8b8293",
+    "image": "art/country-indonesia-kelingking.jpg",
+    "neutralAlt": "A steep green headland reaches over a strip of white sand and blue water."
+  },
+  {
+    "country": "Indonesia",
+    "place": "Tumpak Sewu waterfall, East Java",
+    "title": "Tumpak sewu",
+    "photographer": "HarfiBimantara",
+    "filename": "country-indonesia-tumpak-sewu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tumpak_sewu.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Many slender waterfalls fall side by side into a green bowl-shaped valley. Tumpak Sewu waterfall, East Java, Indonesia.",
+    "clue": "The curtain of falls is Tumpak Sewu in East Java. The streams spill over a broad curved cliff.",
+    "hard": true,
+    "credit": "Tumpak sewu · HarfiBimantara · Wikimedia Commons · Resized",
+    "distractors": [
+      "Vietnam",
+      "Sri Lanka"
+    ],
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "68a9dac6d1ce50cacf13de0a213821a1380c77a2a82768c537e934647dc4bcc2",
+    "image": "art/country-indonesia-tumpak-sewu.jpg",
+    "neutralAlt": "Many slender waterfalls fall side by side into a green bowl-shaped valley."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Japanese Covered Bridge (Chùa Cầu), Hội An",
+    "title": "Hội An, Chùa Cầu, 2020-01 CN-02",
+    "photographer": "Steffen Schmitz",
+    "filename": "country-vietnam-hoi-an-covered-bridge.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-02.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A dark wooden covered bridge crosses a still canal between yellow buildings. Japanese Covered Bridge (Chùa Cầu), Hội An, Vietnam.",
+    "clue": "Although it is called the Japanese Covered Bridge, this landmark crosses a canal in Hội An.",
+    "hard": true,
+    "credit": "Hội An, Chùa Cầu, 2020-01 CN-02 · Steffen Schmitz · Wikimedia Commons · Resized",
+    "distractors": [
+      "Japan",
+      "China"
+    ],
+    "dimensions": [
+      1266,
+      900
+    ],
+    "sha256": "77252a96ff46217fd1b80afaf8a76b1258b4acd1804d68a926d700f47a493c03",
+    "image": "art/country-vietnam-hoi-an-covered-bridge.jpg",
+    "neutralAlt": "A dark wooden covered bridge crosses a still canal between yellow buildings."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Sơn Đoòng Cave, Phong Nha–Kẻ Bàng National Park",
+    "title": "Son Doong Cave DB (1)",
+    "photographer": "Dave Bunnell",
+    "filename": "country-vietnam-son-doong.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(1).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Tall pale rock columns rise from a stone floor inside a vast cave chamber. Sơn Đoòng Cave, Phong Nha–Kẻ Bàng National Park, Vietnam.",
+    "clue": "The tall formations grow inside Sơn Đoòng Cave, in Phong Nha–Kẻ Bàng National Park.",
+    "hard": true,
+    "credit": "Son Doong Cave DB (1) · Dave Bunnell · Wikimedia Commons · Resized",
+    "distractors": [
+      "Malaysia",
+      "Thailand"
+    ],
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "d5f466362f41347ab10da8dde4333d343117295e9f46521dd0fc548e017e6f54",
+    "image": "art/country-vietnam-son-doong.jpg",
+    "neutralAlt": "Tall pale rock columns rise from a stone floor inside a vast cave chamber."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Turtle Tower, Hoàn Kiếm Lake, Hanoi",
+    "title": "Hanoi - Turtle Tower (Tháp Rùa), Hoàn Kiếm Lake",
+    "photographer": "P. Hughes",
+    "filename": "country-vietnam-turtle-tower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanoi_-_Turtle_Tower_(Th%C3%A1p_R%C3%B9a),_Ho%C3%A0n_Ki%E1%BA%BFm_Lake.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "A small gray tower with three levels stands on an island in a city lake. Turtle Tower, Hoàn Kiếm Lake, Hanoi, Vietnam.",
+    "clue": "The little stone tower is Turtle Tower, on an island in Hoàn Kiếm Lake in Hanoi.",
+    "hard": true,
+    "credit": "Hanoi - Turtle Tower (Tháp Rùa), Hoàn Kiếm Lake · P. Hughes · Wikimedia Commons · Resized",
+    "distractors": [
+      "China",
+      "Thailand"
+    ],
+    "dimensions": [
+      1280,
+      861
+    ],
+    "sha256": "f2e60f651645295c128e6317049ef481941e677396a1cc10057b63d7fe2571cd",
+    "image": "art/country-vietnam-turtle-tower.jpg",
+    "neutralAlt": "A small gray tower with three levels stands on an island in a city lake."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Mỹ Sơn Sanctuary, Quảng Nam Province",
+    "title": "My Son Sanctuary Vietnam 02",
+    "photographer": "Philip Nalangan",
+    "filename": "country-vietnam-my-son.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:My_Son_Sanctuary_Vietnam_02.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Weathered dark-red brick towers stand among low ruins and green hills. Mỹ Sơn Sanctuary, Quảng Nam Province, Vietnam.",
+    "clue": "These brick towers are part of the Mỹ Sơn sanctuary, built by the Cham people.",
+    "hard": true,
+    "credit": "My Son Sanctuary Vietnam 02 · Philip Nalangan · Wikimedia Commons · Resized",
+    "distractors": [
+      "Cambodia",
+      "Indonesia"
+    ],
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "bb142a548ce0010be85d8fc46f69577bb934222e12589ebd33cfb20d794af447",
+    "image": "art/country-vietnam-my-son.jpg",
+    "neutralAlt": "Weathered dark-red brick towers stand among low ruins and green hills."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Meridian Gate (Ngọ Môn), Imperial City of Huế",
+    "title": "Meridian Gate, Hue (I)",
+    "photographer": "Supanut Arunoprayote",
+    "filename": "country-vietnam-hue-meridian-gate.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Meridian_Gate,_Hue_(I).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "A straight walkway leads to a broad stone gate topped with layered yellow roofs. Meridian Gate (Ngọ Môn), Imperial City of Huế, Vietnam.",
+    "clue": "The yellow roofs crown the Meridian Gate of the former Imperial City in Huế.",
+    "hard": true,
+    "credit": "Meridian Gate, Hue (I) · Supanut Arunoprayote · Wikimedia Commons · Resized",
+    "distractors": [
+      "China",
+      "Japan"
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "44887fae01a0909efaec6614c683eef96097107692af73a4bf313d4cff31fdbd",
+    "image": "art/country-vietnam-hue-meridian-gate.jpg",
+    "neutralAlt": "A straight walkway leads to a broad stone gate topped with layered yellow roofs."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Lim Mông Valley, Mù Cang Chải",
+    "title": "Tandem paragliding over golden rice terraces, Lim Mong, Mu Cang Chai",
+    "photographer": "Mebayluon Paragliding",
+    "filename": "country-vietnam-mu-cang-chai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tandem_paragliding_over_golden_rice_terraces,_Lim_Mong,_Mu_Cang_Chai.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A red paraglider floats over green and gold rice terraces that curve along a hillside. Lim Mông Valley, Mù Cang Chải, Vietnam.",
+    "clue": "Those tightly curving terraces cover hillsides in the Lim Mông Valley, near Mù Cang Chải.",
+    "hard": true,
+    "credit": "Tandem paragliding over golden rice terraces, Lim Mong, Mu Cang Chai · Mebayluon Paragliding · Wikimedia Commons · Resized",
+    "distractors": [
+      "Indonesia",
+      "Philippines"
+    ],
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "a1042f25dd68dc9a5031b717990e99ab864d1c22d7cc1b14acba75cb9406ba93",
+    "image": "art/country-vietnam-mu-cang-chai.jpg",
+    "neutralAlt": "A red paraglider floats over green and gold rice terraces that curve along a hillside."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Central Post Office, Ho Chi Minh City",
+    "title": "Ho Chi Minh City, Central Post Office, 2020-01 CN-01",
+    "photographer": "Steffen Schmitz",
+    "filename": "country-vietnam-saigon-post-office.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Central_Post_Office,_2020-01_CN-01.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A pale yellow building has arched windows and a large clock over the entrance. Central Post Office, Ho Chi Minh City, Vietnam.",
+    "clue": "This yellow building with green trim is the Central Post Office in Ho Chi Minh City.",
+    "hard": true,
+    "credit": "Ho Chi Minh City, Central Post Office, 2020-01 CN-01 · Steffen Schmitz · Wikimedia Commons · Resized",
+    "distractors": [
+      "Cambodia",
+      "France"
+    ],
+    "dimensions": [
+      948,
+      900
+    ],
+    "sha256": "c84c55108604c3751b003a62ca1c1c0965fc9fa7e36ae9ffdf4da1a516cb0e3f",
+    "image": "art/country-vietnam-saigon-post-office.jpg",
+    "neutralAlt": "A pale yellow building has arched windows and a large clock over the entrance."
+  },
+  {
+    "country": "Japan",
+    "place": "Itsukushima Shrine, Miyajima",
+    "title": "Itsukushima Gate",
+    "photographer": "JordyMeow",
+    "filename": "country-japan-itsukushima.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Itsukushima_Gate.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A large red gate on posts stands in shallow water. Itsukushima Shrine, Miyajima, Japan.",
+    "clue": "The red gate standing offshore marks Itsukushima Shrine on Miyajima.",
+    "hard": false,
+    "credit": "Itsukushima Gate · JordyMeow · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      854
+    ],
+    "sha256": "dd7cc71044c626ce9f4164f0e95b8c3bfe9804a6239e3951d0d162c784d96c25",
+    "distractors": [
+      "China",
+      "South Korea"
+    ],
+    "image": "art/country-japan-itsukushima.jpg",
+    "neutralAlt": "A large red gate on posts stands in shallow water."
+  },
+  {
+    "country": "Japan",
+    "place": "Himeji Castle, Himeji",
+    "title": "Himeji castle (3811490178)",
+    "photographer": "Andrea Schaffer from Sydney, Australia",
+    "filename": "country-japan-himeji.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himeji_castle_(3811490178).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "The white walls and dark roofs of a multi-story castle rise into a blue sky. Himeji Castle, Himeji, Japan.",
+    "clue": "The main keep of Himeji Castle has tiered roofs and white plaster walls.",
+    "hard": false,
+    "credit": "Himeji castle (3811490178) · Andrea Schaffer from Sydney, Australia · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "b5802aed0cb885cf45a4648b32350dca56b495f2b35e251219c2fab3cb9967f3",
+    "distractors": [
+      "China",
+      "South Korea"
+    ],
+    "image": "art/country-japan-himeji.jpg",
+    "neutralAlt": "The white walls and dark roofs of a multi-story castle rise into a blue sky."
+  },
+  {
+    "country": "Japan",
+    "place": "Fushimi Inari Taisha, Kyoto",
+    "title": "Torii tunnel - several paths wind around the mountain behind the main shrine, completely enclosed in torii. (4160065243)",
+    "photographer": "KimonBerlin",
+    "filename": "country-japan-inari.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Torii_tunnel_-_several_paths_wind_around_the_mountain_behind_the_main_shrine,_completely_enclosed_in_torii._(4160065243).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Rows of closely spaced red gates form a narrow tunnel. Fushimi Inari Taisha, Kyoto, Japan.",
+    "clue": "This path through tightly spaced red torii gates is at Fushimi Inari Taisha.",
+    "hard": false,
+    "credit": "Torii tunnel - several paths wind around the mountain behind the main shrine, completely enclosed in torii. (4160065243) · KimonBerlin · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "8b3449c5ae10d7e433fa223282626ff06238176aeb3f3134bfb092383f7cc0fc",
+    "distractors": [
+      "China",
+      "Taiwan"
+    ],
+    "image": "art/country-japan-inari.jpg",
+    "neutralAlt": "Rows of closely spaced red gates form a narrow tunnel."
+  },
+  {
+    "country": "Japan",
+    "place": "Kinkaku-ji, Kyoto",
+    "title": "Kinkakuji (Golden Pavilion), Kyoto, Japan - 34036736784",
+    "photographer": "Ray in Manila",
+    "filename": "country-japan-kinkaku.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kinkakuji_(Golden_Pavilion),_Kyoto,_Japan_-_34036736784.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A gold pavilion stands beside a pond with trees behind it. Kinkaku-ji, Kyoto, Japan.",
+    "clue": "The gold-clad pavilion reflecting in a pond is Kinkaku-ji.",
+    "hard": false,
+    "credit": "Kinkakuji (Golden Pavilion), Kyoto, Japan - 34036736784 · Ray in Manila · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "e983ecacb76d2bdf93959a747e28762512c9f566c9a688fe6cede0add715f522",
+    "distractors": [
+      "China",
+      "South Korea"
+    ],
+    "image": "art/country-japan-kinkaku.jpg",
+    "neutralAlt": "A gold pavilion stands beside a pond with trees behind it."
+  },
+  {
+    "country": "Japan",
+    "place": "Ogimachi, Shirakawa-go",
+    "title": "Panorama Shirakawa-go",
+    "photographer": "Wicki",
+    "filename": "country-japan-shirakawa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_Shirakawa-go.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "A village of steep-roofed houses sits among fields and hills. Ogimachi, Shirakawa-go, Japan.",
+    "clue": "These steep thatched roofs are a signature of the houses in Shirakawa-go.",
+    "hard": false,
+    "credit": "Panorama Shirakawa-go · Wicki · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "53250dff9147c8ead21f26e0d12bc80a741a25b88d9a9a9ecc9c6d63c2cf60d8",
+    "distractors": [
+      "Switzerland",
+      "South Korea"
+    ],
+    "image": "art/country-japan-shirakawa.jpg",
+    "neutralAlt": "A village of steep-roofed houses sits among fields and hills."
+  },
+  {
+    "country": "Japan",
+    "place": "Nara Park, Nara",
+    "title": "A deer at Nara Park, Japan",
+    "photographer": "User:uniquex",
+    "filename": "country-japan-nara.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_deer_at_Nara_Park,_Japan.jpeg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A small deer reaches toward a piece of food held in someone’s hand. Nara Park, Nara, Japan.",
+    "clue": "Free-roaming deer are a familiar sight in Nara Park.",
+    "hard": false,
+    "credit": "A deer at Nara Park, Japan · User:uniquex · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      850
+    ],
+    "sha256": "c654632be9fe33a29c6a99e4c16ba667103b45add7dde636857ef4b8f8c54bd3",
+    "distractors": [
+      "South Korea",
+      "Taiwan"
+    ],
+    "image": "art/country-japan-nara.jpg",
+    "neutralAlt": "A small deer reaches toward a piece of food held in someone’s hand."
+  },
+  {
+    "country": "Japan",
+    "place": "Shibuya Crossing, Tokyo",
+    "title": "Shibuya Crossing in the afternoon 1",
+    "photographer": "Douglas P. Perkins",
+    "filename": "country-japan-shibuya.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_in_the_afternoon_1.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": "Pedestrians cross a wide junction between tall buildings and signs. Shibuya Crossing, Tokyo, Japan.",
+    "clue": "The busy junction beneath these tall advertising signs is Tokyo’s Shibuya Crossing.",
+    "hard": false,
+    "credit": "Shibuya Crossing in the afternoon 1 · Douglas P. Perkins · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "fb57567db2cbb2d5ab78b89e62c24aad917c90fb440ad62197b9e8ce31f16e96",
+    "distractors": [
+      "South Korea",
+      "Taiwan"
+    ],
+    "image": "art/country-japan-shibuya.jpg",
+    "neutralAlt": "Pedestrians cross a wide junction between tall buildings and signs."
+  },
+  {
+    "country": "Japan",
+    "place": "Tottori Sand Dunes, Tottori",
+    "title": "Tottori Sand Dunes",
+    "photographer": "Drivephotographer",
+    "filename": "country-japan-tottori.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tottori_Sand_Dunes.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A strip of pale sand stretches between green plants and blue water. Tottori Sand Dunes, Tottori, Japan.",
+    "clue": "The dunes along the coast here are the Tottori Sand Dunes.",
+    "hard": false,
+    "credit": "Tottori Sand Dunes · Drivephotographer · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "107540015b603b42173369e906b299899548daa7acefb93917a0e65f038632bb",
+    "distractors": [
+      "Australia",
+      "Morocco"
+    ],
+    "image": "art/country-japan-tottori.jpg",
+    "neutralAlt": "A strip of pale sand stretches between green plants and blue water."
+  },
+  {
+    "country": "Japan",
+    "place": "Takachiho Gorge, Miyazaki",
+    "title": "秋色の高千穂峡 (Autumn Colored Takachiho Gorge) 24 Nov, 2012 - panoramio",
+    "photographer": "Hiroaki Kaneko",
+    "filename": "country-japan-takachiho.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%A7%8B%E8%89%B2%E3%81%AE%E9%AB%98%E5%8D%83%E7%A9%82%E5%B3%A1_(Autumn_Colored_Takachiho_Gorge)_24_Nov,_2012_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A waterfall drops beside a narrow channel between dark rock walls. Takachiho Gorge, Miyazaki, Japan.",
+    "clue": "The narrow gorge and waterfall are at Takachiho in Miyazaki.",
+    "hard": false,
+    "credit": "秋色の高千穂峡 (Autumn Colored Takachiho Gorge) 24 Nov, 2012 - panoramio · Hiroaki Kaneko · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "c524d41ecaba64d626740a6c55f3bc618ece33ac19f9f0eb98468b5b25e08858",
+    "distractors": [
+      "Vietnam",
+      "Taiwan"
+    ],
+    "image": "art/country-japan-takachiho.jpg",
+    "neutralAlt": "A waterfall drops beside a narrow channel between dark rock walls."
+  },
+  {
+    "country": "Japan",
+    "place": "Matsumoto Castle, Matsumoto",
+    "title": "Matsumoto Castle06bs4592",
+    "photographer": "663highland",
+    "filename": "country-japan-matsumoto.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle06bs4592.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": "A dark multi-tiered castle stands across still water. Matsumoto Castle, Matsumoto, Japan.",
+    "clue": "The black keep beside the moat is Matsumoto Castle.",
+    "hard": false,
+    "credit": "Matsumoto Castle06bs4592 · 663highland · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      852
+    ],
+    "sha256": "e50a2ce467d0cb3c9263106547bebe249a731e2efc449d357404c2a6587b29b0",
+    "distractors": [
+      "China",
+      "South Korea"
+    ],
+    "image": "art/country-japan-matsumoto.jpg",
+    "neutralAlt": "A dark multi-tiered castle stands across still water."
+  },
+  {
+    "country": "Mongolia",
+    "place": "Erdene Zuu Monastery, Kharkhorin",
+    "title": "Złota Stupa w klasztorze Erdene Dzuu 02",
+    "photographer": "Marcin Konsek",
+    "filename": "country-mongolia-erdene.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Z%C5%82ota_Stupa_w_klasztorze_Erdene_Dzuu_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "White Buddhist monuments with gold trim rise under a deep blue sky. Erdene Zuu Monastery, Kharkhorin, Mongolia.",
+    "clue": "These white, gold-trimmed stupas belong to Erdene Zuu Monastery at Kharkhorin.",
+    "hard": false,
+    "credit": "Złota Stupa w klasztorze Erdene Dzuu 02 · Marcin Konsek · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "cd098b66ba6477e8c31d31f4a06b1e4e1134ec74432e3beadd80761ab54db143",
+    "distractors": [
+      "Bhutan",
+      "Nepal"
+    ],
+    "image": "art/country-mongolia-erdene.jpg",
+    "neutralAlt": "White Buddhist monuments with gold trim rise under a deep blue sky."
+  },
+  {
+    "country": "Mongolia",
+    "place": "Turtle Rock, Gorkhi-Terelj National Park",
+    "title": "Turtle Rock Mongolia",
+    "photographer": "Vidor",
+    "filename": "country-mongolia-terelj.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turtle_Rock_Mongolia.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "A rounded rock formation resembles a giant turtle. Turtle Rock, Gorkhi-Terelj National Park, Mongolia.",
+    "clue": "This boulder shaped like a turtle is in Gorkhi-Terelj National Park.",
+    "hard": false,
+    "credit": "Turtle Rock Mongolia · Vidor · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "a90ebdc690fd263808baaf6eea1fb844df731e10839b759cfffa868329fbf529",
+    "distractors": [
+      "Kazakhstan",
+      "Kyrgyzstan"
+    ],
+    "image": "art/country-mongolia-terelj.jpg",
+    "neutralAlt": "A rounded rock formation resembles a giant turtle."
+  },
+  {
+    "country": "Mongolia",
+    "place": "Genghis Khan Statue Complex, Tsonjin Boldog",
+    "title": "Chinggis Khaan statue Complex",
+    "photographer": "Zazaa Mongolia",
+    "filename": "country-mongolia-tsonjin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinggis_Khaan_statue_Complex.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "A giant silver horse and rider tower above a building. Genghis Khan Statue Complex, Tsonjin Boldog, Mongolia.",
+    "clue": "This giant metal figure on horseback is part of the Genghis Khan Statue Complex at Tsonjin Boldog.",
+    "hard": false,
+    "credit": "Chinggis Khaan statue Complex · Zazaa Mongolia · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      850
+    ],
+    "sha256": "52d1110be301ea38ace14bb0a7b02053dc9d9a1d213f9549a6cae9019d36ac52",
+    "distractors": [
+      "Kazakhstan",
+      "China"
+    ],
+    "image": "art/country-mongolia-tsonjin.jpg",
+    "neutralAlt": "A giant silver horse and rider tower above a building."
+  },
+  {
+    "country": "Mongolia",
+    "place": "Flaming Cliffs, Bayanzag",
+    "title": "Bayanzag 10",
+    "photographer": "Bernard Gagnon",
+    "filename": "country-mongolia-bayanzag.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bayanzag_10.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Reddish cliffs and gullies rise above a dry plain. Flaming Cliffs, Bayanzag, Mongolia.",
+    "clue": "The orange-red sandstone cliffs are the Flaming Cliffs of Bayanzag.",
+    "hard": false,
+    "credit": "Bayanzag 10 · Bernard Gagnon · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "888e23c35fa761e70d153041b8959b366083ee77e876f32f9990a1258542dca6",
+    "distractors": [
+      "United States",
+      "China"
+    ],
+    "image": "art/country-mongolia-bayanzag.jpg",
+    "neutralAlt": "Reddish cliffs and gullies rise above a dry plain."
+  },
+  {
+    "country": "Mongolia",
+    "place": "Gandantegchinlen Monastery, Ulaanbaatar",
+    "title": "GandanTemple",
+    "photographer": "Yaan",
+    "filename": "country-mongolia-gandan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:GandanTemple.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "A temple with a low golden roof stands across a paved courtyard. Gandantegchinlen Monastery, Ulaanbaatar, Mongolia.",
+    "clue": "This temple complex is Gandantegchinlen Monastery in Ulaanbaatar.",
+    "hard": false,
+    "credit": "GandanTemple · Yaan · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "1261c65261f297226d8f297ffdfd3812279dba1ce4b9a7439f00f1f2a83b32dc",
+    "distractors": [
+      "Nepal",
+      "Bhutan"
+    ],
+    "image": "art/country-mongolia-gandan.jpg",
+    "neutralAlt": "A temple with a low golden roof stands across a paved courtyard."
+  },
+  {
+    "country": "Mongolia",
+    "place": "Sukhbaatar Square, Ulaanbaatar",
+    "title": "Pink lily at Sukhbaatar square Mongolia(2)",
+    "photographer": "Ts. Yesui",
+    "filename": "country-mongolia-sukhbaatar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pink_lily_at_Sukhbaatar_square_Mongolia(2).jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Colorful flowers line a broad civic square in front of a building with columns. Sukhbaatar Square, Ulaanbaatar, Mongolia.",
+    "clue": "This open plaza in front of the Government Palace is Sukhbaatar Square.",
+    "hard": false,
+    "credit": "Pink lily at Sukhbaatar square Mongolia(2) · Ts. Yesui · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "b51f8e0c84012bb5dfa80cc07409619977d663e4882d51c0c758ba6f88a6a37b",
+    "distractors": [
+      "Kazakhstan",
+      "Kyrgyzstan"
+    ],
+    "image": "art/country-mongolia-sukhbaatar.jpg",
+    "neutralAlt": "Colorful flowers line a broad civic square in front of a building with columns."
+  },
+  {
+    "country": "Mongolia",
+    "place": "Orkhon Valley, central Mongolia",
+    "title": "Eco ger camp (25156806537)",
+    "photographer": "Sergio Tittarini from Shanghai, China",
+    "filename": "country-mongolia-orkhon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eco_ger_camp_(25156806537).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A round white tent with a brightly framed doorway stands in open grassland. Orkhon Valley, central Mongolia, Mongolia.",
+    "clue": "This round white tent, called a ger, is in the Orkhon Valley.",
+    "hard": false,
+    "credit": "Eco ger camp (25156806537) · Sergio Tittarini from Shanghai, China · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      856
+    ],
+    "sha256": "e094de212cfab4edb697c61face2daac9adead22ee1649077f7f55a25e84e55e",
+    "distractors": [
+      "Kazakhstan",
+      "Kyrgyzstan"
+    ],
+    "image": "art/country-mongolia-orkhon.jpg",
+    "neutralAlt": "A round white tent with a brightly framed doorway stands in open grassland."
+  },
+  {
+    "country": "Mongolia",
+    "place": "Khorgo Volcano, Arkhangai",
+    "title": "Pano Horgoo volcano-2010 - panoramio",
+    "photographer": "Alex Ang",
+    "filename": "country-mongolia-khorgo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pano_Horgoo_volcano-2010_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A rocky volcanic crater is surrounded by hills. Khorgo Volcano, Arkhangai, Mongolia.",
+    "clue": "The volcanic crater belongs to Khorgo in central Mongolia.",
+    "hard": false,
+    "credit": "Pano Horgoo volcano-2010 - panoramio · Alex Ang · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      588
+    ],
+    "sha256": "7f05bf44b0d6b4fa95936324043d3f6e70f430519d5162448792257fd5be7284",
+    "distractors": [
+      "Iceland",
+      "Kazakhstan"
+    ],
+    "image": "art/country-mongolia-khorgo.jpg",
+    "neutralAlt": "A rocky volcanic crater is surrounded by hills."
+  },
+  {
+    "country": "Mongolia",
+    "place": "Lake Khövsgöl, Khövsgöl",
+    "title": "Lake Khövsgöl",
+    "photographer": "Виктор Пинчук",
+    "filename": "country-mongolia-khuvsgul.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Kh%C3%B6vsg%C3%B6l.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Blue water winds around a grassy point beneath distant hills. Lake Khövsgöl, Khövsgöl, Mongolia.",
+    "clue": "This mountain lake is Lake Khövsgöl in northern Mongolia.",
+    "hard": false,
+    "credit": "Lake Khövsgöl · Виктор Пинчук · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      854
+    ],
+    "sha256": "8dfb1c0ba9f453b8a4d1f548e92eea6e24e9769a723501e74869d48e50951030",
+    "distractors": [
+      "Russia",
+      "Kyrgyzstan"
+    ],
+    "image": "art/country-mongolia-khuvsgul.jpg",
+    "neutralAlt": "Blue water winds around a grassy point beneath distant hills."
+  },
+  {
+    "country": "Mexico",
+    "place": "Pyramid of the Sun, Teotihuacán",
+    "title": "Teotihuacan Sun Front",
+    "photographer": "Malkowo",
+    "filename": "country-mexico-teotihuacan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Sun_Front.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "A broad stepped pyramid rises behind a bare open foreground. Pyramid of the Sun, Teotihuacán, Mexico.",
+    "clue": "This stepped pyramid is the Pyramid of the Sun at Teotihuacán.",
+    "hard": false,
+    "credit": "Teotihuacan Sun Front · Malkowo · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      959
+    ],
+    "sha256": "44256b64ba8ea420e56fa50fb769e59e344ef7479a8c02dd93af2d723253c3b9",
+    "distractors": [
+      "Guatemala",
+      "Belize"
+    ],
+    "image": "art/country-mexico-teotihuacan.jpg",
+    "neutralAlt": "A broad stepped pyramid rises behind a bare open foreground."
+  },
+  {
+    "country": "Mexico",
+    "place": "Palacio de Bellas Artes, Mexico City",
+    "title": "Palacio de Bellas Artes",
+    "photographer": "Jacob Shaw",
+    "filename": "country-mexico-palacio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palacio_de_Bellas_Artes.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "A broad stone facade is filled with arches beneath a winged sculpture. Palacio de Bellas Artes, Mexico City, Mexico.",
+    "clue": "The winged sculpture above the main arch crowns the front facade of the Palacio de Bellas Artes.",
+    "hard": false,
+    "credit": "Palacio de Bellas Artes · Jacob Shaw · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      819
+    ],
+    "sha256": "9b76c7704011a9ce7ca7e2b746a17a662c135d8c44063cf7c6c0788ffb90816f",
+    "distractors": [
+      "Argentina",
+      "Spain"
+    ],
+    "image": "art/country-mexico-palacio.jpg",
+    "neutralAlt": "A broad stone facade is filled with arches beneath a winged sculpture."
+  },
+  {
+    "country": "Mexico",
+    "place": "Guanajuato, Guanajuato",
+    "title": "Panorama Guanajuato Atardecer",
+    "photographer": "Oescalona",
+    "filename": "country-mexico-guanajuato.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_Guanajuato_Atardecer.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Brightly colored buildings cover a valley and its slopes. Guanajuato, Guanajuato, Mexico.",
+    "clue": "These tightly packed hillside buildings are in Guanajuato.",
+    "hard": false,
+    "credit": "Panorama Guanajuato Atardecer · Oescalona · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      751
+    ],
+    "sha256": "941cf47c46e40e8e4bd18b8ebfa5dcb6dfb87211408d58ac3be60533bb510311",
+    "distractors": [
+      "Colombia",
+      "Guatemala"
+    ],
+    "image": "art/country-mexico-guanajuato.jpg",
+    "neutralAlt": "Brightly colored buildings cover a valley and its slopes."
+  },
+  {
+    "country": "Mexico",
+    "place": "Temple of the Inscriptions, Palenque",
+    "title": "Palenque temple 1",
+    "photographer": "Jan Harenburg",
+    "filename": "country-mexico-palenque.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palenque_temple_1.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "A stepped stone pyramid rises against a green hillside. Temple of the Inscriptions, Palenque, Mexico.",
+    "clue": "The temple above the staircase is the Temple of the Inscriptions at Palenque.",
+    "hard": false,
+    "credit": "Palenque temple 1 · Jan Harenburg · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "ca6b20dc3c0a1e10e076e1e7ab8beba7e42fa86fd0421304fc629475efa7efb5",
+    "distractors": [
+      "Guatemala",
+      "Honduras"
+    ],
+    "image": "art/country-mexico-palenque.jpg",
+    "neutralAlt": "A stepped stone pyramid rises against a green hillside."
+  },
+  {
+    "country": "Mexico",
+    "place": "Tulum, Quintana Roo",
+    "title": "Tulum - God of the Winds Temple 03",
+    "photographer": "Martin Falbisoner",
+    "filename": "country-mexico-tulum.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tulum_-_God_of_the_Winds_Temple_03.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Stone ruins stand on a rise above bright turquoise water. Tulum, Quintana Roo, Mexico.",
+    "clue": "This archaeological site on the Caribbean coast is Tulum.",
+    "hard": false,
+    "credit": "Tulum - God of the Winds Temple 03 · Martin Falbisoner · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      721
+    ],
+    "sha256": "37a26ead0b428dc189eb5b8c7aad7ab090c15d0aefb62bc11e3c49918c537bf0",
+    "distractors": [
+      "Belize",
+      "Honduras"
+    ],
+    "image": "art/country-mexico-tulum.jpg",
+    "neutralAlt": "Stone ruins stand on a rise above bright turquoise water."
+  },
+  {
+    "country": "Mexico",
+    "place": "Monte Albán, Oaxaca",
+    "title": "Gran Plaza Monte Albán",
+    "photographer": "DavidConFran",
+    "filename": "country-mexico-montealban.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gran_Plaza_Monte_Alb%C3%A1n.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Low stone platforms surround a wide open hilltop plaza. Monte Albán, Oaxaca, Mexico.",
+    "clue": "This broad hilltop plaza is part of Monte Albán near Oaxaca.",
+    "hard": false,
+    "credit": "Gran Plaza Monte Albán · DavidConFran · Wikimedia Commons · Resized",
+    "dimensions": [
+      960,
+      640
+    ],
+    "sha256": "fe41c71578bf65e6c91900a37f94494727cd0214e769b89da59a095de2e75a23",
+    "distractors": [
+      "Guatemala",
+      "Peru"
+    ],
+    "image": "art/country-mexico-montealban.jpg",
+    "neutralAlt": "Low stone platforms surround a wide open hilltop plaza."
+  },
+  {
+    "country": "Mexico",
+    "place": "Sumidero Canyon, Chiapas",
+    "title": "Sumidero Canyon, Chiapas",
+    "photographer": "Sgroey",
+    "filename": "country-mexico-sumidero.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sumidero_Canyon,_Chiapas.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A river passes between towering rock walls covered with green plants. Sumidero Canyon, Chiapas, Mexico.",
+    "clue": "The high walls enclosing this stretch of river are in Sumidero Canyon.",
+    "hard": false,
+    "credit": "Sumidero Canyon, Chiapas · Sgroey · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      590
+    ],
+    "sha256": "e45f61c13541933ff1f4795fd80adf586eafae13f0d2b25db39bfc9175eb01a3",
+    "distractors": [
+      "Guatemala",
+      "Peru"
+    ],
+    "image": "art/country-mexico-sumidero.jpg",
+    "neutralAlt": "A river passes between towering rock walls covered with green plants."
+  },
+  {
+    "country": "Mexico",
+    "place": "Church of Santo Domingo de Guzmán, Oaxaca",
+    "title": "OAXACA EX CONVENTO SANTO DOMINGO",
+    "photographer": "Asen Ranguelov",
+    "filename": "country-mexico-oaxaca.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:OAXACA_EX_CONVENTO_SANTO_DOMINGO.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "A stone church has a carved central facade between two bell towers. Church of Santo Domingo de Guzmán, Oaxaca, Mexico.",
+    "clue": "This twin-towered church is Santo Domingo de Guzmán in Oaxaca.",
+    "hard": false,
+    "credit": "OAXACA EX CONVENTO SANTO DOMINGO · Asen Ranguelov · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      739
+    ],
+    "sha256": "3ad51161b18422b6b193a8d2b2e8e6dc7f9702b6cbc69bcec7637e1ffd53ed1f",
+    "distractors": [
+      "Guatemala",
+      "Spain"
+    ],
+    "image": "art/country-mexico-oaxaca.jpg",
+    "neutralAlt": "A stone church has a carved central facade between two bell towers."
+  },
+  {
+    "country": "Mexico",
+    "place": "El Arco, Cabo San Lucas",
+    "title": "El Arco Cabo San Lucas www.GeoTravellers.com - panoramio",
+    "photographer": "GeoTravellers",
+    "filename": "country-mexico-arco.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Arco_Cabo_San_Lucas_www.GeoTravellers.com_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A natural stone arch stands in blue water beside a rocky point. El Arco, Cabo San Lucas, Mexico.",
+    "clue": "This sea arch stands at Land’s End in Cabo San Lucas.",
+    "hard": false,
+    "credit": "El Arco Cabo San Lucas www.GeoTravellers.com - panoramio · GeoTravellers · Wikimedia Commons · Resized",
+    "dimensions": [
+      960,
+      720
+    ],
+    "sha256": "d6e754534941ba223268c75fdcce9aca1e398a517642e83370f0f22a696d4a6e",
+    "distractors": [
+      "Portugal",
+      "Australia"
+    ],
+    "image": "art/country-mexico-arco.jpg",
+    "neutralAlt": "A natural stone arch stands in blue water beside a rocky point."
   }
 ]
