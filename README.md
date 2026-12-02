@@ -1,6 +1,9 @@
 # Read the Picture
 
-A five-minute classroom reading game. Choose Basic, Intermediate, Advanced or Poetry. Each level has 50 different artworks and matching rounds (200 total). Let the class call out A, B or C and explain the visual clue, then click their choice or press A, B or C. A wrong guess gets a red × and stays readable while the class tries again. A correct guess shows the clue; **Reveal answer** does the same if you want to skip the guessing. **Next picture** proceeds; **Hide answer** resets guesses on the same picture. Use **Full screen** on desktop, or the browser's full-screen control. Arrow Right advances after a reveal.
+A five-minute classroom reading game. Choose Basic, Intermediate, Advanced or Poetry. Each level has 50 different artworks and matching rounds (200 total). Each level shuffles when you open or reload the game, and no picture repeats until you finish that level. Switching levels keeps your place. **Play again** starts a newly shuffled deck. Let the class call out A, B or C and explain the visual clue, then click their choice or press A, B or C. A wrong guess gets a red × and stays readable while the class tries again. A correct guess shows the clue; **Reveal answer** does the same if you want to skip the guessing. **Next picture** proceeds; **Hide answer** resets guesses on the same picture. Use **Full screen** on desktop, or the browser's full-screen control. Arrow Right advances after a reveal.
+
+## Guess Mode
+Select **Guess Mode** next to the level picker. Read the single description while the artwork is hidden, and have the class describe what they imagine. **Reveal picture** lets everyone compare their ideas with the painting. This mode has 20 straightforward scenes in its own shuffled deck and keeps its place when switching back to Match.
 
 ## Run
 Open index.html from the extracted folder, or use the single-file offline edition. Hosted on an HTTPS origin, the app has no accounts, tracking, ads or server. The first online visit downloads the full collection in the background so it can be played offline after the download completes. On iPhone, use Safari's Add to Home Screen if you want an app icon.

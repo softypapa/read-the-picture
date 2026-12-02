@@ -9,20 +9,21 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-192.png">
 <link rel="icon" href="./icon-192.png">
-<link rel="stylesheet" href="./style.css?v=2">
+<link rel="stylesheet" href="./style.css?v=4">
 </head>
 <body><main class="stage">
 <h1 id="prompt" aria-live="polite">Which sentence matches?</h1>
 <div class="board">
-<figure><img id="art" alt="" width="1200" height="743"></figure>
+<figure id="picture-frame"><img id="art" alt="" width="1200" height="743"><span id="picture-cover" hidden role="img" aria-label="Picture hidden"></span></figure>
 <div id="answers" class="answers" aria-label="Answer choices"></div>
+<p id="description" class="description" hidden></p>
 </div>
 <span id="guess-status" class="sr" role="status"></span>
 <div class="controls" aria-label="Teacher controls">
-<div class="levels"><label for="level" class="sr">Level</label><select id="level"><option>Basic</option><option>Intermediate</option><option>Advanced</option><option>Poetry</option></select><span id="round"></span></div>
+<div class="levels"><label for="mode" class="sr">Game mode</label><select id="mode"><option value="match">Match</option><option value="guess">Guess Mode</option></select><label for="level" class="sr">Level</label><select id="level"><option>Basic</option><option>Intermediate</option><option>Advanced</option><option>Poetry</option></select><span id="round"></span></div>
 <div class="actions"><button type="button" id="credits" hidden>Art credit</button><button type="button" id="full">Full screen</button><button type="button" id="hide" hidden>Hide answer</button><button type="button" id="advance" class="primary">Reveal answer</button></div>
 </div></main>
 <dialog id="credit-dialog" aria-labelledby="credit-heading"><h2 id="credit-heading">Art credit</h2><p id="credit-text"></p><p><a id="credit-link" href="#" target="_blank" rel="noopener">View museum record</a></p><form method="dialog"><button class="primary">Close</button></form></dialog>
 <noscript>Turn on JavaScript to play Read the Picture.</noscript>
-<script src="./cards.js?v=3"></script><script src="./app.js?v=2"></script>
+<script src="./cards.js?v=3"></script><script src="./app.js?v=4"></script>
 </body></html>

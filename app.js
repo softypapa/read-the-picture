@@ -3,12 +3,85 @@ const $=x=>document.getElementById(x);
 const stage=document.querySelector('.stage'), level=$('level'), art=$('art'), answerArea=$('answers');
 const reveal=$('advance'), hide=$('hide'), credits=$('credits'), full=$('full'), dialog=$('credit-dialog');
 const letters=['A','B','C'];
-const position={Basic:0,Intermediate:0,Advanced:0,Poetry:0};
+const mode=$('mode'), cover=$('picture-cover'), description=$('description');
+const guessPrompts={
+ 'art/11140.jpg':'Children are holding hands in a field. A little red schoolhouse is nearby.',
+ 'art/436524.jpg':'Yellow sunflowers lie flat on a blue surface.',
+ 'art/459112.jpg':'One girl sits at a piano. Another girl stands beside her.',
+ 'art/436947.jpg':'Two people sit in a wooden boat on blue water.',
+ 'art/800125946.jpg':'A woman in a yellow skirt sits on a swing hanging from a tree.',
+ 'art/800095257.jpg':'A woman holds a sleeping child against her shoulder.',
+ 'art/800173173.jpg':'A boy in a hat holds a fishing rod beside a stream.',
+ 'art/800162524.jpg':'A man in purple and red rides a light-colored horse.',
+ 'art/800140161.jpg':'Laundry hangs on a line between two brick buildings.',
+ 'art/800099443.jpg':'A boy in a brown coat stands beside a dog. The dog looks up at him.',
+ 'art/800150027.jpg':'Two people play cards at a small table. A lamp lights the table.',
+ 'art/800157501.jpg':'A boy drinks from a glass. He holds a bottle in his other hand.',
+ 'art/800128072.jpg':'A woman with a book sits on the grass in a green meadow.',
+ 'art/800079587.jpg':'A man rides a donkey and carries an umbrella.',
+ 'art/800159503.jpg':'A woman stands beside sheep on the grass near some trees.',
+ 'art/800163350.jpg':'A young man in a white shirt holds a brush beside a small painting.',
+ 'art/800155822.jpg':'A man in a dark coat wears round glasses with green lenses.',
+ 'art/800152450.jpg':'A woman sits on the back of a pale elephant.',
+ 'art/800121261.jpg':'A woman in a pink dress holds a violin across her lap.',
+ 'art/800166508.jpg':'A woman in a long white dress lies on the grass beside a tree.',
+};
+const sourceDecks={...window.CARDS,Guess:window.CARDS.Basic.filter(c=>Object.hasOwn(guessPrompts,c.image))};
+const isGuess=()=>mode.value==='guess';
+const deckName=()=>isGuess()?'Guess':level.value;
+
+const shuffleKey='read-the-picture:last-openings:v1';
+function shuffle(cards,avoid){
+  const deck=cards.slice();
+  for(let i=deck.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [deck[i],deck[j]]=[deck[j],deck[i]];
+  }
+  // If possible, rule out starting with the same picture two sessions in a row.
+  if(deck.length>1&&deck[0]===avoid){
+    const j=1+Math.floor(Math.random()*(deck.length-1));
+    [deck[0],deck[j]]=[deck[j],deck[0]];
+  }
+  return deck;
+}
+function openDecks(){
+  let previous={};
+  try{previous=JSON.parse(window.localStorage.getItem(shuffleKey))||{}}catch{}
+  const openings={},decks={};
+  for(const [name,cards] of Object.entries(sourceDecks)){
+    decks[name]=shuffle(cards,cards[previous[name]]);
+    openings[name]=cards.indexOf(decks[name][0]);
+  }
+  try{window.localStorage.setItem(shuffleKey,JSON.stringify(openings))}catch{}
+  return decks;
+}
+const decks=openDecks();
+const position=Object.fromEntries(Object.keys(decks).map(name=>[name,0]));
 let index=0, shown=false, current=null;
 const ruledOut=new Set();
 function render(){
-  const name=level.value, deck=window.CARDS[name];
+  const name=deckName(), deck=decks[name];
   current=deck[index];stage.dataset.level=name;$('round').textContent=(index+1)+' of '+deck.length;
+  const guessing=isGuess();
+  stage.dataset.mode=guessing?'guess':'match';
+  level.hidden=guessing;
+  const coverPicture=guessing&&!shown;
+  art.hidden=coverPicture;cover.hidden=!coverPicture;
+  answerArea.hidden=guessing;description.hidden=!guessing;
+  // A fresh picture always starts blacked out, with no caption or alt-text leak.
+  if(coverPicture){
+    art.alt='';art.removeAttribute('src');
+  }else if(art.getAttribute('src')!==current.image)art.setAttribute('src',current.image);
+  if(guessing){
+    $('prompt').textContent=shown?'How close were you?':'What do you picture?';
+    description.textContent=guessPrompts[current.image];
+    art.alt=shown?current.alt:'';
+    hide.hidden=!shown;hide.textContent='Hide picture';credits.hidden=!shown;
+    reveal.textContent=shown?(index===deck.length-1?'Play again':'Next picture'):'Reveal picture';
+    if(!shown){const preload=new Image();preload.src=current.image}
+    return;
+  }
+  hide.textContent='Hide answer';
   const good=letters[current.correct];
   const prompt=$('prompt'), heading=shown?good+' is correct. '+current.clue:(name==='Poetry'?'Which poem matches?':name==='Basic'?'Which sentence matches?':'Which description matches?');
   if(prompt.textContent!==heading)prompt.textContent=heading;
@@ -36,7 +109,7 @@ function render(){
   });
   hide.hidden=!shown;credits.hidden=!shown;
   reveal.textContent=shown?(index===deck.length-1?'Play again':'Next picture'):'Reveal answer';
-  const preload=new Image();preload.src=deck[(index+1)%deck.length].image;
+  if(index+1<deck.length){const preload=new Image();preload.src=deck[index+1].image}
 }
 function guess(i){
   if(shown||ruledOut.has(i))return;
@@ -47,10 +120,19 @@ function guess(i){
 }
 function show(){shown=true;$('guess-status').textContent='';render()}
 function resetGuess(){shown=false;ruledOut.clear();$('guess-status').textContent='';render()}
-function next(){index=(index+1)%window.CARDS[level.value].length;position[level.value]=index;resetGuess()}
+function next(){
+  const name=deckName();
+  if(index+1===decks[name].length){
+    decks[name]=shuffle(sourceDecks[name],current);
+    index=0;
+  }else index++;
+  position[name]=index;resetGuess();
+}
 reveal.addEventListener('click',()=>shown?next():show());
 hide.addEventListener('click',()=>{resetGuess();reveal.focus()});
-level.addEventListener('change',()=>{index=position[level.value];resetGuess()});
+function switchDeck(){index=position[deckName()];resetGuess()}
+mode.addEventListener('change',switchDeck);
+level.addEventListener('change',switchDeck);
 full.addEventListener('click',async()=>{
  try{
   if(document.fullscreenElement)await document.exitFullscreen();
@@ -67,7 +149,7 @@ credits.addEventListener('click',()=>{
 document.addEventListener('keydown',e=>{
  if(dialog.open||e.altKey||e.ctrlKey||e.metaKey||e.repeat||/^(SELECT|INPUT|TEXTAREA)$/.test(e.target.tagName))return;
  const i=letters.indexOf(e.key.toUpperCase());
- if(i>=0&&!shown){e.preventDefault();guess(i);return}
+ if(i>=0&&!isGuess()&&!shown){e.preventDefault();guess(i);return}
  if(e.key==='ArrowRight'&&shown){e.preventDefault();next()}
 });
 render();
