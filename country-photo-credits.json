@@ -1,0 +1,352 @@
+[
+  {
+    "country": "Myanmar",
+    "place": "Shwedagon Pagoda, Yangon",
+    "title": "Shwedagon Pagoda in Yangon, Myanmar",
+    "photographer": "Derek Moore",
+    "filename": "country-myanmar-shwedagon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_in_Yangon,_Myanmar.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A tall gold bell-shaped pagoda rises above smaller gold spires. Shwedagon Pagoda, Yangon, Myanmar.",
+    "clue": "This gold bell and the cluster of smaller spires are part of Shwedagon Pagoda in Yangon.",
+    "hard": false,
+    "credit": "Shwedagon Pagoda in Yangon, Myanmar · Derek Moore · Wikimedia Commons · Resized",
+    "dimensions": [
+      750,
+      1000
+    ],
+    "sha256": "d6c0a359c0edeac2ad77935161fae17ec6eb99a4aef28d38a47be5a45b398378",
+    "image": "art/country-myanmar-shwedagon.jpg",
+    "neutralAlt": "A tall gold bell-shaped pagoda rises above smaller gold spires.",
+    "distractors": [
+      "Thailand",
+      "Nepal"
+    ]
+  },
+  {
+    "country": "Nepal",
+    "place": "Swayambhunath, Kathmandu",
+    "title": "Swayambhunath Stupa and prayer flags, Kathmandu, Nepal (September 2026)",
+    "photographer": "Getlostforever",
+    "filename": "country-nepal-swayambhunath.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swayambhunath_Stupa_and_prayer_flags,_Kathmandu,_Nepal_(September_2026).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Colorful prayer flags stretch out from a white dome with a golden tower. Swayambhunath, Kathmandu, Nepal.",
+    "clue": "The painted eyes above the white dome and strings of prayer flags belong to the Swayambhunath stupa in Kathmandu.",
+    "hard": false,
+    "credit": "Swayambhunath Stupa and prayer flags, Kathmandu, Nepal (September 2026) · Getlostforever · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "f5650c2f148e263fa3cbd6ed0bf9756f02483acbc9b2d4a0c85e0230ca936a08",
+    "image": "art/country-nepal-swayambhunath.jpg",
+    "neutralAlt": "Colorful prayer flags stretch out from a white dome with a golden tower.",
+    "distractors": [
+      "Bhutan",
+      "Myanmar"
+    ]
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Sigiriya, Matale District",
+    "title": "Sri Lanka-Sigiriya-Rock",
+    "photographer": "Dschen Reinecke",
+    "filename": "country-sri-lanka-sigiriya.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka-Sigiriya-Rock.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "A broad, flat-topped rock rises abruptly above green trees. Sigiriya, Matale District, Sri Lanka.",
+    "clue": "This flat-topped rock above the forest is Sigiriya, an ancient rock fortress in central Sri Lanka.",
+    "hard": false,
+    "credit": "Sri Lanka-Sigiriya-Rock · Dschen Reinecke · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "0e5fad4ce6296a14fb1245da05712895d08348ac883e9f4316c6ea4747ab5fa9",
+    "image": "art/country-sri-lanka-sigiriya.jpg",
+    "neutralAlt": "A broad, flat-topped rock rises abruptly above green trees.",
+    "distractors": [
+      "Nigeria",
+      "Indonesia"
+    ]
+  },
+  {
+    "country": "Bangladesh",
+    "place": "National Parliament House, Dhaka",
+    "title": "Jatiyo Sangshad Bhaban, Dhaka",
+    "photographer": "Asifsaleheen",
+    "filename": "country-bangladesh-parliament.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jatiyo_Sangshad_Bhaban,_Dhaka.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A wide concrete building with geometric openings stands behind a row of city blocks. National Parliament House, Dhaka, Bangladesh.",
+    "clue": "Those big geometric openings are a signature of the National Parliament House in Dhaka.",
+    "hard": true,
+    "credit": "Jatiyo Sangshad Bhaban, Dhaka · Asifsaleheen · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      850
+    ],
+    "sha256": "cddce30dac962475a200c5e3ec6cfce6a3695f60c412c9451776e95ce077cd3c",
+    "image": "art/country-bangladesh-parliament.jpg",
+    "neutralAlt": "A wide concrete building with geometric openings stands behind a row of city blocks.",
+    "distractors": [
+      "Pakistan",
+      "India"
+    ]
+  },
+  {
+    "country": "Indonesia",
+    "place": "Borobudur, Magelang Regency, Central Java",
+    "title": "Borobudur stupas on upper terrace",
+    "photographer": "Gunawan Kartapranata",
+    "filename": "country-indonesia-borobudur.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Borobudur_stupas_on_upper_terrace.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Rows of stone bell-shaped shrines with diamond-shaped holes sit on a terrace under a blue sky. Borobudur, Magelang Regency, Central Java, Indonesia.",
+    "clue": "These stone bells with rows of diamond-shaped holes are the stupas on Borobudur’s upper terraces in Central Java.",
+    "hard": false,
+    "credit": "Borobudur stupas on upper terrace · Gunawan Kartapranata · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "47caacbe6a49368a4070de5cae26065912659dd6e2d50ba21ce40152f386a8ef",
+    "image": "art/country-indonesia-borobudur.jpg",
+    "neutralAlt": "Rows of stone bell-shaped shrines with diamond-shaped holes sit on a terrace under a blue sky.",
+    "distractors": [
+      "Cambodia",
+      "Myanmar"
+    ]
+  },
+  {
+    "country": "Vietnam",
+    "place": "Ha Long Bay, Quảng Ninh Province",
+    "title": "Ha Long Bay, Vietnam, Boats",
+    "photographer": "Vyacheslav Argenberg",
+    "filename": "country-vietnam-ha-long.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay,_Vietnam,_Boats.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Boats cross a bay filled with steep, rounded limestone islands. Ha Long Bay, Quảng Ninh Province, Vietnam.",
+    "clue": "The steep limestone islands and boats are a familiar sight in Ha Long Bay.",
+    "hard": false,
+    "credit": "Ha Long Bay, Vietnam, Boats · Vyacheslav Argenberg · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "f4da782c977bbb0f2b6033037ab427483163816214ca5cab420380f888639d17",
+    "image": "art/country-vietnam-ha-long.jpg",
+    "neutralAlt": "Boats cross a bay filled with steep, rounded limestone islands.",
+    "distractors": [
+      "Thailand",
+      "Philippines"
+    ]
+  },
+  {
+    "country": "Nigeria",
+    "place": "Zuma Rock, Niger State, near Abuja",
+    "title": "Zuma Rock",
+    "photographer": "Jeff Attaway",
+    "filename": "country-nigeria-zuma.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Zuma_Rock.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "One massive gray rock rises above green scrub. Dark streaks run down its face. Zuma Rock, Niger State, near Abuja, Nigeria.",
+    "clue": "This giant rounded monolith with dark vertical streaks is Zuma Rock, just outside Abuja.",
+    "hard": true,
+    "credit": "Zuma Rock · Jeff Attaway · Wikimedia Commons · Resized",
+    "dimensions": [
+      1024,
+      539
+    ],
+    "sha256": "a00ecc45b2882ee85b08ab40ed64758a45e6d4a546d57b5eeb157360254ea47e",
+    "image": "art/country-nigeria-zuma.jpg",
+    "neutralAlt": "One massive gray rock rises above green scrub. Dark streaks run down its face.",
+    "distractors": [
+      "Sri Lanka",
+      "Australia"
+    ]
+  },
+  {
+    "country": "Uzbekistan",
+    "place": "Registan, Samarkand",
+    "title": "Registan square, Samarkand, Uzbekistan",
+    "photographer": "Benjamin Goetzinger",
+    "filename": "country-uzbekistan-registan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Registan_square,_Samarkand,_Uzbekistan.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Decorated archways and towers frame a broad square. A turquoise dome rises behind them. Registan, Samarkand, Uzbekistan.",
+    "clue": "These tiled arches and turquoise dome frame Registan Square in Samarkand.",
+    "hard": true,
+    "credit": "Registan square, Samarkand, Uzbekistan · Benjamin Goetzinger · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      853
+    ],
+    "sha256": "b6b2c51062abaa4ad9fc8effaab69b7d84b102d2bc00cd8d497977e86371ec9c",
+    "image": "art/country-uzbekistan-registan.jpg",
+    "neutralAlt": "Decorated archways and towers frame a broad square. A turquoise dome rises behind them.",
+    "distractors": [
+      "Iran",
+      "Kazakhstan"
+    ]
+  },
+  {
+    "country": "Japan",
+    "place": "Mount Fuji and Chūreitō Pagoda, Fujiyoshida, Yamanashi",
+    "title": "Chureito Pagoda and Mount Fuji",
+    "photographer": "Manishprabhune",
+    "filename": "country-japan-fuji.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A red pagoda and cherry blossoms frame a distant snow-capped mountain. Mount Fuji and Chūreitō Pagoda, Fujiyoshida, Yamanashi, Japan.",
+    "clue": "The snowy cone behind the red pagoda is Mount Fuji, seen from Fujiyoshida.",
+    "hard": false,
+    "credit": "Chureito Pagoda and Mount Fuji · Manishprabhune · Wikimedia Commons · Resized",
+    "dimensions": [
+      1170,
+      656
+    ],
+    "sha256": "90a67578ec750d4ebfe61e9fea76d407d89accebf10f03512496d5dfcd77e29f",
+    "image": "art/country-japan-fuji.jpg",
+    "neutralAlt": "A red pagoda and cherry blossoms frame a distant snow-capped mountain.",
+    "distractors": [
+      "South Korea",
+      "Nepal"
+    ]
+  },
+  {
+    "country": "Mongolia",
+    "place": "Khongoryn Els, Gobi Desert, Ömnögovi Province",
+    "title": "Khongoryn Els sand dunes",
+    "photographer": "Zoharby",
+    "filename": "country-mongolia-khongoryn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_sand_dunes.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A high ridge of rippled sand dunes rises behind patches of green scrub. Khongoryn Els, Gobi Desert, Ömnögovi Province, Mongolia.",
+    "clue": "These are the Khongoryn Els dunes in the Mongolian Gobi. Notice how the dunes rise directly behind a strip of green steppe.",
+    "hard": true,
+    "credit": "Khongoryn Els sand dunes · Zoharby · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "c2c6cdabeab2973810863b970d4b2b024c1877e80405d4b1b04bc96cd572bca1",
+    "image": "art/country-mongolia-khongoryn.jpg",
+    "neutralAlt": "A high ridge of rippled sand dunes rises behind patches of green scrub.",
+    "distractors": [
+      "China",
+      "Kazakhstan"
+    ]
+  },
+  {
+    "country": "Mexico",
+    "place": "El Castillo, Chichén Itzá, Yucatán",
+    "title": "El Castillo de Chichén Itzá",
+    "photographer": "Rudolp",
+    "filename": "country-mexico-chichen-itza.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Castillo_de_Chich%C3%A9n_Itz%C3%A1.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "A wide stone stairway climbs the center of a stepped pyramid. El Castillo, Chichén Itzá, Yucatán, Mexico.",
+    "clue": "The broad stairway climbs El Castillo, the Maya pyramid at Chichén Itzá in Yucatán.",
+    "hard": false,
+    "credit": "El Castillo de Chichén Itzá · Rudolp · Wikimedia Commons · Resized",
+    "dimensions": [
+      1241,
+      660
+    ],
+    "sha256": "8e5002d92a09017632816c8b4c3b3327b645efa1eacd56b8a8f435aaf4f353f7",
+    "image": "art/country-mexico-chichen-itza.jpg",
+    "neutralAlt": "A wide stone stairway climbs the center of a stepped pyramid.",
+    "distractors": [
+      "Guatemala",
+      "Peru"
+    ]
+  },
+  {
+    "country": "Myanmar",
+    "place": "Bagan Archaeological Area, Mandalay Region",
+    "title": "Old Bagan, Myanmar, Ancient Buddhist pagodas and green Bagan plains",
+    "photographer": "Vyacheslav Argenberg",
+    "filename": "country-myanmar-bagan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Bagan,_Myanmar,_Ancient_Buddhist_pagodas_and_green_Bagan_plains.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Brick pagodas with pointed spires rise among fields and trees next to a dirt road. Bagan Archaeological Area, Mandalay Region, Myanmar.",
+    "clue": "The pointed brick pagodas scattered across this green plain are part of the ancient city of Bagan.",
+    "hard": true,
+    "credit": "Old Bagan, Myanmar, Ancient Buddhist pagodas and green Bagan plains · Vyacheslav Argenberg · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      719
+    ],
+    "sha256": "e4f0100b61c6201e5aee6cf8b19d0c8eb120463fdbd2c4dd8d574aee9b282524",
+    "image": "art/country-myanmar-bagan.jpg",
+    "neutralAlt": "Brick pagodas with pointed spires rise among fields and trees next to a dirt road.",
+    "distractors": [
+      "Cambodia",
+      "Indonesia"
+    ]
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Nine Arch Bridge, near Ella, Badulla District",
+    "title": "Nine Arch Bridge in Ella",
+    "photographer": "Dilshan255",
+    "filename": "country-sri-lanka-ella.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nine_Arch_Bridge_in_Ella.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A blue and red train crosses a tall stone bridge in a green valley. Nine Arch Bridge, near Ella, Badulla District, Sri Lanka.",
+    "clue": "The train crosses the Nine Arch Bridge near Ella in Sri Lanka’s hill country.",
+    "hard": true,
+    "credit": "Nine Arch Bridge in Ella · Dilshan255 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "1a2bd8499ca8a29f7d3d18c43bb6624efb403708cfcd02cfb5c4943157e63874",
+    "image": "art/country-sri-lanka-ella.jpg",
+    "neutralAlt": "A blue and red train crosses a tall stone bridge in a green valley.",
+    "distractors": [
+      "India",
+      "Vietnam"
+    ]
+  },
+  {
+    "country": "Vietnam",
+    "place": "Cái Răng floating market, Cần Thơ",
+    "title": "Floating Market Can Tho2",
+    "photographer": "Isderion",
+    "filename": "country-vietnam-cai-rang.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Floating_Market_Can_Tho2.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "alt": "A wooden boat carries bright produce. A tall pole rises from the deck. Cái Răng floating market, Cần Thơ, Vietnam.",
+    "clue": "At Cái Răng on the Mekong Delta, vendors hang produce from a pole so buyers can see what their boat is selling.",
+    "hard": true,
+    "credit": "Floating Market Can Tho2 · Isderion · Wikimedia Commons · Resized",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "c50d67124c27681d71ef759f1a47940fb7a940ac11208efe0f39e94364de558b",
+    "image": "art/country-vietnam-cai-rang.jpg",
+    "neutralAlt": "A wooden boat carries bright produce. A tall pole rises from the deck.",
+    "distractors": [
+      "Thailand",
+      "Cambodia"
+    ]
+  }
+]

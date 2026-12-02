@@ -26,9 +26,12 @@ const guessPrompts={
  'art/800121261.jpg':'A woman in a pink dress holds a violin across her lap.',
  'art/800166508.jpg':'A woman in a long white dress lies on the grass beside a tree.',
 };
+const countryCards=window.COUNTRY_CARDS||[];
 const sourceDecks={...window.CARDS,Guess:window.CARDS.Basic.filter(c=>Object.hasOwn(guessPrompts,c.image))};
+if(countryCards.length)sourceDecks.Country=countryCards;
 const isGuess=()=>mode.value==='guess';
-const deckName=()=>isGuess()?'Guess':level.value;
+const isCountry=()=>mode.value==='country'&&countryCards.length>0;
+const deckName=()=>isGuess()?'Guess':isCountry()?'Country':level.value;
 
 const shuffleKey='read-the-picture:last-openings:v1';
 function shuffle(cards,avoid){
@@ -62,9 +65,9 @@ const ruledOut=new Set();
 function render(){
   const name=deckName(), deck=decks[name];
   current=deck[index];stage.dataset.level=name;$('round').textContent=(index+1)+' of '+deck.length;
-  const guessing=isGuess();
-  stage.dataset.mode=guessing?'guess':'match';
-  level.hidden=guessing;
+  const guessing=isGuess(), country=isCountry();
+  stage.dataset.mode=guessing?'guess':country?'country':'match';
+  level.hidden=guessing||country;
   const coverPicture=guessing&&!shown;
   art.hidden=coverPicture;cover.hidden=!coverPicture;
   answerArea.hidden=guessing;description.hidden=!guessing;
@@ -76,17 +79,18 @@ function render(){
     $('prompt').textContent=shown?'How close were you?':'What do you picture?';
     description.textContent=guessPrompts[current.image];
     art.alt=shown?current.alt:'';
-    hide.hidden=!shown;hide.textContent='Hide picture';credits.hidden=!shown;
+    hide.hidden=!shown;hide.textContent='Hide picture';credits.hidden=!shown;credits.textContent='Art credit';
     reveal.textContent=shown?(index===deck.length-1?'Play again':'Next picture'):'Reveal picture';
     if(!shown){const preload=new Image();preload.src=current.image}
     return;
   }
   hide.textContent='Hide answer';
+  credits.textContent=country?'Photo credit':'Art credit';
   const good=letters[current.correct];
-  const prompt=$('prompt'), heading=shown?good+' is correct. '+current.clue:(name==='Poetry'?'Which poem matches?':name==='Basic'?'Which sentence matches?':'Which description matches?');
+  const prompt=$('prompt'), heading=country?(shown?current.options[current.correct]+'. '+current.clue:'Which country is this?'):shown?good+' is correct. '+current.clue:(name==='Poetry'?'Which poem matches?':name==='Basic'?'Which sentence matches?':'Which description matches?');
   if(prompt.textContent!==heading)prompt.textContent=heading;
   if(art.getAttribute('src')!==current.image)art.setAttribute('src',current.image);
-  art.alt=shown?current.alt:'Artwork for this round. The visual clues are described after the answer is revealed.';
+  art.alt=shown?current.alt:country?current.neutralAlt:'Artwork for this round. The visual clues are described after the answer is revealed.';
   const needsChoices=answerArea.dataset.round!==name+':'+index;
   if(needsChoices){
     answerArea.dataset.round=name+':'+index;
@@ -143,8 +147,14 @@ full.addEventListener('click',async()=>{
 if(!document.documentElement.requestFullscreen&&!document.documentElement.webkitRequestFullscreen)full.hidden=true;
 document.addEventListener('fullscreenchange',()=>{full.textContent=document.fullscreenElement?'Exit full screen':'Full screen'});
 credits.addEventListener('click',()=>{
- $('credit-text').textContent=current.credit+' · Public domain';
- $('credit-link').href=current.source;dialog.showModal();
+ $('credit-heading').textContent=isCountry()?'Photo credit':'Art credit';
+ $('credit-link').textContent=isCountry()?'View source and license':'View museum record';
+ $('credit-text').textContent=current.credit+' · '+(current.license||'Public domain');
+ $('credit-link').href=current.source;
+ const licenseLink=$('credit-license');licenseLink.hidden=!current.licenseUrl;
+ if(current.licenseUrl)licenseLink.href=current.licenseUrl;
+ else licenseLink.removeAttribute('href');
+ dialog.showModal();
 });
 document.addEventListener('keydown',e=>{
  if(dialog.open||e.altKey||e.ctrlKey||e.metaKey||e.repeat||/^(SELECT|INPUT|TEXTAREA)$/.test(e.target.tagName))return;
