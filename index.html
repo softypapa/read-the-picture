@@ -9,7 +9,7 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-192.png">
 <link rel="icon" href="./icon-192.png">
-<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./style.css?v=2">
 </head>
 <body><main class="stage">
 <h1 id="prompt" aria-live="polite">Which sentence matches?</h1>
@@ -17,11 +17,12 @@
 <figure><img id="art" alt="" width="1200" height="743"></figure>
 <div id="answers" class="answers" aria-label="Answer choices"></div>
 </div>
+<span id="guess-status" class="sr" role="status"></span>
 <div class="controls" aria-label="Teacher controls">
 <div class="levels"><label for="level" class="sr">Level</label><select id="level"><option>Basic</option><option>Intermediate</option><option>Advanced</option><option>Poetry</option></select><span id="round"></span></div>
 <div class="actions"><button type="button" id="credits" hidden>Art credit</button><button type="button" id="full">Full screen</button><button type="button" id="hide" hidden>Hide answer</button><button type="button" id="advance" class="primary">Reveal answer</button></div>
 </div></main>
 <dialog id="credit-dialog" aria-labelledby="credit-heading"><h2 id="credit-heading">Art credit</h2><p id="credit-text"></p><p><a id="credit-link" href="#" target="_blank" rel="noopener">View museum record</a></p><form method="dialog"><button class="primary">Close</button></form></dialog>
 <noscript>Turn on JavaScript to play Read the Picture.</noscript>
-<script src="./cards.js"></script><script src="./app.js"></script>
+<script src="./cards.js"></script><script src="./app.js?v=2"></script>
 </body></html>

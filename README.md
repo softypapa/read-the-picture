@@ -1,6 +1,6 @@
 # Read the Picture
 
-A five-minute classroom reading game. Choose Basic, Intermediate, Advanced or Poetry. Each level has five different paintings. Let the class call out A, B or C and explain the visual clue, then select **Reveal answer**. The question changes to the clue while the painting and choices stay in place. **Next picture** proceeds; **Hide answer** returns to the question. Use **Full screen** on desktop, or the browser's full-screen control. Arrow Right advances after a reveal.
+A five-minute classroom reading game. Choose Basic, Intermediate, Advanced or Poetry. Each level has five different paintings. Let the class call out A, B or C and explain the visual clue, then click their choice or press A, B or C. A wrong guess gets a red × and stays readable while the class tries again. A correct guess shows the clue; **Reveal answer** does the same if you want to skip the guessing. **Next picture** proceeds; **Hide answer** resets guesses on the same picture. Use **Full screen** on desktop, or the browser's full-screen control. Arrow Right advances after a reveal.
 
 ## Run
 Open index.html from the extracted folder, or use the single-file offline edition. Hosted on an HTTPS origin, the app has no accounts, tracking, ads or server. A successful first visit caches all artwork for later offline use. On iPhone, use Safari's Add to Home Screen if you want an app icon.
