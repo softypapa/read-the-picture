@@ -27,7 +27,7 @@ const guessPrompts={
  'art/800166508.jpg':'A woman in a long white dress lies on the grass beside a tree.',
 };
 const countryCards=window.COUNTRY_CARDS||[];
-const sourceDecks={...window.CARDS,Guess:window.CARDS.Basic.filter(c=>Object.hasOwn(guessPrompts,c.image))};
+const sourceDecks={...window.CARDS,Guess:[...window.CARDS.Basic.filter(c=>Object.hasOwn(guessPrompts,c.image)),...(window.GUESS_CARDS||[])]};
 if(countryCards.length)sourceDecks.Country=countryCards;
 const isGuess=()=>mode.value==='guess';
 const isCountry=()=>mode.value==='country'&&countryCards.length>0;
@@ -77,7 +77,7 @@ function render(){
   }else if(art.getAttribute('src')!==current.image)art.setAttribute('src',current.image);
   if(guessing){
     $('prompt').textContent=shown?'How close were you?':'What do you picture?';
-    description.textContent=guessPrompts[current.image];
+    description.textContent=current.description||guessPrompts[current.image];
     art.alt=shown?current.alt:'';
     hide.hidden=!shown;hide.textContent='Hide picture';credits.hidden=!shown;credits.textContent='Art credit';
     reveal.textContent=shown?(index===deck.length-1?'Play again':'Next picture'):'Reveal picture';
@@ -150,7 +150,10 @@ credits.addEventListener('click',()=>{
  $('credit-heading').textContent=isCountry()?'Photo credit':'Art credit';
  $('credit-link').textContent=isCountry()?'View source and license':'View museum record';
  $('credit-text').textContent=current.credit+' · '+(current.license||'Public domain');
- $('credit-link').href=current.source;
+ const sourceLink=$('credit-link');
+ sourceLink.hidden=!current.source;
+ if(current.source)sourceLink.href=current.source;
+ else sourceLink.removeAttribute('href');
  const licenseLink=$('credit-license');licenseLink.hidden=!current.licenseUrl;
  if(current.licenseUrl)licenseLink.href=current.licenseUrl;
  else licenseLink.removeAttribute('href');
