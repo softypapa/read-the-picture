@@ -3601,15 +3601,15 @@
   },
   {
     "country": "Sri Lanka",
-    "place": "Pidurangala",
+    "place": "Sigiriya Rock, seen from Pidurangala",
     "title": "Sigiriya depuis Pidurangala (2)",
     "photographer": "Ji-Elle",
     "filename": "country-expansion-sri-lanka-fa4ab509222a.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_depuis_Pidurangala_(2).jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "alt": "A photograph of the place to identify. Pidurangala, Sri Lanka.",
-    "clue": "Pidurangala is in Sri Lanka.",
+    "alt": "A broad, flat-topped rock rises above a forest. Sigiriya Rock, seen from Pidurangala in Sri Lanka.",
+    "clue": "This is Sigiriya Rock, seen from Pidurangala in Sri Lanka.",
     "hard": true,
     "credit": "Sigiriya depuis Pidurangala (2) · Ji-Elle · Wikimedia Commons · Resized",
     "dimensions": [
@@ -3622,7 +3622,7 @@
       "Bangladesh"
     ],
     "image": "art/country-expansion-sri-lanka-fa4ab509222a.jpg",
-    "neutralAlt": "A photograph of the place to identify."
+    "neutralAlt": "A broad, flat-topped rock rises above a forest."
   },
   {
     "country": "Sri Lanka",
@@ -7498,5 +7498,2505 @@
     ],
     "image": "art/country-expansion-mexico-ef9142f9d99d.jpg",
     "neutralAlt": "A photograph of an archaeological complex."
+  },
+  {
+    "country": "Nepal",
+    "place": "Bandipur Nepal village",
+    "title": "Ganesh Temple Bandipur Bandipur VDC Tanahau Gandak Pradesh Nepal Rajesh Dhungana",
+    "photographer": "Rajesh Dhungana",
+    "filename": "country-classroom-nepal-e2b4350cec89.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganesh_Temple_Bandipur_Bandipur_VDC_Tanahau_Gandak_Pradesh_Nepal_Rajesh_Dhungana.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A small red temple stands in a square between buildings. Nepal.",
+    "clue": "This is the Ganesh Temple in the hill town of Bandipur.",
+    "hard": true,
+    "credit": "Ganesh Temple Bandipur Bandipur VDC Tanahau Gandak Pradesh Nepal Rajesh Dhungana · Rajesh Dhungana · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      817
+    ],
+    "sha256": "e2b4350cec890d613915a732167cb7e98137800030707378d0761935f44f934b",
+    "distractors": [
+      "Bhutan",
+      "India"
+    ],
+    "image": "art/country-classroom-nepal-e2b4350cec89.jpg",
+    "neutralAlt": "A small red temple stands in a square between buildings."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Gokteik Viaduct",
+    "title": "Myanmar Gokteik Viaduct - IMG 1978",
+    "photographer": "Ken Marshall",
+    "filename": "country-classroom-myanmar-a212970a36a0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Myanmar_Gokteik_Viaduct_-_IMG_1978.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A steel railway bridge spans a deep, misty gorge. Myanmar.",
+    "clue": "This is the Gokteik Viaduct in Shan State.",
+    "hard": true,
+    "credit": "Myanmar Gokteik Viaduct - IMG 1978 · Ken Marshall · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "a212970a36a018cf6692aafc76fb5993588881c7c4c618592fb64fcd83ad2d1a",
+    "distractors": [
+      "Thailand",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-myanmar-a212970a36a0.jpg",
+    "neutralAlt": "A steel railway bridge spans a deep, misty gorge."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Bambarakanda Falls",
+    "title": "Bambarakanda Waterfall",
+    "photographer": "Kiriwattuduwa",
+    "filename": "country-classroom-sri-lanka-edbdf9ba9770.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bambarakanda_Waterfall.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A thin white waterfall drops down a high green cliff. Sri Lanka.",
+    "clue": "This is Bambarakanda Falls, in Sri Lanka’s central highlands.",
+    "hard": true,
+    "credit": "Bambarakanda Waterfall · Kiriwattuduwa · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      677
+    ],
+    "sha256": "edbdf9ba9770b85d9a3bd6be875713fc1b58f0500481f8a583203a1f03f21319",
+    "distractors": [
+      "India",
+      "Bangladesh"
+    ],
+    "image": "art/country-classroom-sri-lanka-edbdf9ba9770.jpg",
+    "neutralAlt": "A thin white waterfall drops down a high green cliff."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Ba Be Lake",
+    "title": "Scene at Ba Be Lake - Ba Be - Vietnam - 02 (48096781746)",
+    "photographer": "Adam Jones from Kelowna, BC, Canada",
+    "filename": "country-classroom-vietnam-a4f24d08f663.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Scene_at_Ba_Be_Lake_-_Ba_Be_-_Vietnam_-_02_(48096781746).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "A low boat crosses calm water below steep forested hills. Vietnam.",
+    "clue": "This is Ba Bể Lake in northern Vietnam.",
+    "hard": true,
+    "credit": "Scene at Ba Be Lake - Ba Be - Vietnam - 02 (48096781746) · Adam Jones from Kelowna, BC, Canada · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "a4f24d08f6636090ab74840f5662e02e6296c431f1ccc0d2c28f51cb2b5678c9",
+    "distractors": [
+      "Thailand",
+      "Laos"
+    ],
+    "image": "art/country-classroom-vietnam-a4f24d08f663.jpg",
+    "neutralAlt": "A low boat crosses calm water below steep forested hills."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Armenian Church Dhaka",
+    "title": "Armenian Church Dhaka",
+    "photographer": "David Stanley from Nanaimo, Canada",
+    "filename": "country-classroom-bangladesh-3c2ce752d46e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Armenian_Church_Dhaka.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A pale church has a square tower and a row of arches. Bangladesh.",
+    "clue": "This is the Armenian Church in Old Dhaka.",
+    "hard": true,
+    "credit": "Armenian Church Dhaka · David Stanley from Nanaimo, Canada · Wikimedia Commons · Resized",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "sha256": "3c2ce752d46ec7d1e926593a05ac8a1ed94edc8727b2c397e6b72ac5883d0e17",
+    "distractors": [
+      "India",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-bangladesh-3c2ce752d46e.jpg",
+    "neutralAlt": "A pale church has a square tower and a row of arches."
+  },
+  {
+    "country": "Nepal",
+    "place": "Bungamati",
+    "title": "Bungamati-74-Dreschen-2014-gje",
+    "photographer": "Gerd Eichmann",
+    "filename": "country-classroom-nepal-a8622ee82a0d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bungamati-74-Dreschen-2014-gje.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "People work beside large piles of straw in a courtyard. Nepal.",
+    "clue": "This courtyard is in Bungamati, a Newar village in the Kathmandu Valley.",
+    "hard": true,
+    "credit": "Bungamati-74-Dreschen-2014-gje · Gerd Eichmann · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "a8622ee82a0d90df4eea51bfa3d3627f36adf66d22f2a0a12888ca6834cba0a6",
+    "distractors": [
+      "India",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-nepal-a8622ee82a0d.jpg",
+    "neutralAlt": "People work beside large piles of straw in a courtyard."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Kaunghmudaw Pagoda Sagaing",
+    "title": "Kaunghmudaw Pagoda",
+    "photographer": "Daniel Julie",
+    "filename": "country-classroom-myanmar-9c7c6e7676f7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaunghmudaw_Pagoda.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "An enormous white dome rises behind a decorated entrance. Myanmar.",
+    "clue": "This is Kaunghmudaw Pagoda near Sagaing.",
+    "hard": true,
+    "credit": "Kaunghmudaw Pagoda · Daniel Julie · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      785
+    ],
+    "sha256": "9c7c6e7676f771914b34ad99cd8dbec55041ddd0e6009c4d9f009aa161b8883c",
+    "distractors": [
+      "Cambodia",
+      "Vietnam"
+    ],
+    "image": "art/country-classroom-myanmar-9c7c6e7676f7.jpg",
+    "neutralAlt": "An enormous white dome rises behind a decorated entrance."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Dondra Head Lighthouse",
+    "title": "Dondra Head lighthouse",
+    "photographer": "Charaka Ranasinghe",
+    "filename": "country-classroom-sri-lanka-73084f828c58.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dondra_Head_lighthouse.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A tall white lighthouse rises beside coconut palms. Sri Lanka.",
+    "clue": "This lighthouse stands at Dondra Head, near Sri Lanka’s southern tip.",
+    "hard": true,
+    "credit": "Dondra Head lighthouse · Charaka Ranasinghe · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "73084f828c583d914063eb243c54707fdb556a00ff5408520e1cf27ab5cc9299",
+    "distractors": [
+      "Bangladesh",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-sri-lanka-73084f828c58.jpg",
+    "neutralAlt": "A tall white lighthouse rises beside coconut palms."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Bac Ha market",
+    "title": "Bac Ha market day, Vietnam",
+    "photographer": "Peter Olshevsky",
+    "filename": "country-classroom-vietnam-118f9f0664d1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bac_Ha_market_day,_Vietnam.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Shoppers and vendors gather under umbrellas at a crowded market. Vietnam.",
+    "clue": "This is the market in Bắc Hà, in Lào Cai Province.",
+    "hard": true,
+    "credit": "Bac Ha market day, Vietnam · Peter Olshevsky · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      795
+    ],
+    "sha256": "118f9f0664d1fb78a2431edb744f492323ca5c8ef07304dc832a6799bdee876d",
+    "distractors": [
+      "Laos",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-vietnam-118f9f0664d1.jpg",
+    "neutralAlt": "Shoppers and vendors gather under umbrellas at a crowded market."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Bagerhat Nine Dome Mosque",
+    "title": "Nine Dome Mosque, Bagerhat, Bangladesh",
+    "photographer": "Faisal Photography",
+    "filename": "country-classroom-bangladesh-25cec1e6b012.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nine_Dome_Mosque,_Bagerhat,_Bangladesh.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Three arched doorways break up a patterned brick wall. Bangladesh.",
+    "clue": "This is the Nine Dome Mosque in Bagerhat.",
+    "hard": true,
+    "credit": "Nine Dome Mosque, Bagerhat, Bangladesh · Faisal Photography · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "25cec1e6b0123ca8f4214205eaeac777df82e0d0dfc65e13e0387fa5d349a0db",
+    "distractors": [
+      "Pakistan",
+      "Nepal"
+    ],
+    "image": "art/country-classroom-bangladesh-25cec1e6b012.jpg",
+    "neutralAlt": "Three arched doorways break up a patterned brick wall."
+  },
+  {
+    "country": "Nepal",
+    "place": "Chitlang",
+    "title": "Indrasarobar Lake, Chitlang, Nepal",
+    "photographer": "Salilpoudel5",
+    "filename": "country-classroom-nepal-eef24335e84e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Indrasarobar_Lake,_Chitlang,_Nepal.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A blue lake winds between wooded hills. Nepal.",
+    "clue": "This is the Indrasarobar reservoir near Chitlang.",
+    "hard": true,
+    "credit": "Indrasarobar Lake, Chitlang, Nepal · Salilpoudel5 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1125,
+      900
+    ],
+    "sha256": "eef24335e84ee43544b0073e6a0c3539ed16c1a22d4d6a5b1896ecc9c71c36cb",
+    "distractors": [
+      "Pakistan",
+      "Japan"
+    ],
+    "image": "art/country-classroom-nepal-eef24335e84e.jpg",
+    "neutralAlt": "A blue lake winds between wooded hills."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Kyauk Ka Lat Hpa An",
+    "title": "Hpa An - Kyauk Ka Lat Pagoda (24043102209)",
+    "photographer": "Andrea Pepoli from Rimini, Italia",
+    "filename": "country-classroom-myanmar-e6a2a355783a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hpa_An_-_Kyauk_Ka_Lat_Pagoda_(24043102209).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A narrow rock tower rises beside a lake and green hills. Myanmar.",
+    "clue": "This is Kyauk Ka Lat, near Hpa-An.",
+    "hard": true,
+    "credit": "Hpa An - Kyauk Ka Lat Pagoda (24043102209) · Andrea Pepoli from Rimini, Italia · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      752
+    ],
+    "sha256": "e6a2a355783acf42c467cad67be55995651d3f246c0e6f135d00e787e858dd36",
+    "distractors": [
+      "Vietnam",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-myanmar-e6a2a355783a.jpg",
+    "neutralAlt": "A narrow rock tower rises beside a lake and green hills."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Dutch Fort Matara",
+    "title": "MataraStarfort2",
+    "photographer": "Jan Kranendonk (https://www.jankranendonk.nl)",
+    "filename": "country-classroom-sri-lanka-9e044ffe7193.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MataraStarfort2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A low wall and a stone gateway stand at the end of a walkway. Sri Lanka.",
+    "clue": "This is the entrance to Star Fort in Matara.",
+    "hard": true,
+    "credit": "MataraStarfort2 · Jan Kranendonk (https://www.jankranendonk.nl) · Wikimedia Commons · Resized",
+    "dimensions": [
+      1100,
+      698
+    ],
+    "sha256": "9e044ffe7193435248f3d518f76368bbdbf01eabf8230933574145eced131b5f",
+    "distractors": [
+      "Myanmar",
+      "Indonesia"
+    ],
+    "image": "art/country-classroom-sri-lanka-9e044ffe7193.jpg",
+    "neutralAlt": "A low wall and a stone gateway stand at the end of a walkway."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Bai Dinh Pagoda",
+    "title": "Bai Dinh Pagoda (36519413585)",
+    "photographer": "Felix Nagel (using Albums) from germany",
+    "filename": "country-classroom-vietnam-17a776a73182.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bai_Dinh_Pagoda_(36519413585).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A large complex with a tall tower sits among green hills. Vietnam.",
+    "clue": "This is the Bái Đính Pagoda complex in Ninh Bình Province.",
+    "hard": true,
+    "credit": "Bai Dinh Pagoda (36519413585) · Felix Nagel (using Albums) from germany · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      592
+    ],
+    "sha256": "17a776a7318285b02e20e3874bb2c66e5b52c0cb03047d0a297d31a51d38fd84",
+    "distractors": [
+      "Cambodia",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-vietnam-17a776a73182.jpg",
+    "neutralAlt": "A large complex with a tall tower sits among green hills."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Bagha Mosque",
+    "title": "Bagha Mosque, Rajshahi, Bangladesh 03",
+    "photographer": "Afifa Afrin",
+    "filename": "country-classroom-bangladesh-848950ce5cd1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bagha_Mosque,_Rajshahi,_Bangladesh_03.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Decorative brickwork covers a windowless wall with rounded corner towers. Bangladesh.",
+    "clue": "This is Bagha Mosque in the Rajshahi District.",
+    "hard": true,
+    "credit": "Bagha Mosque, Rajshahi, Bangladesh 03 · Afifa Afrin · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "848950ce5cd1b52b1f6b9c0eba5b2901e2bf33199852801af476d5f00d8d9cd7",
+    "distractors": [
+      "Nepal",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-bangladesh-848950ce5cd1.jpg",
+    "neutralAlt": "Decorative brickwork covers a windowless wall with rounded corner towers."
+  },
+  {
+    "country": "Nepal",
+    "place": "Dhulikhel",
+    "title": "Dhulikhel, Nepal - panoramio (1)",
+    "photographer": "mohigan",
+    "filename": "country-classroom-nepal-36d07ced6bb3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhulikhel,_Nepal_-_panoramio_(1).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Wooded hills and a valley stretch out below a viewpoint. Nepal.",
+    "clue": "This view is from Dhulikhel, east of Kathmandu.",
+    "hard": true,
+    "credit": "Dhulikhel, Nepal - panoramio (1) · mohigan · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      749
+    ],
+    "sha256": "36d07ced6bb3807e625d81e249e985a7c20525e5750e9645b8ecd74f00b6be03",
+    "distractors": [
+      "Japan",
+      "Bhutan"
+    ],
+    "image": "art/country-classroom-nepal-36d07ced6bb3.jpg",
+    "neutralAlt": "Wooded hills and a valley stretch out below a viewpoint."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Mahamuni Buddha Mandalay",
+    "title": "Mahamuni Buddha temple, Mandalay, Myanmar 09",
+    "photographer": "Sgroey",
+    "filename": "country-classroom-myanmar-fe1082be3064.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahamuni_Buddha_temple,_Mandalay,_Myanmar_09.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "People gather in front of a large golden seated statue. Myanmar.",
+    "clue": "This is the Mahamuni Buddha Temple in Mandalay.",
+    "hard": true,
+    "credit": "Mahamuni Buddha temple, Mandalay, Myanmar 09 · Sgroey · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "fe1082be306400882fa991d42a71c820c94e8b15d3abee2565eb59264099bd92",
+    "distractors": [
+      "Sri Lanka",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-myanmar-fe1082be3064.jpg",
+    "neutralAlt": "People gather in front of a large golden seated statue."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Gangaramaya Temple Colombo",
+    "title": "Colombo Temple bouddhiste de Gangaramaya (2)",
+    "photographer": "Pierre André Leclercq",
+    "filename": "country-classroom-sri-lanka-d3c469c9c80c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colombo_Temple_bouddhiste_de_Gangaramaya_(2).JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Gold and pale statues stand in front of carved walls. Sri Lanka.",
+    "clue": "These statues are at Gangaramaya Temple in Colombo.",
+    "hard": true,
+    "credit": "Colombo Temple bouddhiste de Gangaramaya (2) · Pierre André Leclercq · Wikimedia Commons · Resized",
+    "dimensions": [
+      980,
+      900
+    ],
+    "sha256": "d3c469c9c80c33f21b1f39728e7e8d2fc7e365ea929c18c1a1c904410dc8513f",
+    "distractors": [
+      "Indonesia",
+      "India"
+    ],
+    "image": "art/country-classroom-sri-lanka-d3c469c9c80c.jpg",
+    "neutralAlt": "Gold and pale statues stand in front of carved walls."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Da Dia Reef",
+    "title": "Ghenh Da Dia 02",
+    "photographer": "Prince Roy",
+    "filename": "country-classroom-vietnam-4436a3baf9b3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ghenh_Da_Dia_02.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Dark stone columns meet the sea in a tightly packed pattern. Vietnam.",
+    "clue": "This is Ghềnh Đá Đĩa, a basalt formation on Vietnam’s south-central coast.",
+    "hard": true,
+    "credit": "Ghenh Da Dia 02 · Prince Roy · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "4436a3baf9b342cb8eb5f5535e27476205c8d7d932cf842c6bed74ba03069c67",
+    "distractors": [
+      "Myanmar",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-vietnam-4436a3baf9b3.jpg",
+    "neutralAlt": "Dark stone columns meet the sea in a tightly packed pattern."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Bahadur Shah Park Dhaka",
+    "title": "Bahadur Shah Park, Dhaka",
+    "photographer": "Zaheed Sarwer Khan",
+    "filename": "country-classroom-bangladesh-06f59636ce51.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bahadur_Shah_Park,_Dhaka.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Tall pointed white arches stand among trees. Bangladesh.",
+    "clue": "This monument stands in Bahadur Shah Park in Old Dhaka.",
+    "hard": true,
+    "credit": "Bahadur Shah Park, Dhaka · Zaheed Sarwer Khan · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "06f59636ce5111f86489ac341b7e15dc50bb2425c4a7d91041b47425878ec7ee",
+    "distractors": [
+      "Sri Lanka",
+      "India"
+    ],
+    "image": "art/country-classroom-bangladesh-06f59636ce51.jpg",
+    "neutralAlt": "Tall pointed white arches stand among trees."
+  },
+  {
+    "country": "Nepal",
+    "place": "Ghandruk",
+    "title": "Ghandruk, Nepal - 49673004118",
+    "photographer": "cattan2011",
+    "filename": "country-classroom-nepal-6a0d5b65cf84.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ghandruk,_Nepal_-_49673004118.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Low buildings sit on a green hillside below clouds. Nepal.",
+    "clue": "This is Ghandruk, a village in the Annapurna foothills.",
+    "hard": true,
+    "credit": "Ghandruk, Nepal - 49673004118 · cattan2011 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "6a0d5b65cf84e73582669e5ae21b30d4b4ce78ffdfc2d7404dad5b7c650e1db5",
+    "distractors": [
+      "Bhutan",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-nepal-6a0d5b65cf84.jpg",
+    "neutralAlt": "Low buildings sit on a green hillside below clouds."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Monywa Thanboddhay Pagoda",
+    "title": "Monywa-Thanboddhay-65-vom Turm-gje",
+    "photographer": "Gerd Eichmann",
+    "filename": "country-classroom-myanmar-d33d9d01657e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monywa-Thanboddhay-65-vom_Turm-gje.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A tall gold spire rises from a crowd of smaller pointed towers. Myanmar.",
+    "clue": "This is Thanboddhay Pagoda near Monywa.",
+    "hard": true,
+    "credit": "Monywa-Thanboddhay-65-vom Turm-gje · Gerd Eichmann · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      777
+    ],
+    "sha256": "d33d9d01657e2670e95c223067cab6dc98cffe4bbe01790b74a52cfce79d7157",
+    "distractors": [
+      "Thailand",
+      "Vietnam"
+    ],
+    "image": "art/country-classroom-myanmar-d33d9d01657e.jpg",
+    "neutralAlt": "A tall gold spire rises from a crowd of smaller pointed towers."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Haputale Sri Lanka train",
+    "title": "Sri Lanka, Haputale, Train in the mountains of Sri Lanka's 'Hill Country'",
+    "photographer": "Vyacheslav Argenberg",
+    "filename": "country-classroom-sri-lanka-f2888cbcfdb5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Haputale,_Train_in_the_mountains_of_Sri_Lanka%27s_%27Hill_Country%27.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "A passenger looks out of an open train window at green hills. Sri Lanka.",
+    "clue": "This train is on the line through Sri Lanka’s hill country, near Haputale.",
+    "hard": true,
+    "credit": "Sri Lanka, Haputale, Train in the mountains of Sri Lanka's 'Hill Country' · Vyacheslav Argenberg · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "f2888cbcfdb569dc2cd8de04020394db395586605e50d1321d6bc938588baf58",
+    "distractors": [
+      "India",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-sri-lanka-f2888cbcfdb5.jpg",
+    "neutralAlt": "A passenger looks out of an open train window at green hills."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Dong Van market",
+    "title": "Dong Van market,tt Dong Van , Hagiang, Việt Nam - panoramio",
+    "photographer": "trungydang",
+    "filename": "country-classroom-vietnam-7240cab1bc31.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dong_Van_market,tt_Dong_Van_,_Hagiang,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "Tile-roofed buildings line an open market courtyard. Vietnam.",
+    "clue": "This is the market in Đồng Văn, in northern Vietnam.",
+    "hard": true,
+    "credit": "Dong Van market,tt Dong Van , Hagiang, Việt Nam - panoramio · trungydang · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      462
+    ],
+    "sha256": "7240cab1bc31d966d084a55123a14e563bc12ba8d6dd125dfb7ce05147626e4f",
+    "distractors": [
+      "Thailand",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-vietnam-7240cab1bc31.jpg",
+    "neutralAlt": "Tile-roofed buildings line an open market courtyard."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Bangladesh national martyrs memorial Savar",
+    "title": "Jatiyo Smriti Soudho, Savar",
+    "photographer": "P.K.Niyogi",
+    "filename": "country-classroom-bangladesh-37fffddb058f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jatiyo_Smriti_Soudho,_Savar.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "A sharp triangular monument rises above a broad brick plaza. Bangladesh.",
+    "clue": "This is the National Martyrs’ Memorial at Savar.",
+    "hard": true,
+    "credit": "Jatiyo Smriti Soudho, Savar · P.K.Niyogi · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "37fffddb058f4a88655b11b4bc9597deac05674b56c89bd249088a14acacb42c",
+    "distractors": [
+      "India",
+      "Nepal"
+    ],
+    "image": "art/country-classroom-bangladesh-37fffddb058f.jpg",
+    "neutralAlt": "A sharp triangular monument rises above a broad brick plaza."
+  },
+  {
+    "country": "Nepal",
+    "place": "Ilam tea garden",
+    "title": "Tea garden kanyam ilam,nepal",
+    "photographer": "Hari gurung77",
+    "filename": "country-classroom-nepal-15c0c153c5bd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_garden_kanyam_ilam,nepal.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Rows of tea bushes cover a green hillside dotted with trees. Nepal.",
+    "clue": "These tea gardens are at Kanyam in Ilam, in eastern Nepal.",
+    "hard": true,
+    "credit": "Tea garden kanyam ilam,nepal · Hari gurung77 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      797
+    ],
+    "sha256": "15c0c153c5bd20266ddd133a5d9ef2b612d6e6d3ff239ca2304a2ef2fd5ebc38",
+    "distractors": [
+      "India",
+      "Japan"
+    ],
+    "image": "art/country-classroom-nepal-15c0c153c5bd.jpg",
+    "neutralAlt": "Rows of tea bushes cover a green hillside dotted with trees."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Pyin Oo Lwin railway",
+    "title": "The Candacraig Hotel Pyin Oo Lwin (Maymyo), Myanmar (15370283547)",
+    "photographer": "Clay Gilliland",
+    "filename": "country-classroom-myanmar-e9678313f052.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Candacraig_Hotel_Pyin_Oo_Lwin_(Maymyo),_Myanmar_(15370283547).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "A large house has a red gable and a row of tall windows. Myanmar.",
+    "clue": "This is the Candacraig building in the hill town of Pyin Oo Lwin.",
+    "hard": true,
+    "credit": "The Candacraig Hotel Pyin Oo Lwin (Maymyo), Myanmar (15370283547) · Clay Gilliland · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "e9678313f05269d730ba48911bb3d525ed3d078f9058c1b3ad7f1b73e98d48a2",
+    "distractors": [
+      "Cambodia",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-myanmar-e9678313f052.jpg",
+    "neutralAlt": "A large house has a red gable and a row of tall windows."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Hatton Sri Lanka tea",
+    "title": "Beauty of Sri Lanka Tea Plantation",
+    "photographer": "Sendaru Perera",
+    "filename": "country-classroom-sri-lanka-fb4102b4edf3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beauty_of_Sri_Lanka_Tea_Plantation.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Rows of tea bushes cover a rolling green slope. Sri Lanka.",
+    "clue": "This tea-growing landscape is near Hatton.",
+    "hard": true,
+    "credit": "Beauty of Sri Lanka Tea Plantation · Sendaru Perera · Wikimedia Commons · Resized",
+    "dimensions": [
+      1026,
+      756
+    ],
+    "sha256": "fb4102b4edf36da457d9cf8a242cfc51977e352642ba52d4bd28f071b906684e",
+    "distractors": [
+      "Bangladesh",
+      "Indonesia"
+    ],
+    "image": "art/country-classroom-sri-lanka-fb4102b4edf3.jpg",
+    "neutralAlt": "Rows of tea bushes cover a rolling green slope."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Khai Dinh Tomb Hue",
+    "title": "Khai Dinh tomb Hue (27767136409)",
+    "photographer": "dronepicr",
+    "filename": "country-classroom-vietnam-d93208413f01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Khai_Dinh_tomb_Hue_(27767136409).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Wide stone steps climb to a hillside complex. Vietnam.",
+    "clue": "This is the tomb of Emperor Khải Định near Huế.",
+    "hard": true,
+    "credit": "Khai Dinh tomb Hue (27767136409) · dronepicr · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "d93208413f01b39b55814801857d41a5d97b299f23ed792750a9651c976eb0ec",
+    "distractors": [
+      "Laos",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-vietnam-d93208413f01.jpg",
+    "neutralAlt": "Wide stone steps climb to a hillside complex."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Bangladesh Padma Bridge",
+    "title": "The padma bridge 02",
+    "photographer": "Azim Khan Ronnie",
+    "filename": "country-classroom-bangladesh-a9c8f4425ca8.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_padma_bridge_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A long steel bridge stretches across a very wide river. Bangladesh.",
+    "clue": "This is the Padma Bridge, crossing the Padma River.",
+    "hard": true,
+    "credit": "The padma bridge 02 · Azim Khan Ronnie · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      899
+    ],
+    "sha256": "a9c8f4425ca8f3589516d61f4eb292a9fa16fcd717333fa54f1892b979af04f1",
+    "distractors": [
+      "Pakistan",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-bangladesh-a9c8f4425ca8.jpg",
+    "neutralAlt": "A long steel bridge stretches across a very wide river."
+  },
+  {
+    "country": "Nepal",
+    "place": "Janaki Mandir Janakpur",
+    "title": "Janaki Mandir of Janakpur, Nepal",
+    "photographer": "Nirmal Dulal",
+    "filename": "country-classroom-nepal-ecf4d4de74d4.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Janaki_Mandir_of_Janakpur,_Nepal.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Many little towers and arched windows decorate a white building. Nepal.",
+    "clue": "This is Janaki Mandir, a Hindu temple in Janakpur.",
+    "hard": true,
+    "credit": "Janaki Mandir of Janakpur, Nepal · Nirmal Dulal · Wikimedia Commons · Resized",
+    "dimensions": [
+      1195,
+      900
+    ],
+    "sha256": "ecf4d4de74d472de7647a0f18b96dda89006ad7aac6efadcdc48a10c3b9084a2",
+    "distractors": [
+      "Pakistan",
+      "Bhutan"
+    ],
+    "image": "art/country-classroom-nepal-ecf4d4de74d4.jpg",
+    "neutralAlt": "Many little towers and arched windows decorate a white building."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Saddan Cave Hpa An",
+    "title": "Saddan Cave-20",
+    "photographer": "PsamatheM",
+    "filename": "country-classroom-myanmar-3ec5e66dfb7e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saddan_Cave-20.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A gold shrine stands under the rocky ceiling of a cave. Myanmar.",
+    "clue": "This is Saddan Cave, near Hpa-An.",
+    "hard": true,
+    "credit": "Saddan Cave-20 · PsamatheM · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "3ec5e66dfb7e585b5b3e3e098f718314de278ec9e09894218b75168a811e1beb",
+    "distractors": [
+      "Vietnam",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-myanmar-3ec5e66dfb7e.jpg",
+    "neutralAlt": "A gold shrine stands under the rocky ceiling of a cave."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Jami Ul-Alfar Mosque Colombo",
+    "title": "Jamiul Alfar Jummah Masjid (44329557862)",
+    "photographer": "David Stanley from Nanaimo, Canada",
+    "filename": "country-classroom-sri-lanka-43a59a045857.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jamiul_Alfar_Jummah_Masjid_(44329557862).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A red and white building has striped arches and ornate towers. Sri Lanka.",
+    "clue": "This is the Jami Ul-Alfar Mosque in Colombo, often called the Red Mosque.",
+    "hard": true,
+    "credit": "Jamiul Alfar Jummah Masjid (44329557862) · David Stanley from Nanaimo, Canada · Wikimedia Commons · Resized",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "sha256": "43a59a045857ba5e2c1d209fa9b52103e610c6fc9f728ad589de9dcae705b001",
+    "distractors": [
+      "Myanmar",
+      "India"
+    ],
+    "image": "art/country-classroom-sri-lanka-43a59a045857.jpg",
+    "neutralAlt": "A red and white building has striped arches and ornate towers."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Mui Ne fishing village",
+    "title": "Vietnam, Mui Ne harbor, Vietnamese women at work",
+    "photographer": "Vyacheslav Argenberg",
+    "filename": "country-classroom-vietnam-2ed2d75bd386.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vietnam,_Mui_Ne_harbor,_Vietnamese_women_at_work.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Round basket boats rest on a beach, with more boats out on the water. Vietnam.",
+    "clue": "This is the fishing harbor at Mũi Né.",
+    "hard": true,
+    "credit": "Vietnam, Mui Ne harbor, Vietnamese women at work · Vyacheslav Argenberg · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "2ed2d75bd3862b3dab3e8b3a492f2ea1fecfbb1547cfbf029922ce11f2d1a508",
+    "distractors": [
+      "Cambodia",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-vietnam-2ed2d75bd386.jpg",
+    "neutralAlt": "Round basket boats rest on a beach, with more boats out on the water."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Chandranath Hill Sitakunda",
+    "title": "Chandranath Hill Sitakunda",
+    "photographer": "Md. Ekram Hossain Bhuiyan",
+    "filename": "country-classroom-bangladesh-9b27d2d129da.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandranath_Hill_Sitakunda.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A ridge with green trees rises above a wide plain. Bangladesh.",
+    "clue": "This is Chandranath Hill at Sitakunda.",
+    "hard": true,
+    "credit": "Chandranath Hill Sitakunda · Md. Ekram Hossain Bhuiyan · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "9b27d2d129dabe4ab6f750f53084157dff170b4405412972fb7dce259a354ae3",
+    "distractors": [
+      "Nepal",
+      "India"
+    ],
+    "image": "art/country-classroom-bangladesh-9b27d2d129da.jpg",
+    "neutralAlt": "A ridge with green trees rises above a wide plain."
+  },
+  {
+    "country": "Nepal",
+    "place": "Jomsom",
+    "title": "Jomsom Airport, Mustang, Nepal",
+    "photographer": "Vyacheslav Argenberg",
+    "filename": "country-classroom-nepal-98731c0afe69.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jomsom_Airport,_Mustang,_Nepal.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Small airport buildings sit in a valley below steep mountains. Nepal.",
+    "clue": "This is Jomsom Airport in the Mustang District.",
+    "hard": true,
+    "credit": "Jomsom Airport, Mustang, Nepal · Vyacheslav Argenberg · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "98731c0afe699d695c6e73207155dd08b841bab7336940d362a6d609f443924a",
+    "distractors": [
+      "Japan",
+      "India"
+    ],
+    "image": "art/country-classroom-nepal-98731c0afe69.jpg",
+    "neutralAlt": "Small airport buildings sit in a valley below steep mountains."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Shwezigon Pagoda Bagan",
+    "title": "Shwezigon-Bagan-Myanmar-02-gje",
+    "photographer": "Gerd Eichmann",
+    "filename": "country-classroom-myanmar-de5c85b26662.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shwezigon-Bagan-Myanmar-02-gje.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A broad gold stupa rises above a white courtyard wall. Myanmar.",
+    "clue": "This is Shwezigon Pagoda in Nyaung-U, near Bagan.",
+    "hard": true,
+    "credit": "Shwezigon-Bagan-Myanmar-02-gje · Gerd Eichmann · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "de5c85b26662073af682b7e3ff4ce2c1b7d6c256568851c7b431e636af945550",
+    "distractors": [
+      "Sri Lanka",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-myanmar-de5c85b26662.jpg",
+    "neutralAlt": "A broad gold stupa rises above a white courtyard wall."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Kalpitiya",
+    "title": "Ruins of wall inside - Kalpitiya Dutch Fort in Sri Lanka",
+    "photographer": "Nishantha Subash",
+    "filename": "country-classroom-sri-lanka-90cb7faa55e1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_wall_inside_-_Kalpitiya_Dutch_Fort_in_Sri_Lanka.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A weathered stone wall has a jagged opening in the middle. Sri Lanka.",
+    "clue": "This wall is part of the Dutch Fort at Kalpitiya.",
+    "hard": true,
+    "credit": "Ruins of wall inside - Kalpitiya Dutch Fort in Sri Lanka · Nishantha Subash · Wikimedia Commons · Resized",
+    "dimensions": [
+      960,
+      640
+    ],
+    "sha256": "90cb7faa55e134217bc66fbffbd88763f51b58dc71e62a526fbea9847096cd62",
+    "distractors": [
+      "Indonesia",
+      "Bangladesh"
+    ],
+    "image": "art/country-classroom-sri-lanka-90cb7faa55e1.jpg",
+    "neutralAlt": "A weathered stone wall has a jagged opening in the middle."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Phat Diem Cathedral",
+    "title": "Phat Diem Cathedral (font)",
+    "photographer": "Hoangvantoanajc",
+    "filename": "country-classroom-vietnam-8df4361a9dc9.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Phat_Diem_Cathedral_(font).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A stone facade has arched doorways and roofs that curve upward. Vietnam.",
+    "clue": "This is Phát Diệm Cathedral in Ninh Bình Province.",
+    "hard": true,
+    "credit": "Phat Diem Cathedral (font) · Hoangvantoanajc · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      797
+    ],
+    "sha256": "8df4361a9dc9bec44a70d0e005e64698cb5c1ebc64b727bd12494bc114921c0d",
+    "distractors": [
+      "Myanmar",
+      "Laos"
+    ],
+    "image": "art/country-classroom-vietnam-8df4361a9dc9.jpg",
+    "neutralAlt": "A stone facade has arched doorways and roofs that curve upward."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Choto Sona Mosque",
+    "title": "Choto Sona Mosque - East South exposure",
+    "photographer": "Rocky Masum",
+    "filename": "country-classroom-bangladesh-e8e97f4eb2a7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Choto_Sona_Mosque_-_East_South_exposure.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A rectangular stone building has repeated arches and a row of low domes. Bangladesh.",
+    "clue": "This is the Choto Sona Mosque near the old city of Gaur.",
+    "hard": true,
+    "credit": "Choto Sona Mosque - East South exposure · Rocky Masum · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "e8e97f4eb2a7d860653147778ff51b38ab3886e9593562a4e45dd406ad6ca8c8",
+    "distractors": [
+      "Sri Lanka",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-bangladesh-e8e97f4eb2a7.jpg",
+    "neutralAlt": "A rectangular stone building has repeated arches and a row of low domes."
+  },
+  {
+    "country": "Nepal",
+    "place": "Kagbeni",
+    "title": "Kagbeni Mustang District Nepal",
+    "photographer": "Saddam19",
+    "filename": "country-classroom-nepal-0a158669e875.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kagbeni_Mustang_District_Nepal.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A wide riverbed runs through a valley surrounded by bare mountains. Nepal.",
+    "clue": "This is the landscape around Kagbeni in Mustang.",
+    "hard": true,
+    "credit": "Kagbeni Mustang District Nepal · Saddam19 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "0a158669e875948d900c5b14932749a06949d008be19e95b47faab202afa6b8e",
+    "distractors": [
+      "Bhutan",
+      "India"
+    ],
+    "image": "art/country-classroom-nepal-0a158669e875.jpg",
+    "neutralAlt": "A wide riverbed runs through a valley surrounded by bare mountains."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Thatbyinnyu Temple Bagan",
+    "title": "Bagan, Myanmar, Thatbyinnyu Temple",
+    "photographer": "Vyacheslav Argenberg",
+    "filename": "country-classroom-myanmar-0f9f191a6bae.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bagan,_Myanmar,_Thatbyinnyu_Temple.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "A pale tower with a pointed top rises above dense green trees. Myanmar.",
+    "clue": "This is Thatbyinnyu Temple in Bagan.",
+    "hard": true,
+    "credit": "Bagan, Myanmar, Thatbyinnyu Temple · Vyacheslav Argenberg · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "0f9f191a6bae2f0b01704945a3d4bddede9e5f8b35e4f3036b015f22674c4282",
+    "distractors": [
+      "Thailand",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-myanmar-0f9f191a6bae.jpg",
+    "neutralAlt": "A pale tower with a pointed top rises above dense green trees."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Kuttam Pokuna Anuradhapura",
+    "title": "Kuttam Pokuna (Twin Pools) in Anuradhapura Sri Lanka",
+    "photographer": "Icaptures84",
+    "filename": "country-classroom-sri-lanka-af9994818197.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuttam_Pokuna_(Twin_Pools)_in_Anuradhapura_Sri_Lanka.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Steps lead into a long pool between low masonry walls. Sri Lanka.",
+    "clue": "This is Kuttam Pokuna, the Twin Ponds at Anuradhapura.",
+    "hard": true,
+    "credit": "Kuttam Pokuna (Twin Pools) in Anuradhapura Sri Lanka · Icaptures84 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "af9994818197340c151172328505f855832b8fb3bec28ae129b61bbce7b6d3f5",
+    "distractors": [
+      "India",
+      "Bangladesh"
+    ],
+    "image": "art/country-classroom-sri-lanka-af9994818197.jpg",
+    "neutralAlt": "Steps lead into a long pool between low masonry walls."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Po Nagar temple",
+    "title": "04052023 Ponagar Hindu temples complex, Nha Trang Vietnam - 240",
+    "photographer": "Ms Sarah Welch",
+    "filename": "country-classroom-vietnam-e7f1637117af.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:04052023_Ponagar_Hindu_temples_complex,_Nha_Trang_Vietnam_-_240.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Red-brick towers with pointed tops stand beneath a blue sky. Vietnam.",
+    "clue": "These are the Po Nagar Cham towers in Nha Trang.",
+    "hard": true,
+    "credit": "04052023 Ponagar Hindu temples complex, Nha Trang Vietnam - 240 · Ms Sarah Welch · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "e7f1637117afb027f29b75e7a07a8d59a8c44f321b5369e355a63423a8ff85e0",
+    "distractors": [
+      "Thailand",
+      "Laos"
+    ],
+    "image": "art/country-classroom-vietnam-e7f1637117af.jpg",
+    "neutralAlt": "Red-brick towers with pointed tops stand beneath a blue sky."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Curzon Hall Dhaka",
+    "title": "Curzon Hall - Northern Facade - University of Dhaka - Dhaka 2015-05-31 1992",
+    "photographer": "Biswarup Ganguly",
+    "filename": "country-classroom-bangladesh-95b565111970.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Curzon_Hall_-_Northern_Facade_-_University_of_Dhaka_-_Dhaka_2015-05-31_1992.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "Palm trees frame a red-brick building with tall arches and small towers. Bangladesh.",
+    "clue": "This is Curzon Hall at the University of Dhaka.",
+    "hard": true,
+    "credit": "Curzon Hall - Northern Facade - University of Dhaka - Dhaka 2015-05-31 1992 · Biswarup Ganguly · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      798
+    ],
+    "sha256": "95b565111970c58a5e8bda87250fe41401ddc5e717740ab6f62314e82d20dd95",
+    "distractors": [
+      "India",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-bangladesh-95b565111970.jpg",
+    "neutralAlt": "Palm trees frame a red-brick building with tall arches and small towers."
+  },
+  {
+    "country": "Nepal",
+    "place": "Khokana",
+    "title": "Rudrayani Temple Khokana Lalitpur Nepal Rajesh Dhungana (10)",
+    "photographer": "Rajesh Dhungana",
+    "filename": "country-classroom-nepal-b9d157ef4667.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rudrayani_Temple_Khokana_Lalitpur_Nepal_Rajesh_Dhungana_(10).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A small temple with stacked roofs stands beside brick houses. Nepal.",
+    "clue": "This is Rudrayani Temple in Khokana, in the Kathmandu Valley.",
+    "hard": true,
+    "credit": "Rudrayani Temple Khokana Lalitpur Nepal Rajesh Dhungana (10) · Rajesh Dhungana · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      816
+    ],
+    "sha256": "b9d157ef466752d7a0eb485a9e97fd21a7359f2ef2bdbab0b169cbed3172a43e",
+    "distractors": [
+      "India",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-nepal-b9d157ef4667.jpg",
+    "neutralAlt": "A small temple with stacked roofs stands beside brick houses."
+  },
+  {
+    "country": "Myanmar",
+    "place": "U Min Thonze Sagaing",
+    "title": "U Min Thonze-Sagaing-Myanmar-02-gje",
+    "photographer": "Gerd Eichmann",
+    "filename": "country-classroom-myanmar-fcd909f9892a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:U_Min_Thonze-Sagaing-Myanmar-02-gje.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A curved row of seated statues lines a covered passage. Myanmar.",
+    "clue": "This is U Min Thonze in the Sagaing Hills.",
+    "hard": true,
+    "credit": "U Min Thonze-Sagaing-Myanmar-02-gje · Gerd Eichmann · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "fcd909f9892ae69eac82d05ae94a88c45aaf73469cb532cfd190b60744cfbb20",
+    "distractors": [
+      "Cambodia",
+      "Vietnam"
+    ],
+    "image": "art/country-classroom-myanmar-fcd909f9892a.jpg",
+    "neutralAlt": "A curved row of seated statues lines a covered passage."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Mahiyanganaya",
+    "title": "Sorabora Wewa or Sorabora Lake located in Mahiyanganaya, Sri Lanka",
+    "photographer": "PurpleUnicorn 95",
+    "filename": "country-classroom-sri-lanka-4bb8b6453a23.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sorabora_Wewa_or_Sorabora_Lake_located_in_Mahiyanganaya,_Sri_Lanka.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A spreading tree frames a blue lake and low hills. Sri Lanka.",
+    "clue": "This is Sorabora Wewa, a reservoir near Mahiyanganaya.",
+    "hard": true,
+    "credit": "Sorabora Wewa or Sorabora Lake located in Mahiyanganaya, Sri Lanka · PurpleUnicorn 95 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "4bb8b6453a23168a399335d96360d361f55ec49fa2d4cd888119389cb8804886",
+    "distractors": [
+      "Bangladesh",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-sri-lanka-4bb8b6453a23.jpg",
+    "neutralAlt": "A spreading tree frames a blue lake and low hills."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Pu Luong",
+    "title": "Pù Luông - 03",
+    "photographer": "Benjamin Smith",
+    "filename": "country-classroom-vietnam-77fb3b673524.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B9_Lu%C3%B4ng_-_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A person sits at a wooden loom with strands of thread stretched across it. Vietnam.",
+    "clue": "This weaving scene was photographed in Pù Luông, in Thanh Hóa Province.",
+    "hard": true,
+    "credit": "Pù Luông - 03 · Benjamin Smith · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      802
+    ],
+    "sha256": "77fb3b673524ae8620e8bc37d1cadd7f7dfbf04ed45819551c4edb9f3f53cc7f",
+    "distractors": [
+      "Laos",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-vietnam-77fb3b673524.jpg",
+    "neutralAlt": "A person sits at a wooden loom with strands of thread stretched across it."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Dhaka Kamalapur Railway Station",
+    "title": "Kamalapur Railway Station,Dhaka",
+    "photographer": "Jamshed Aziz Omi",
+    "filename": "country-classroom-bangladesh-0d3021593f29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamalapur_Railway_Station,Dhaka.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A row of broad curved roofs is lit up in the evening. Bangladesh.",
+    "clue": "This is Kamalapur Railway Station in Dhaka.",
+    "hard": true,
+    "credit": "Kamalapur Railway Station,Dhaka · Jamshed Aziz Omi · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "0d3021593f29a5505d02c234ddeb88f283e7c14d360bc06b9372aaf2af13ea5b",
+    "distractors": [
+      "Pakistan",
+      "Nepal"
+    ],
+    "image": "art/country-classroom-bangladesh-0d3021593f29.jpg",
+    "neutralAlt": "A row of broad curved roofs is lit up in the evening."
+  },
+  {
+    "country": "Nepal",
+    "place": "Khumjung",
+    "title": "Khumjung, Nepal",
+    "photographer": "Tom Ek",
+    "filename": "country-classroom-nepal-9a5b12a44d0f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Khumjung,_Nepal.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "A stony valley opens up toward snowy mountains under bright clouds. Nepal.",
+    "clue": "This view is from Khumjung in the Everest region.",
+    "hard": true,
+    "credit": "Khumjung, Nepal · Tom Ek · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "9a5b12a44d0f67a9561d39cb949679a3a5e119e2041d698553e4be8ee34c78d2",
+    "distractors": [
+      "Pakistan",
+      "Japan"
+    ],
+    "image": "art/country-classroom-nepal-9a5b12a44d0f.jpg",
+    "neutralAlt": "A stony valley opens up toward snowy mountains under bright clouds."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Htilominlo Temple Bagan",
+    "title": "20160801 - Htilominlo Temple, Bagan, Myanmar - 6718",
+    "photographer": "Jakub Hałun",
+    "filename": "country-classroom-myanmar-6cabeaa70d60.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20160801_-_Htilominlo_Temple,_Bagan,_Myanmar_-_6718.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A large red-brick temple rises beyond a row of smaller towers. Myanmar.",
+    "clue": "This is Htilominlo Temple in Bagan.",
+    "hard": true,
+    "credit": "20160801 - Htilominlo Temple, Bagan, Myanmar - 6718 · Jakub Hałun · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      798
+    ],
+    "sha256": "6cabeaa70d6030737c1486f9ff7cef5e43220de64b733a3ffaf8a6fe5905c870",
+    "distractors": [
+      "Vietnam",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-myanmar-6cabeaa70d60.jpg",
+    "neutralAlt": "A large red-brick temple rises beyond a row of smaller towers."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Negombo fish market",
+    "title": "Negombo Fish Market (43766738174)",
+    "photographer": "David Stanley from Nanaimo, Canada",
+    "filename": "country-classroom-sri-lanka-96e467c0608b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Negombo_Fish_Market_(43766738174).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "People and baskets line the shore beside the water. Sri Lanka.",
+    "clue": "This is the fish market at Negombo.",
+    "hard": true,
+    "credit": "Negombo Fish Market (43766738174) · David Stanley from Nanaimo, Canada · Wikimedia Commons · Resized",
+    "dimensions": [
+      1024,
+      768
+    ],
+    "sha256": "96e467c0608b0d4e4817f221e278ed7a7a50c710d553313616054f4beb466091",
+    "distractors": [
+      "Myanmar",
+      "Indonesia"
+    ],
+    "image": "art/country-classroom-sri-lanka-96e467c0608b.jpg",
+    "neutralAlt": "People and baskets line the shore beside the water."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Thien Mu Pagoda Hue",
+    "title": "Hue Thien Mu-Pagoda",
+    "photographer": "Dominik Tefert",
+    "filename": "country-classroom-vietnam-41ad74d42188.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hue_Thien_Mu-Pagoda.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "A tall, tiered tower stands between gate pillars and trees. Vietnam.",
+    "clue": "This is Thiên Mụ Pagoda in Huế.",
+    "hard": true,
+    "credit": "Hue Thien Mu-Pagoda · Dominik Tefert · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "41ad74d42188a4d654e71f20c8bee82b9582c78f449a81ca369348ab6346ea23",
+    "distractors": [
+      "Cambodia",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-vietnam-41ad74d42188.jpg",
+    "neutralAlt": "A tall, tiered tower stands between gate pillars and trees."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Dhaka rickshaw",
+    "title": "Rickshaw Parking at Dhaka (9601873282)",
+    "photographer": "Nasir Khan Saikat @ flickr from Dhaka, Bangladesh",
+    "filename": "country-classroom-bangladesh-b9ad3b413b35.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rickshaw_Parking_at_Dhaka_(9601873282).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Cycle rickshaws with bright blue covers are parked in a row. Bangladesh.",
+    "clue": "This is a rickshaw parking area in Dhaka.",
+    "hard": true,
+    "credit": "Rickshaw Parking at Dhaka (9601873282) · Nasir Khan Saikat @ flickr from Dhaka, Bangladesh · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "b9ad3b413b3501f18b9be679d92efe1c78c6767f115ef4359c341092cd1e6be4",
+    "distractors": [
+      "Nepal",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-bangladesh-b9ad3b413b35.jpg",
+    "neutralAlt": "Cycle rickshaws with bright blue covers are parked in a row."
+  },
+  {
+    "country": "Nepal",
+    "place": "Kirtipur",
+    "title": "Kirtipur, Nepal in 2015",
+    "photographer": "jafsegal (Thanks for the 5 million views)",
+    "filename": "country-classroom-nepal-4c8b74cd4154.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kirtipur,_Nepal_in_2015.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Brick buildings and small shrines border a narrow lane. Nepal.",
+    "clue": "This is a lane in Kirtipur, in the Kathmandu Valley.",
+    "hard": true,
+    "credit": "Kirtipur, Nepal in 2015 · jafsegal (Thanks for the 5 million views) · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "4c8b74cd4154e1bbc4a3da947f73d834b898d2bdbf36d8bffdc2d4eec80973ff",
+    "distractors": [
+      "Japan",
+      "Bhutan"
+    ],
+    "image": "art/country-classroom-nepal-4c8b74cd4154.jpg",
+    "neutralAlt": "Brick buildings and small shrines border a narrow lane."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Indein Inle",
+    "title": "20160805 Shwe Indein Pagoda 8104",
+    "photographer": "Jakub Hałun",
+    "filename": "country-classroom-myanmar-2409914098b9.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20160805_Shwe_Indein_Pagoda_8104.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Weathered brick towers stand close together on a low ridge. Myanmar.",
+    "clue": "These old stupas are at Indein, near Inle Lake.",
+    "hard": true,
+    "credit": "20160805 Shwe Indein Pagoda 8104 · Jakub Hałun · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      795
+    ],
+    "sha256": "2409914098b937f30c3ad82ca75b09d4292908c37c3c643aedff4f1c05ab639a",
+    "distractors": [
+      "Sri Lanka",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-myanmar-2409914098b9.jpg",
+    "neutralAlt": "Weathered brick towers stand close together on a low ridge."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Ritigala",
+    "title": "Monastery-Ritigala-SriLanka",
+    "photographer": "Prof Ranga Sai",
+    "filename": "country-classroom-sri-lanka-cde42d20d2b3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monastery-Ritigala-SriLanka.png",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Low stone foundations sit in a clearing surrounded by trees. Sri Lanka.",
+    "clue": "These are monastery ruins in the Ritigala forest.",
+    "hard": true,
+    "credit": "Monastery-Ritigala-SriLanka · Prof Ranga Sai · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      797
+    ],
+    "sha256": "cde42d20d2b3eb30783710beffff9694f358e025e0dc7de23035b2c7251c4600",
+    "distractors": [
+      "Indonesia",
+      "India"
+    ],
+    "image": "art/country-classroom-sri-lanka-cde42d20d2b3.jpg",
+    "neutralAlt": "Low stone foundations sit in a clearing surrounded by trees."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Tra Su forest",
+    "title": "Trà sư, rừng tràm, tinh bien chaudoc, angiang, vietnam - panoramio",
+    "photographer": "trungydang",
+    "filename": "country-classroom-vietnam-2bd5b8306ed0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tr%C3%A0_s%C6%B0,_r%E1%BB%ABng_tr%C3%A0m,_tinh_bien_chaudoc,_angiang,_vietnam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "A narrow channel leads through a forest beside brightly colored boats. Vietnam.",
+    "clue": "This is Trà Sư, a flooded forest in An Giang Province.",
+    "hard": true,
+    "credit": "Trà sư, rừng tràm, tinh bien chaudoc, angiang, vietnam - panoramio · trungydang · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      655
+    ],
+    "sha256": "2bd5b8306ed086612805ec287ebdc5d9534e910363ec96eddd6fa27631a0b0a4",
+    "distractors": [
+      "Myanmar",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-vietnam-2bd5b8306ed0.jpg",
+    "neutralAlt": "A narrow channel leads through a forest beside brightly colored boats."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Dhakeshwari Temple Dhaka",
+    "title": "Dhakeshwari Mandir - South-western View - Dhakeshwari National Temple Complex - Dhaka 2015-05-31 2683",
+    "photographer": "Biswarup Ganguly",
+    "filename": "country-classroom-bangladesh-912892a19300.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhakeshwari_Mandir_-_South-western_View_-_Dhakeshwari_National_Temple_Complex_-_Dhaka_2015-05-31_2683.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "A small pink-and-white shrine with a rounded roof stands beside a courtyard. Bangladesh.",
+    "clue": "This is part of Dhakeshwari Temple in Dhaka.",
+    "hard": true,
+    "credit": "Dhakeshwari Mandir - South-western View - Dhakeshwari National Temple Complex - Dhaka 2015-05-31 2683 · Biswarup Ganguly · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      798
+    ],
+    "sha256": "912892a19300c57414acce0bc1575b277821595a52df8aa868acccc24e190c9d",
+    "distractors": [
+      "Sri Lanka",
+      "India"
+    ],
+    "image": "art/country-classroom-bangladesh-912892a19300.jpg",
+    "neutralAlt": "A small pink-and-white shrine with a rounded roof stands beside a courtyard."
+  },
+  {
+    "country": "Nepal",
+    "place": "Marpha",
+    "title": "338a Marpha, Nepal 1971 (51276711885)",
+    "photographer": "wilford peloquin",
+    "filename": "country-classroom-nepal-ac3fb2f0b097.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:338a_Marpha,_Nepal_1971_(51276711885).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Buildings are clustered on a dry slope above green fields. Nepal.",
+    "clue": "This is Marpha, a village in the Kali Gandaki Valley.",
+    "hard": true,
+    "credit": "338a Marpha, Nepal 1971 (51276711885) · wilford peloquin · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      808
+    ],
+    "sha256": "ac3fb2f0b097d81075b2ed0626a9121b5f6f8809bf2018aa8ca3e8ea7e88dbd1",
+    "distractors": [
+      "Bhutan",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-nepal-ac3fb2f0b097.jpg",
+    "neutralAlt": "Buildings are clustered on a dry slope above green fields."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Inwa Bagaya Monastery",
+    "title": "Bagaya Monastery 01",
+    "photographer": "Christophe95",
+    "filename": "country-classroom-myanmar-42587351527e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bagaya_Monastery_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A dark wooden building with red-edged roofs stands on raised posts. Myanmar.",
+    "clue": "This is Bagaya Monastery in Inwa.",
+    "hard": true,
+    "credit": "Bagaya Monastery 01 · Christophe95 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "42587351527e0a0c8c8a36c24ce35ded0c7d4c29b153d68b334111b4beac9749",
+    "distractors": [
+      "Thailand",
+      "Vietnam"
+    ],
+    "image": "art/country-classroom-myanmar-42587351527e.jpg",
+    "neutralAlt": "A dark wooden building with red-edged roofs stands on raised posts."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Seema Malaka Colombo",
+    "title": "Seema Malaka temple",
+    "photographer": "AKS.9955",
+    "filename": "country-classroom-sri-lanka-55127c405f0f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Seema_Malaka_temple.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A dark-roofed pavilion faces a walkway across the water. Sri Lanka.",
+    "clue": "This is Seema Malaka, a temple pavilion on Beira Lake in Colombo.",
+    "hard": true,
+    "credit": "Seema Malaka temple · AKS.9955 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      769
+    ],
+    "sha256": "55127c405f0fc97cf50ed5a4f3f3a47a448bcc8f8e7904fa3b973ad791c9e859",
+    "distractors": [
+      "India",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-sri-lanka-55127c405f0f.jpg",
+    "neutralAlt": "A dark-roofed pavilion faces a walkway across the water."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Vinh Trang Pagoda",
+    "title": "Vinh Trang Pagoda (25761690413)",
+    "photographer": "Thomas Louis from Spreitenbach, Switzerland",
+    "filename": "country-classroom-vietnam-7b7583631ec9.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vinh_Trang_Pagoda_(25761690413).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Large plants in pots line the courtyard of a decorated temple. Vietnam.",
+    "clue": "This is Vĩnh Tràng Pagoda in Mỹ Tho.",
+    "hard": true,
+    "credit": "Vinh Trang Pagoda (25761690413) · Thomas Louis from Spreitenbach, Switzerland · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "7b7583631ec93d4e5a610b384c789c0be79aad75014789529f621c062d28271d",
+    "distractors": [
+      "Thailand",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-vietnam-7b7583631ec9.jpg",
+    "neutralAlt": "Large plants in pots line the courtyard of a decorated temple."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Goaldi Mosque Sonargaon",
+    "title": "Goaldi mosque, Sonargaon, Narayanganj",
+    "photographer": "Ferdous",
+    "filename": "country-classroom-bangladesh-3aea4e6882a7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Goaldi_mosque,_Sonargaon,_Narayanganj.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A low brick building has pointed arches and a single round dome. Bangladesh.",
+    "clue": "This is Goaldi Mosque in Sonargaon.",
+    "hard": true,
+    "credit": "Goaldi mosque, Sonargaon, Narayanganj · Ferdous · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "3aea4e6882a711b5651a4a60d4685b640a6b8224170cb005f60206198b949c8c",
+    "distractors": [
+      "India",
+      "Nepal"
+    ],
+    "image": "art/country-classroom-bangladesh-3aea4e6882a7.jpg",
+    "neutralAlt": "A low brick building has pointed arches and a single round dome."
+  },
+  {
+    "country": "Nepal",
+    "place": "Nuwakot Durbar",
+    "title": "Nuwakot Durbar",
+    "photographer": "Sueracepant",
+    "filename": "country-classroom-nepal-9c804c95f3ff.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nuwakot_Durbar.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A tall brick palace has a dark roof with wide eaves. Nepal.",
+    "clue": "This is the palace at Nuwakot Durbar.",
+    "hard": true,
+    "credit": "Nuwakot Durbar · Sueracepant · Wikimedia Commons · Resized",
+    "dimensions": [
+      1029,
+      900
+    ],
+    "sha256": "9c804c95f3ffdba0a0bed90b07b3f80de9b532a7bfa9a1cdf7602ed72ba45533",
+    "distractors": [
+      "India",
+      "Japan"
+    ],
+    "image": "art/country-classroom-nepal-9c804c95f3ff.jpg",
+    "neutralAlt": "A tall brick palace has a dark roof with wide eaves."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Kalaw market",
+    "title": "Kalaw market (Myanmar 2013) (11773023484)",
+    "photographer": "Paul Arps from The Netherlands",
+    "filename": "country-classroom-myanmar-8111721b09a0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalaw_market_(Myanmar_2013)_(11773023484).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Bright umbrellas shelter stalls along a crowded market lane. Myanmar.",
+    "clue": "This is a market in Kalaw, a hill town in Shan State.",
+    "hard": true,
+    "credit": "Kalaw market (Myanmar 2013) (11773023484) · Paul Arps from The Netherlands · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "8111721b09a077cc196be4e0edaa3ecc86229748be1135f2865e9782a8818cfa",
+    "distractors": [
+      "Cambodia",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-myanmar-8111721b09a0.jpg",
+    "neutralAlt": "Bright umbrellas shelter stalls along a crowded market lane."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Somawathiya",
+    "title": "Somawathiya Chethiya, Sri Lanka",
+    "photographer": "Anuradha Dullewe Wijeyeratne, 168 / 7, Inner Flower Road, Colombo 7, Sri Lanka. Tel : + 94 11 257 3986 Cellular : + 94 77 761 5870 E - Mail : anuradha.007@live.com",
+    "filename": "country-classroom-sri-lanka-231bbe9078d1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Somawathiya_Chethiya,_Sri_Lanka.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Colorful flags frame the pointed top of a white stupa. Sri Lanka.",
+    "clue": "This is the Somawathiya stupa.",
+    "hard": true,
+    "credit": "Somawathiya Chethiya, Sri Lanka · Anuradha Dullewe Wijeyeratne, 168 / 7, Inner Flower Road, Colombo 7, Sri Lanka. Tel : + 94 11 257 3986 Cellular : + 94 77 761 5870 E - Mail : anuradha.007@live.com · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "231bbe9078d1b687295afe4aeaa479af254d6b66db45f853d3149c3a203df165",
+    "distractors": [
+      "Bangladesh",
+      "Indonesia"
+    ],
+    "image": "art/country-classroom-sri-lanka-231bbe9078d1.jpg",
+    "neutralAlt": "Colorful flags frame the pointed top of a white stupa."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Ben Thanh Market",
+    "title": "Ben Thanh Market, 2023 (01)",
+    "photographer": "Bahnfrend",
+    "filename": "country-classroom-vietnam-bb172849f6e0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ben_Thanh_Market,_2023_(01).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A clock tower stands above an arched entrance facing a wide street. Vietnam.",
+    "clue": "This is Bến Thành Market in Ho Chi Minh City.",
+    "hard": true,
+    "credit": "Ben Thanh Market, 2023 (01) · Bahnfrend · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      674
+    ],
+    "sha256": "bb172849f6e090c543ff809b039517fc9b70e9d6226a12d1507a017e1e949cf3",
+    "distractors": [
+      "Laos",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-vietnam-bb172849f6e0.jpg",
+    "neutralAlt": "A clock tower stands above an arched entrance facing a wide street."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Khan Jahan Ali Tomb Bagerhat",
+    "title": "Khan Jahan Ali Dighi 1",
+    "photographer": "Sadman Rafid",
+    "filename": "country-classroom-bangladesh-1a03ddc98d07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Khan_Jahan_Ali_Dighi_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Palm trees frame a large body of water beside a path. Bangladesh.",
+    "clue": "This is Khan Jahan Ali Dighi, a large pond in Bagerhat.",
+    "hard": true,
+    "credit": "Khan Jahan Ali Dighi 1 · Sadman Rafid · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "1a03ddc98d077ae92086b77b1f38881e3bac9d85f34f1dd5896683e9aeeea3db",
+    "distractors": [
+      "Pakistan",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-bangladesh-1a03ddc98d07.jpg",
+    "neutralAlt": "Palm trees frame a large body of water beside a path."
+  },
+  {
+    "country": "Nepal",
+    "place": "Panauti",
+    "title": "Sankata Temple Panauti Kavreplanchow District Nepal Rajesh Dhungana (9)",
+    "photographer": "Rajesh Dhungana",
+    "filename": "country-classroom-nepal-e0cf83d629f3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sankata_Temple_Panauti_Kavreplanchow_District_Nepal_Rajesh_Dhungana_(9).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A low brick shrine with a dark roof stands against a blue sky. Nepal.",
+    "clue": "This is Sankata Temple in Panauti.",
+    "hard": true,
+    "credit": "Sankata Temple Panauti Kavreplanchow District Nepal Rajesh Dhungana (9) · Rajesh Dhungana · Wikimedia Commons · Resized",
+    "dimensions": [
+      1008,
+      635
+    ],
+    "sha256": "e0cf83d629f35ae6f12fac15befa8f8ca4cb205ff278fb606c41ce55544aa549",
+    "distractors": [
+      "Pakistan",
+      "Bhutan"
+    ],
+    "image": "art/country-classroom-nepal-e0cf83d629f3.jpg",
+    "neutralAlt": "A low brick shrine with a dark roof stands against a blue sky."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Mrauk U Shittaung",
+    "title": "Panorama of Shittaung Paya - Mrauk U (Myuhaung) - Arakan State - Myanmar (Burma) (12231793754)",
+    "photographer": "Adam Jones from Kelowna, BC, Canada",
+    "filename": "country-classroom-myanmar-bbf530fe8969.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Shittaung_Paya_-_Mrauk_U_(Myuhaung)_-_Arakan_State_-_Myanmar_(Burma)_(12231793754).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Low stone walls and rounded towers make up a temple complex. Myanmar.",
+    "clue": "This is Shittaung Temple in Mrauk U, in Rakhine State.",
+    "hard": true,
+    "credit": "Panorama of Shittaung Paya - Mrauk U (Myuhaung) - Arakan State - Myanmar (Burma) (12231793754) · Adam Jones from Kelowna, BC, Canada · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      353
+    ],
+    "sha256": "bbf530fe89693d3b313b15ced8e05e424ab9073d59273fa3638394f19980a69e",
+    "distractors": [
+      "Vietnam",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-myanmar-bbf530fe8969.jpg",
+    "neutralAlt": "Low stone walls and rounded towers make up a temple complex."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "St Clair Falls",
+    "title": "St. Clair's Falls, Talawakelle, Sri Lanka, 20260206 0940 9035",
+    "photographer": "Jakub Hałun",
+    "filename": "country-classroom-sri-lanka-bc830192bc70.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Clair%27s_Falls,_Talawakelle,_Sri_Lanka,_20260206_0940_9035.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Water tumbles down several levels in a wide green valley. Sri Lanka.",
+    "clue": "This is St Clair’s Falls in Sri Lanka’s hill country.",
+    "hard": true,
+    "credit": "St. Clair's Falls, Talawakelle, Sri Lanka, 20260206 0940 9035 · Jakub Hałun · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      796
+    ],
+    "sha256": "bc830192bc701d7efad699a4cb226db7d4378612d3fd84ebfb6e77b6f2e1e7fb",
+    "distractors": [
+      "Myanmar",
+      "India"
+    ],
+    "image": "art/country-classroom-sri-lanka-bc830192bc70.jpg",
+    "neutralAlt": "Water tumbles down several levels in a wide green valley."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Da Lat railway station",
+    "title": "Dalat Bf 1",
+    "photographer": "MPW57",
+    "filename": "country-classroom-vietnam-533ee4c197bb.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dalat_Bf_1.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Three pointed yellow gables rise above the entrance to a station. Vietnam.",
+    "clue": "This is Đà Lạt Railway Station.",
+    "hard": true,
+    "credit": "Dalat Bf 1 · MPW57 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      797
+    ],
+    "sha256": "533ee4c197bbf1191e0ccfc84a4fdd38301459b306c519d2c06d3fbaa4e9885a",
+    "distractors": [
+      "Cambodia",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-vietnam-533ee4c197bb.jpg",
+    "neutralAlt": "Three pointed yellow gables rise above the entrance to a station."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Koromjol Sundarbans",
+    "title": "Koromjol (কড়মজল)",
+    "photographer": "Anjumandana",
+    "filename": "country-classroom-bangladesh-8d13e8943a6d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Koromjol_(%E0%A6%95%E0%A6%A1%E0%A6%BC%E0%A6%AE%E0%A6%9C%E0%A6%B2).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A narrow wooden boardwalk runs through dense trees. Bangladesh.",
+    "clue": "This is a walkway at Koromjol in the Sundarbans mangrove forest.",
+    "hard": true,
+    "credit": "Koromjol (কড়মজল) · Anjumandana · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "8d13e8943a6d8baa40f20e1efbfcc20293be56b2fcd4720bccc7164b4aad2c5c",
+    "distractors": [
+      "Nepal",
+      "India"
+    ],
+    "image": "art/country-classroom-bangladesh-8d13e8943a6d.jpg",
+    "neutralAlt": "A narrow wooden boardwalk runs through dense trees."
+  },
+  {
+    "country": "Nepal",
+    "place": "Patan Golden Temple",
+    "title": "2015-03-30 04-15 Nepal 926 Patan, Lalitpur, Golden Temple (16769604853)",
+    "photographer": "Allie_Caulfield from Germany",
+    "filename": "country-classroom-nepal-a628bec5dd2a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2015-03-30_04-15_Nepal_926_Patan,_Lalitpur,_Golden_Temple_(16769604853).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "A small ornate shrine stands inside a richly decorated courtyard. Nepal.",
+    "clue": "This is the courtyard of the Golden Temple in Patan.",
+    "hard": true,
+    "credit": "2015-03-30 04-15 Nepal 926 Patan, Lalitpur, Golden Temple (16769604853) · Allie_Caulfield from Germany · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "a628bec5dd2a48c02525d84b34f461100364b2a47167580f976cf8026386c62a",
+    "distractors": [
+      "Japan",
+      "India"
+    ],
+    "image": "art/country-classroom-nepal-a628bec5dd2a.jpg",
+    "neutralAlt": "A small ornate shrine stands inside a richly decorated courtyard."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Ngapali beach",
+    "title": "Ngapali Beach, Myanmar (11007417563)",
+    "photographer": "ReflectedSerendipity from United Kingdom",
+    "filename": "country-classroom-myanmar-d805a00033e0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngapali_Beach,_Myanmar_(11007417563).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Small waves wash onto a sandy beach with trees behind it. Myanmar.",
+    "clue": "This is Ngapali Beach, on the Bay of Bengal coast.",
+    "hard": true,
+    "credit": "Ngapali Beach, Myanmar (11007417563) · ReflectedSerendipity from United Kingdom · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "d805a00033e0126f65491fb37c748dbf6b535127bd12b233cbd9d8cbd7ed1bf3",
+    "distractors": [
+      "Sri Lanka",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-myanmar-d805a00033e0.jpg",
+    "neutralAlt": "Small waves wash onto a sandy beach with trees behind it."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Trincomalee Koneswaram temple",
+    "title": "Koneswaram Temple - panoramio",
+    "photographer": "Alexey Komarov",
+    "filename": "country-classroom-sri-lanka-af807d6aed5a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Koneswaram_Temple_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "A large blue statue rises above smaller colorful figures. Sri Lanka.",
+    "clue": "This is Koneswaram Temple in Trincomalee.",
+    "hard": true,
+    "credit": "Koneswaram Temple - panoramio · Alexey Komarov · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "af807d6aed5a72452b3fd54cdc28988b7ea3bb679dd158b054667112a2638e19",
+    "distractors": [
+      "Indonesia",
+      "Bangladesh"
+    ],
+    "image": "art/country-classroom-sri-lanka-af807d6aed5a.jpg",
+    "neutralAlt": "A large blue statue rises above smaller colorful figures."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Hue Thanh Toan Bridge",
+    "title": "Hué Pont Thanh Toàn",
+    "photographer": "Contributeur2019",
+    "filename": "country-classroom-vietnam-35e10880e5ce.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hu%C3%A9_Pont_Thanh_To%C3%A0n.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A tile-roofed wooden bridge stands on posts above a narrow waterway. Vietnam.",
+    "clue": "This is the Thanh Toàn covered bridge near Huế.",
+    "hard": true,
+    "credit": "Hué Pont Thanh Toàn · Contributeur2019 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "35e10880e5ce7b0ddc2e65c51faaf9c4b2959a3e8c6cd4e472fb153235adacc3",
+    "distractors": [
+      "Myanmar",
+      "Laos"
+    ],
+    "image": "art/country-classroom-vietnam-35e10880e5ce.jpg",
+    "neutralAlt": "A tile-roofed wooden bridge stands on posts above a narrow waterway."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Mainamati Shalban Vihara",
+    "title": "Shalban Vihara Mainamati 20260627 185333",
+    "photographer": "Nazmul Hasan510",
+    "filename": "country-classroom-bangladesh-bc060ab76b41.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shalban_Vihara_Mainamati_20260627_185333.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Low brick walls divide a large archaeological site into small rooms. Bangladesh.",
+    "clue": "These are the ruins of Shalban Vihara at Mainamati.",
+    "hard": true,
+    "credit": "Shalban Vihara Mainamati 20260627 185333 · Nazmul Hasan510 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      541
+    ],
+    "sha256": "bc060ab76b41aed26c3df547ae4519128c0b9422d1971963cba6aed01bbdbe26",
+    "distractors": [
+      "Sri Lanka",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-bangladesh-bc060ab76b41.jpg",
+    "neutralAlt": "Low brick walls divide a large archaeological site into small rooms."
+  },
+  {
+    "country": "Nepal",
+    "place": "Pokhara World Peace Pagoda",
+    "title": "Nepal, Pokhara, World Peace Pagoda",
+    "photographer": "Wolkenkratzer",
+    "filename": "country-classroom-nepal-91b9bc86eed4.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nepal,_Pokhara,_World_Peace_Pagoda.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A white domed monument with a gold top rises beyond red flowers. Nepal.",
+    "clue": "This is the World Peace Pagoda above Pokhara.",
+    "hard": true,
+    "credit": "Nepal, Pokhara, World Peace Pagoda · Wolkenkratzer · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "91b9bc86eed40520caa4b52443a66f2c589bb70e372a4c072b5fcd98781e4c89",
+    "distractors": [
+      "Bhutan",
+      "India"
+    ],
+    "image": "art/country-classroom-nepal-91b9bc86eed4.jpg",
+    "neutralAlt": "A white domed monument with a gold top rises beyond red flowers."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Pindaya caves",
+    "title": "Pindaya Caves 0001",
+    "photographer": "Stefan Fussan",
+    "filename": "country-classroom-myanmar-6b0e9c9b7847.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pindaya_Caves_0001.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A stairway climbs the wooded side of a hill toward a cave entrance. Myanmar.",
+    "clue": "This is the approach to the Pindaya Caves in Shan State.",
+    "hard": true,
+    "credit": "Pindaya Caves 0001 · Stefan Fussan · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      774
+    ],
+    "sha256": "6b0e9c9b7847caf3ff00b2b6f8113afa0841e670bed140c4feaf450e11462c20",
+    "distractors": [
+      "Thailand",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-myanmar-6b0e9c9b7847.jpg",
+    "neutralAlt": "A stairway climbs the wooded side of a hill toward a cave entrance."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Kandy Market",
+    "title": "Spice shop in Kandy Market, Sri Lanka",
+    "photographer": "McKay Savage",
+    "filename": "country-classroom-sri-lanka-711582bc86d1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spice_shop_in_Kandy_Market,_Sri_Lanka.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Bags of brightly colored spices hang in rows at a stall. Sri Lanka.",
+    "clue": "This is a spice stall at Kandy Market.",
+    "hard": true,
+    "credit": "Spice shop in Kandy Market, Sri Lanka · McKay Savage · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "711582bc86d168c20fba90786558cdee61db0530d362793534c590d7ea5059b4",
+    "distractors": [
+      "India",
+      "Bangladesh"
+    ],
+    "image": "art/country-classroom-sri-lanka-711582bc86d1.jpg",
+    "neutralAlt": "Bags of brightly colored spices hang in rows at a stall."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Ngo Dong river Tam Coc",
+    "title": "Tam Coc Sailing",
+    "photographer": "LigerCommon",
+    "filename": "country-classroom-vietnam-b264a116e821.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tam_Coc_Sailing.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Small boats cross a river in front of steep limestone hills. Vietnam.",
+    "clue": "This is the Ngô Đồng River at Tam Cốc, in Ninh Bình Province.",
+    "hard": true,
+    "credit": "Tam Coc Sailing · LigerCommon · Wikimedia Commons · Resized",
+    "dimensions": [
+      1125,
+      900
+    ],
+    "sha256": "b264a116e82134c21f49e152c685c2dc22a634c3b5b97a2dc0ebe6a55a61cb55",
+    "distractors": [
+      "Thailand",
+      "Laos"
+    ],
+    "image": "art/country-classroom-vietnam-b264a116e821.jpg",
+    "neutralAlt": "Small boats cross a river in front of steep limestone hills."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Nafakhum waterfall",
+    "title": "Nafa-Khum water falls view",
+    "photographer": "Masum Ibn Musa",
+    "filename": "country-classroom-bangladesh-0bf9cdb0ef1a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nafa-Khum_water_falls_view.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "White water pours between layers of flat rock. Bangladesh.",
+    "clue": "This is Nafakhum Falls in the Bandarban District.",
+    "hard": true,
+    "credit": "Nafa-Khum water falls view · Masum Ibn Musa · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "0bf9cdb0ef1ad0dd00b513dba5d31ded27e16ff46001b444012491ca196a68cb",
+    "distractors": [
+      "India",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-bangladesh-0bf9cdb0ef1a.jpg",
+    "neutralAlt": "White water pours between layers of flat rock."
+  },
+  {
+    "country": "Nepal",
+    "place": "Shey Phoksundo",
+    "title": "Shey-Phoksundo Lake in Dolpa",
+    "photographer": "Sunuwargr",
+    "filename": "country-classroom-nepal-c37efc0b7ac5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shey-Phoksundo_Lake_in_Dolpa.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A brilliant blue-green lake lies between steep mountains. Nepal.",
+    "clue": "This is Phoksundo Lake in the Dolpo region.",
+    "hard": true,
+    "credit": "Shey-Phoksundo Lake in Dolpa · Sunuwargr · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "c37efc0b7ac5c4a7c0b7a677e27aaa80c826a76ebbf1d60d7a856bc4d59d2b9c",
+    "distractors": [
+      "India",
+      "Pakistan"
+    ],
+    "image": "art/country-classroom-nepal-c37efc0b7ac5.jpg",
+    "neutralAlt": "A brilliant blue-green lake lies between steep mountains."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Shwe In Bin Monastery Mandalay",
+    "title": "Mandalay-Shwe Inn Bin-10-gje",
+    "photographer": "Gerd Eichmann",
+    "filename": "country-classroom-myanmar-55dd8c194818.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandalay-Shwe_Inn_Bin-10-gje.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Carved wooden roofs rise above a stone stairway. Myanmar.",
+    "clue": "This is Shwe In Bin Monastery in Mandalay.",
+    "hard": true,
+    "credit": "Mandalay-Shwe Inn Bin-10-gje · Gerd Eichmann · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "55dd8c194818b9482557b33860dc1989caa5cf465c9a5b86797b8dcb5369d689",
+    "distractors": [
+      "Cambodia",
+      "Vietnam"
+    ],
+    "image": "art/country-classroom-myanmar-55dd8c194818.jpg",
+    "neutralAlt": "Carved wooden roofs rise above a stone stairway."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Colombo Fort Railway Station",
+    "title": "Colombo Fort Railway Station 4",
+    "photographer": "Gobbler",
+    "filename": "country-classroom-sri-lanka-118d621eb0b7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colombo_Fort_Railway_Station_4.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "People and small vehicles pass a white station entrance. Sri Lanka.",
+    "clue": "This is Fort Railway Station in Colombo.",
+    "hard": true,
+    "credit": "Colombo Fort Railway Station 4 · Gobbler · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "118d621eb0b7c715262883e180fe1c75baa72e903442c2edec41217aab292072",
+    "distractors": [
+      "Bangladesh",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-sri-lanka-118d621eb0b7.jpg",
+    "neutralAlt": "People and small vehicles pass a white station entrance."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Phu Quoc fishing boats",
+    "title": "An Thoi fishing harbour Sunset Town Sun World Phu Quoc Vietnam",
+    "photographer": "Vivu Vietnam",
+    "filename": "country-classroom-vietnam-0045bbad7f53.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:An_Thoi_fishing_harbour_Sunset_Town_Sun_World_Phu_Quoc_Vietnam.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Dozens of boats float in a blue harbor below a hillside town. Vietnam.",
+    "clue": "This is An Thới fishing harbor on Phú Quốc island.",
+    "hard": true,
+    "credit": "An Thoi fishing harbour Sunset Town Sun World Phu Quoc Vietnam · Vivu Vietnam · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      674
+    ],
+    "sha256": "0045bbad7f53cf7580b06e304dbd14a0f10e8f1c3856f0af58b348008cadb9a2",
+    "distractors": [
+      "Laos",
+      "Cambodia"
+    ],
+    "image": "art/country-classroom-vietnam-0045bbad7f53.jpg",
+    "neutralAlt": "Dozens of boats float in a blue harbor below a hillside town."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Nijhum Dwip",
+    "title": "Building a fishing boat at Nijhum Dwip, Hatiya, Noakhali, Bangladesh.(1)",
+    "photographer": "Salim Khandoker",
+    "filename": "country-classroom-bangladesh-a88a48271571.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Building_a_fishing_boat_at_Nijhum_Dwip,_Hatiya,_Noakhali,_Bangladesh.(1).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "An unfinished wooden boat rests on supports in an open field. Bangladesh.",
+    "clue": "This fishing boat was photographed under construction on Nijhum Dwip.",
+    "hard": true,
+    "credit": "Building a fishing boat at Nijhum Dwip, Hatiya, Noakhali, Bangladesh.(1) · Salim Khandoker · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "a88a48271571aad25dbaa9537f3ac2203403eeb2e084b49a82fcc4d866dca6f0",
+    "distractors": [
+      "Pakistan",
+      "Nepal"
+    ],
+    "image": "art/country-classroom-bangladesh-a88a48271571.jpg",
+    "neutralAlt": "An unfinished wooden boat rests on supports in an open field."
+  },
+  {
+    "country": "Nepal",
+    "place": "Tansen Palpa",
+    "title": "Tansen, Palpa, Nepal",
+    "photographer": "Vyacheslav Argenberg",
+    "filename": "country-classroom-nepal-1cc0f572afe9.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tansen,_Palpa,_Nepal.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Buildings fill a hillside, with more hills in the distance. Nepal.",
+    "clue": "This is Tansen, in the Palpa District.",
+    "hard": true,
+    "credit": "Tansen, Palpa, Nepal · Vyacheslav Argenberg · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "1cc0f572afe93185c2db76758e3a94aea3338d5880be5e8591e970e54f804a14",
+    "distractors": [
+      "Pakistan",
+      "Japan"
+    ],
+    "image": "art/country-classroom-nepal-1cc0f572afe9.jpg",
+    "neutralAlt": "Buildings fill a hillside, with more hills in the distance."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Yangon Circular Railway",
+    "title": "Women with vegetables on a train on the Yangon Circular Railway, 20160814 104438",
+    "photographer": "Jakub Hałun",
+    "filename": "country-classroom-myanmar-cc779756b066.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Women_with_vegetables_on_a_train_on_the_Yangon_Circular_Railway,_20160814_104438.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Vendors with vegetables sit beside the windows inside a train. Myanmar.",
+    "clue": "This is the Yangon Circular Railway.",
+    "hard": true,
+    "credit": "Women with vegetables on a train on the Yangon Circular Railway, 20160814 104438 · Jakub Hałun · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "cc779756b066115cd21cc88e63ad7bdc08f9163449c977d407dd39f62d15a9c0",
+    "distractors": [
+      "Vietnam",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-myanmar-cc779756b066.jpg",
+    "neutralAlt": "Vendors with vegetables sit beside the windows inside a train."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Batticaloa Lagoon",
+    "title": "Batticaloa view",
+    "photographer": "Anton Croos",
+    "filename": "country-classroom-sri-lanka-7b17ffb9e3e6.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Batticaloa_view.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Clouds stretch above a broad waterway and a low wooded shore. Sri Lanka.",
+    "clue": "This is a view of Batticaloa Lagoon on Sri Lanka’s eastern coast.",
+    "hard": true,
+    "credit": "Batticaloa view · Anton Croos · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "7b17ffb9e3e679f9bd12d3f858cd600dec3d3c43e76582a66aaaebba264c03f0",
+    "distractors": [
+      "Myanmar",
+      "Indonesia"
+    ],
+    "image": "art/country-classroom-sri-lanka-7b17ffb9e3e6.jpg",
+    "neutralAlt": "Clouds stretch above a broad waterway and a low wooded shore."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Quy Nhon beach",
+    "title": "Ky Co beach, Quy Nhon city, Binh Dinh province, Vietnam",
+    "photographer": "Lê Hồ Bắc",
+    "filename": "country-classroom-vietnam-c9d9f3e8833d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ky_Co_beach,_Quy_Nhon_city,_Binh_Dinh_province,_Vietnam.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A pale crescent of sand sits below steep coastal slopes. Vietnam.",
+    "clue": "This is Kỳ Co Beach near Quy Nhơn.",
+    "hard": true,
+    "credit": "Ky Co beach, Quy Nhon city, Binh Dinh province, Vietnam · Lê Hồ Bắc · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "c9d9f3e8833da126f1a055e8e4f1f404a9c3c8d6dea6863689fe4b732c46853c",
+    "distractors": [
+      "Cambodia",
+      "Myanmar"
+    ],
+    "image": "art/country-classroom-vietnam-c9d9f3e8833d.jpg",
+    "neutralAlt": "A pale crescent of sand sits below steep coastal slopes."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Sadarghat Dhaka",
+    "title": "Sadarghat Old Dhaka Bangladesh - panoramio",
+    "photographer": "Hiroki Ogawa",
+    "filename": "country-classroom-bangladesh-0ab161f2e441.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sadarghat_Old_Dhaka_Bangladesh_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "alt": "Small wooden boats share a crowded waterfront with larger ferries. Bangladesh.",
+    "clue": "This is Sadarghat on the Buriganga River in Dhaka.",
+    "hard": true,
+    "credit": "Sadarghat Old Dhaka Bangladesh - panoramio · Hiroki Ogawa · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "0ab161f2e4416c9f8e15c6caf06f2b5df359f4555b5eef506f9d3d561643669b",
+    "distractors": [
+      "Nepal",
+      "Sri Lanka"
+    ],
+    "image": "art/country-classroom-bangladesh-0ab161f2e441.jpg",
+    "neutralAlt": "Small wooden boats share a crowded waterfront with larger ferries."
+  },
+  {
+    "country": "Nepal",
+    "place": "Tsum Valley",
+    "title": "Tsum Valley",
+    "photographer": "Tsephu",
+    "filename": "country-classroom-nepal-2f0f90ba6f35.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsum_Valley.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "A stream curls along a green valley between steep slopes. Nepal.",
+    "clue": "This is the Tsum Valley, in the Gorkha District.",
+    "hard": true,
+    "credit": "Tsum Valley · Tsephu · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "2f0f90ba6f35f7861de67d151e35c871eea9bc0a7e705f37a5673ef6d2248547",
+    "distractors": [
+      "Japan",
+      "Bhutan"
+    ],
+    "image": "art/country-classroom-nepal-2f0f90ba6f35.jpg",
+    "neutralAlt": "A stream curls along a green valley between steep slopes."
+  },
+  {
+    "country": "Myanmar",
+    "place": "Yangon downtown street photograph",
+    "title": "Downtown Yangon 06",
+    "photographer": "Go-Myanmar",
+    "filename": "country-classroom-myanmar-0d77d0504e6b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Yangon_06.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Older buildings with balconies line a narrow city street. Myanmar.",
+    "clue": "This street is in downtown Yangon.",
+    "hard": true,
+    "credit": "Downtown Yangon 06 · Go-Myanmar · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      676
+    ],
+    "sha256": "0d77d0504e6b933511983283ed47dfa1d005a5fe8cc78b3a64fbe843b53a51fe",
+    "distractors": [
+      "Sri Lanka",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-myanmar-0d77d0504e6b.jpg",
+    "neutralAlt": "Older buildings with balconies line a narrow city street."
+  },
+  {
+    "country": "Sri Lanka",
+    "place": "Udawalawe elephants",
+    "title": "Udawalawe Elephant Transit Home 2017-10-27 (37)",
+    "photographer": "Z thomas",
+    "filename": "country-classroom-sri-lanka-c5be9be9e0a6.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Udawalawe_Elephant_Transit_Home_2017-10-27_(37).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "A group of young elephants stands close together. Sri Lanka.",
+    "clue": "These elephants were photographed at the Elephant Transit Home in Udawalawe.",
+    "hard": true,
+    "credit": "Udawalawe Elephant Transit Home 2017-10-27 (37) · Z thomas · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "c5be9be9e0a6ccea7f9166e59a975cb15e8f4db70b26e9373885727c4313e0be",
+    "distractors": [
+      "Indonesia",
+      "India"
+    ],
+    "image": "art/country-classroom-sri-lanka-c5be9be9e0a6.jpg",
+    "neutralAlt": "A group of young elephants stands close together."
+  },
+  {
+    "country": "Vietnam",
+    "place": "Vietnam Datanla waterfall",
+    "title": "Datanla Waterfall 1",
+    "photographer": "Du Tran",
+    "filename": "country-classroom-vietnam-fed499ec8c63.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Datanla_Waterfall_1.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "White water splits into several streams as it flows over dark rock. Vietnam.",
+    "clue": "This is Datanla Waterfall near Đà Lạt.",
+    "hard": true,
+    "credit": "Datanla Waterfall 1 · Du Tran · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      876
+    ],
+    "sha256": "fed499ec8c6357505b0875bc30e066adc6c87daecab5807ea6a7ce66d4267d56",
+    "distractors": [
+      "Myanmar",
+      "Thailand"
+    ],
+    "image": "art/country-classroom-vietnam-fed499ec8c63.jpg",
+    "neutralAlt": "White water splits into several streams as it flows over dark rock."
+  },
+  {
+    "country": "Bangladesh",
+    "place": "Tanguar Haor",
+    "title": "Tanguar Haor- Sylhet, Bangladesh",
+    "photographer": "Nahida169",
+    "filename": "country-classroom-bangladesh-53f2cd7650b4.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tanguar_Haor-_Sylhet,_Bangladesh.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "A colorful evening sky reflects across a wide stretch of water. Bangladesh.",
+    "clue": "This is Tanguar Haor, a wetland in northeastern Bangladesh.",
+    "hard": true,
+    "credit": "Tanguar Haor- Sylhet, Bangladesh · Nahida169 · Wikimedia Commons · Resized",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "53f2cd7650b45c7bdf6ea7d7c1933b33e750ebcbc05e3e7093c3dd4d2ff7ef90",
+    "distractors": [
+      "Sri Lanka",
+      "India"
+    ],
+    "image": "art/country-classroom-bangladesh-53f2cd7650b4.jpg",
+    "neutralAlt": "A colorful evening sky reflects across a wide stretch of water."
   }
 ]
