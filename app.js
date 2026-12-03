@@ -3,7 +3,7 @@ const $=x=>document.getElementById(x);
 const stage=document.querySelector('.stage'), level=$('level'), art=$('art'), answerArea=$('answers');
 const reveal=$('advance'), hide=$('hide'), credits=$('credits'), full=$('full'), dialog=$('credit-dialog');
 const letters=['A','B','C'];
-const mode=$('mode'), cover=$('picture-cover'), description=$('description');
+const mode=$('mode'), cover=$('picture-cover'), description=$('description'), guessLevel=$('guess-level'), guessLevelLabel=$('guess-level-label');
 const guessPrompts={
  'art/11140.jpg':'Children are holding hands in a field. A little red schoolhouse is nearby.',
  'art/436524.jpg':'Yellow sunflowers lie flat on a blue surface.',
@@ -28,10 +28,12 @@ const guessPrompts={
 };
 const countryCards=window.COUNTRY_CARDS||[];
 const sourceDecks={...window.CARDS,Guess:[...window.CARDS.Basic.filter(c=>Object.hasOwn(guessPrompts,c.image)),...(window.GUESS_CARDS||[])]};
+const challengeDecks=window.GUESS_CHALLENGES||{};
+for(const name of ['Intermediate','Advanced'])if(challengeDecks[name]?.length)sourceDecks['Guess '+name]=challengeDecks[name];
 if(countryCards.length)sourceDecks.Country=countryCards;
 const isGuess=()=>mode.value==='guess';
 const isCountry=()=>mode.value==='country'&&countryCards.length>0;
-const deckName=()=>isGuess()?'Guess':isCountry()?'Country':level.value;
+const deckName=()=>isGuess()?(guessLevel.value!=='Basic'&&sourceDecks['Guess '+guessLevel.value]?'Guess '+guessLevel.value:'Guess'):isCountry()?'Country':level.value;
 
 const shuffleKey='read-the-picture:last-openings:v1';
 function shuffle(cards,avoid){
@@ -68,6 +70,7 @@ function render(){
   const guessing=isGuess(), country=isCountry();
   stage.dataset.mode=guessing?'guess':country?'country':'match';
   level.hidden=guessing||country;
+  guessLevel.hidden=guessLevelLabel.hidden=!guessing;
   const coverPicture=guessing&&!shown;
   art.hidden=coverPicture;cover.hidden=!coverPicture;
   answerArea.hidden=guessing;description.hidden=!guessing;
@@ -137,6 +140,7 @@ hide.addEventListener('click',()=>{resetGuess();reveal.focus()});
 function switchDeck(){index=position[deckName()];resetGuess()}
 mode.addEventListener('change',switchDeck);
 level.addEventListener('change',switchDeck);
+guessLevel.addEventListener('change',switchDeck);
 full.addEventListener('click',async()=>{
  try{
   if(document.fullscreenElement)await document.exitFullscreen();
