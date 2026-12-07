@@ -1,5 +1,7 @@
 # Read the Picture
 
+A Back Pocket English classroom app.
+
 A five-minute classroom reading game. Choose Basic, Intermediate, Advanced or Poetry. Each level has 50 different artworks and matching rounds (200 total). Each level shuffles when you open or reload the game, and no picture repeats until you finish that level. Switching levels keeps your place. **Play again** starts a newly shuffled deck. Let the class call out A, B or C and explain the visual clue, then click their choice or press A, B or C. A wrong guess gets a red × and stays readable while the class tries again. A correct guess shows the clue; **Reveal answer** does the same if you want to skip the guessing. **Next picture** proceeds; **Hide answer** resets guesses on the same picture. Use **Full screen** on desktop, or the browser's full-screen control. Arrow Right advances after a reveal.
 
 ## Guess Mode
