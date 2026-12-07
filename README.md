@@ -1,6 +1,6 @@
 # Read the Picture
 
-A five-minute classroom reading game. Choose Basic, Intermediate, Advanced or Poetry. Each level has 50 different artworks and matching rounds (200 total). Each level shuffles when you open or reload the game, and no picture repeats until you finish that level. Switching levels keeps your place. **Play again** starts a newly shuffled deck. Let the class call out A, B or C and explain the visual clue, then click their choice or press A, B or C. A wrong guess gets a red × and stays readable while the class tries again. A correct guess shows the clue; **Reveal answer** does the same if you want to skip the guessing. **Next picture** proceeds; **Hide answer** resets guesses on the same picture. Use **Full screen** on desktop, or the browser's full-screen control. Arrow Right advances after a reveal.
+A five-minute classroom reading game. Choose Basic, Intermediate, Advanced or Poetry. Each level has 50 different artworks and matching rounds (200 total). Every opening shuffles the pictures you have not shown yet. Progress is kept on the same browser for each level and mode, so a new class does not see the previous class’s pictures again before that deck has run through. The shared recent-picture list also delays repeats across modes when alternatives exist. Switching levels keeps your place in the current tab. **Play again** starts a newly shuffled cycle. An unrevealed Guess picture does not count as shown. Private browsing, clearing site data, a different device, and the standalone and hub sites each have separate histories. Let the class call out A, B or C and explain the visual clue, then click their choice or press A, B or C. A wrong guess gets a red × and stays readable while the class tries again. A correct guess shows the clue; **Reveal answer** does the same if you want to skip the guessing. **Next picture** proceeds; **Hide answer** resets guesses on the same picture. Use **Full screen** on desktop, or the browser's full-screen control. Arrow Right advances after a reveal.
 
 ## Guess Mode
 Select **Guess Mode** next to the level picker. Read the single description while the artwork is hidden, and have the class describe what they imagine. **Reveal picture** lets everyone compare their ideas with the painting. Use **Difficulty** in the bottom controls. Basic has 220 straightforward scenes with direct descriptions. Intermediate has 24 paintings with clues based on actions and relationships. Advanced has 24 paintings with clues about mood, situation and context rather than a list of visible objects. Each difficulty shuffles separately and keeps its place when you switch.
@@ -37,6 +37,6 @@ checks image decoding and inside-frame boundaries, and exercises the tiger
 round's keyboard, reveal, checked detail and reset. Run with TEST_OFFLINE=1 to
 also verify the cached app after network disconnection.
 
-Run the release check locally with Node.js:
+Run the release checks locally with Node.js:
 
-`npm install --no-save --no-package-lock playwright` then `npx playwright install chromium` and `TEST_OFFLINE=1 node tests/read-the-picture-projector.cjs`.
+`node tests/read-the-picture-shuffle.cjs` for shuffle behavior. For browser layout checks, run `npm install --no-save --no-package-lock playwright`, `npx playwright install chromium`, then `TEST_OFFLINE=1 node tests/read-the-picture-projector.cjs`.

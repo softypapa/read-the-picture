@@ -77,35 +77,18 @@ const isGuess=()=>mode.value==='guess';
 const isCountry=()=>mode.value==='country'&&countryCards.length>0;
 const deckName=()=>isGuess()?(guessLevel.value!=='Basic'&&sourceDecks['Guess '+guessLevel.value]?'Guess '+guessLevel.value:'Guess'):isCountry()?'Country':level.value;
 
-const shuffleKey='read-the-picture:last-openings:v1';
-function shuffle(cards,avoid){
-  const deck=cards.slice();
-  for(let i=deck.length-1;i>0;i--){
-    const j=Math.floor(Math.random()*(i+1));
-    [deck[i],deck[j]]=[deck[j],deck[i]];
-  }
-  // If possible, rule out starting with the same picture two sessions in a row.
-  if(deck.length>1&&deck[0]===avoid){
-    const j=1+Math.floor(Math.random()*(deck.length-1));
-    [deck[0],deck[j]]=[deck[j],deck[0]];
-  }
-  return deck;
+let store;
+try{store=window.localStorage}catch{}
+const deckHistory=window.PictureShuffle.history(store);
+const decks={},position={},cycles={};
+function prepareDeck(name){
+  const next=deckHistory.prepare(name,sourceDecks[name]);
+  decks[name]=next.deck;position[name]=next.index;cycles[name]=next.cycle;
 }
-function openDecks(){
-  let previous={};
-  try{previous=JSON.parse(window.localStorage.getItem(shuffleKey))||{}}catch{}
-  const openings={},decks={};
-  for(const [name,cards] of Object.entries(sourceDecks)){
-    decks[name]=shuffle(cards,cards[previous[name]]);
-    openings[name]=cards.indexOf(decks[name][0]);
-  }
-  try{window.localStorage.setItem(shuffleKey,JSON.stringify(openings))}catch{}
-  return decks;
-}
-const decks=openDecks();
-const position=Object.fromEntries(Object.keys(decks).map(name=>[name,0]));
-let index=0, shown=false, current=null;
+for(const name of Object.keys(sourceDecks))prepareDeck(name);
+let index=position[deckName()], shown=false, current=null;
 const ruledOut=new Set();
+let renderedChoice=null, renderedChoiceDeck=null;
 function render(){
   const name=deckName(), deck=decks[name];
   current=deck[index];stage.dataset.level=name;$('round').textContent=(index+1)+' of '+deck.length;
@@ -115,6 +98,7 @@ function render(){
   guessLevel.hidden=guessLevelLabel.hidden=!guessing;
   const coverPicture=guessing&&!shown;
   art.hidden=coverPicture;cover.hidden=!coverPicture;
+  if(!coverPicture)deckHistory.show(name,current,cycles[name]);
   answerArea.hidden=guessing;description.hidden=!guessing;
   $('clue').hidden=guessing||!shown;
   viewArt.hidden=coverPicture;viewDetail.hidden=!shown||!reviewedDetails.has(current.image);
@@ -140,9 +124,9 @@ function render(){
   $('clue-text').textContent=shown?current.clue:'';
   if(art.getAttribute('src')!==current.image)art.setAttribute('src',current.image);
   art.alt=shown?current.alt:country?current.neutralAlt:'Artwork for this round. The visual clues are described after the answer is revealed.';
-  const needsChoices=choices.dataset.round!==name+':'+index;
+  const needsChoices=renderedChoice!==current||renderedChoiceDeck!==name;
   if(needsChoices){
-    choices.dataset.round=name+':'+index;
+    renderedChoice=current;renderedChoiceDeck=name;
     choices.replaceChildren(...current.options.map((option,i)=>{
       const b=document.createElement('button');b.type='button';b.className='answer';
       const marker=document.createElement('span');marker.className='letter';marker.textContent=letters[i];
@@ -177,10 +161,13 @@ function show(){const moveFocus=choices.contains(document.activeElement);shown=t
 function resetGuess(){shown=false;ruledOut.clear();$('guess-status').textContent='';render()}
 function next(){
   const name=deckName();
-  if(index+1===decks[name].length){
-    decks[name]=shuffle(sourceDecks[name],current);
-    index=0;
-  }else index++;
+  if(isGuess()&&!shown&&index+1<decks[name].length){
+    // Hidden pictures have not been seen; just skip forward in this tab.
+    index++;
+  }else{
+    prepareDeck(name);
+    index=position[name];
+  }
   position[name]=index;resetGuess();
 }
 reveal.addEventListener('click',()=>shown?next():show());
