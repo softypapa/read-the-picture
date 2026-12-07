@@ -9,21 +9,37 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-192.png">
 <link rel="icon" href="./icon-192.png">
-<link rel="stylesheet" href="./style.css?v=5">
+<link rel="stylesheet" href="./style.css?v=10">
+
 </head>
 <body><main class="stage">
 <h1 id="prompt" aria-live="polite">Which sentence matches?</h1>
 <div class="board">
 <figure id="picture-frame"><img id="art" alt="" width="1200" height="743"><span id="picture-cover" hidden role="img" aria-label="Picture hidden"></span></figure>
-<div id="answers" class="answers" aria-label="Answer choices"></div>
+<div id="answers" class="answers" aria-label="Answer choices"><div id="choices" class="choices"></div><div id="clue" class="clue" hidden><h2>Look for this clue</h2><p id="clue-text"></p></div></div>
 <p id="description" class="description" hidden></p>
 </div>
 <span id="guess-status" class="sr" role="status"></span>
 <div class="controls" aria-label="Teacher controls">
 <div class="levels"><label for="mode" class="sr">Game mode</label><select id="mode"><option value="match">Match</option><option value="guess">Guess Mode</option><option value="country">Country Mode</option></select><label for="level" class="sr">Level</label><select id="level"><option>Basic</option><option>Intermediate</option><option>Advanced</option><option>Poetry</option></select><label for="guess-level" id="guess-level-label" hidden>Difficulty</label><select id="guess-level" hidden><option>Basic</option><option>Intermediate</option><option>Advanced</option></select><span id="round"></span></div>
-<div class="actions"><button type="button" id="credits" hidden>Art credit</button><button type="button" id="full">Full screen</button><button type="button" id="hide" hidden>Hide answer</button><button type="button" id="advance" class="primary">Reveal answer</button></div>
+<div class="actions">
+<details class="tools" id="teacher-tools"><summary aria-label="Teacher tools" title="Teacher tools">⋯</summary>
+<div class="tools-panel">
+<button type="button" id="wide" aria-pressed="false">Wider answers</button>
+<button type="button" id="view-art" hidden>Enlarge picture</button>
+<button type="button" id="view-detail" hidden>Show checked detail</button>
+<button type="button" id="skip">Skip this picture</button>
+<button type="button" id="hide" hidden>Hide answer</button>
+<button type="button" id="credits" hidden>Art credit</button>
+<a class="bp-home-small" href="https://kotoba-back-pocket.softypapa.chatgpt.site/">Back Pocket English</a>
+</div></details>
+<a class="bp-home" href="https://kotoba-back-pocket.softypapa.chatgpt.site/">‹ Back Pocket English</a>
+<button type="button" id="full">Full screen</button>
+<button type="button" id="advance" class="primary">Reveal answer</button>
+</div>
 </div></main>
 <dialog id="credit-dialog" aria-labelledby="credit-heading"><h2 id="credit-heading">Art credit</h2><p id="credit-text"></p><p><a id="credit-link" href="#" target="_blank" rel="noopener">View museum record</a> <a id="credit-license" href="#" target="_blank" rel="noopener" hidden>License</a></p><form method="dialog"><button class="primary">Close</button></form></dialog>
+<dialog id="picture-dialog" aria-labelledby="picture-heading"><div class="picture-toolbar"><h2 id="picture-heading">Whole picture</h2><form method="dialog"><button class="primary">Back to round</button></form></div><div class="picture-view"><img id="large-art" alt=""></div></dialog>
 <noscript>Turn on JavaScript to play Read the Picture.</noscript>
-<script src="./cards.js?v=3"></script><script src="./country-cards.js?v=8"></script><script src="./guess-cards.js?v=7"></script><script src="./guess-challenges.js?v=9"></script><script src="./app.js?v=9"></script>
+<script src="./cards.js?v=3"></script><script src="./country-cards.js?v=8"></script><script src="./guess-cards.js?v=7"></script><script src="./guess-challenges.js?v=9"></script><script src="./app.js?v=10"></script>
 </body></html>

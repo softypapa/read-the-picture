@@ -1,8 +1,50 @@
 'use strict';
 const $=x=>document.getElementById(x);
-const stage=document.querySelector('.stage'), level=$('level'), art=$('art'), answerArea=$('answers');
+const stage=document.querySelector('.stage'), level=$('level'), art=$('art'), answerArea=$('answers'), choices=$('choices');
 const reveal=$('advance'), hide=$('hide'), credits=$('credits'), full=$('full'), dialog=$('credit-dialog');
+const pictureDialog=$('picture-dialog'), largeArt=$('large-art'), tools=$('teacher-tools');
+const wide=$('wide'), viewArt=$('view-art'), viewDetail=$('view-detail');
+const reviewedDetails=new Set(['art/800162439.jpg']);
 const letters=['A','B','C'];
+const wideKey='read-the-picture:wider-answers:v1';
+try{stage.dataset.wide=String(localStorage.getItem(wideKey)==='true')}catch{}
+const compact=matchMedia('(min-width:760px) and (min-aspect-ratio:6/5)');
+let pendingFit=0;
+function fitChoices(){
+ cancelAnimationFrame(pendingFit);
+ pendingFit=requestAnimationFrame(()=>{
+  delete stage.dataset.autowide;delete stage.dataset.dense;delete stage.dataset.long;
+  if(!compact.matches||stage.dataset.mode==='guess')return;
+  const overflows=()=>Array.from(choices.children).some(card=>{
+   if(card.hidden)return false;
+   const body=card.querySelector('.words'), style=getComputedStyle(card);
+   return body.scrollHeight > card.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom)+2;
+  });
+  if(overflows()&&stage.dataset.wide!=='true')stage.dataset.autowide='true';
+  if(overflows())stage.dataset.dense='true';
+  if(overflows())stage.dataset.long='true';
+ });
+}
+window.addEventListener('resize',fitChoices);
+wide.addEventListener('click',()=>{
+ const next=stage.dataset.wide!=='true';
+ stage.dataset.wide=String(next);wide.setAttribute('aria-pressed',String(next));
+ try{localStorage.setItem(wideKey,String(next))}catch{}
+ tools.open=false;tools.querySelector('summary').focus();fitChoices();
+});
+wide.setAttribute('aria-pressed',String(stage.dataset.wide==='true'));
+function openPicture(detail){
+ if(!current||art.hidden)return;
+ const heading=$('picture-heading');
+ heading.textContent=detail?'Checked detail':'Whole picture';
+ pictureDialog.dataset.tigerDetail=String(detail);
+ largeArt.src=current.image;largeArt.alt=art.alt;
+ tools.open=false;pictureDialog.showModal();
+}
+viewArt.addEventListener('click',()=>openPicture(false));
+viewDetail.addEventListener('click',()=>openPicture(true));
+pictureDialog.addEventListener('close',()=>{largeArt.removeAttribute('src');tools.querySelector('summary').focus()});
+document.addEventListener('click',e=>{if(tools.open&&!tools.contains(e.target))tools.open=false;});
 const mode=$('mode'), cover=$('picture-cover'), description=$('description'), guessLevel=$('guess-level'), guessLevelLabel=$('guess-level-label');
 const guessPrompts={
  'art/11140.jpg':'Children are holding hands in a field. A little red schoolhouse is nearby.',
@@ -68,12 +110,15 @@ function render(){
   const name=deckName(), deck=decks[name];
   current=deck[index];stage.dataset.level=name;$('round').textContent=(index+1)+' of '+deck.length;
   const guessing=isGuess(), country=isCountry();
-  stage.dataset.mode=guessing?'guess':country?'country':'match';
+  stage.dataset.mode=guessing?'guess':country?'country':'match';stage.dataset.revealed=String(shown);
   level.hidden=guessing||country;
   guessLevel.hidden=guessLevelLabel.hidden=!guessing;
   const coverPicture=guessing&&!shown;
   art.hidden=coverPicture;cover.hidden=!coverPicture;
   answerArea.hidden=guessing;description.hidden=!guessing;
+  $('clue').hidden=guessing||!shown;
+  viewArt.hidden=coverPicture;viewDetail.hidden=!shown||!reviewedDetails.has(current.image);
+  wide.hidden=guessing;
   // A fresh picture always starts blacked out, with no caption or alt-text leak.
   if(coverPicture){
     art.alt='';art.removeAttribute('src');
@@ -85,19 +130,20 @@ function render(){
     hide.hidden=!shown;hide.textContent='Hide picture';credits.hidden=!shown;credits.textContent='Art credit';
     reveal.textContent=shown?(index===deck.length-1?'Play again':'Next picture'):'Reveal picture';
     if(!shown){const preload=new Image();preload.src=current.image}
-    return;
+    fitChoices();return;
   }
   hide.textContent='Hide answer';
   credits.textContent=country?'Photo credit':'Art credit';
   const good=letters[current.correct];
-  const prompt=$('prompt'), heading=country?(shown?current.options[current.correct]+'. '+current.clue:'Which country is this?'):shown?good+' is correct. '+current.clue:(name==='Poetry'?'Which poem matches?':name==='Basic'?'Which sentence matches?':'Which description matches?');
+  const prompt=$('prompt'), heading=country?(shown?'Country revealed':'Which country is this?'):shown?good+' is correct.':(name==='Poetry'?'Which poem matches?':name==='Basic'?'Which sentence matches?':'Which description matches?');
   if(prompt.textContent!==heading)prompt.textContent=heading;
+  $('clue-text').textContent=shown?current.clue:'';
   if(art.getAttribute('src')!==current.image)art.setAttribute('src',current.image);
   art.alt=shown?current.alt:country?current.neutralAlt:'Artwork for this round. The visual clues are described after the answer is revealed.';
-  const needsChoices=answerArea.dataset.round!==name+':'+index;
+  const needsChoices=choices.dataset.round!==name+':'+index;
   if(needsChoices){
-    answerArea.dataset.round=name+':'+index;
-    answerArea.replaceChildren(...current.options.map((option,i)=>{
+    choices.dataset.round=name+':'+index;
+    choices.replaceChildren(...current.options.map((option,i)=>{
       const b=document.createElement('button');b.type='button';b.className='answer';
       const marker=document.createElement('span');marker.className='letter';marker.textContent=letters[i];
       const mark=document.createElement('span');mark.className='mark';mark.setAttribute('aria-hidden','true');
@@ -106,10 +152,11 @@ function render(){
       b.append(badge,words);b.addEventListener('click',()=>guess(i));return b;
     }));
   }
-  [...answerArea.children].forEach((b,i)=>{
+  [...choices.children].forEach((b,i)=>{
     const wrong=ruledOut.has(i), right=shown&&i===current.correct;
     b.dataset.wrong=String(wrong);
     b.dataset.correct=String(right);
+    b.hidden=shown&&!right;
     b.querySelector('.mark').textContent=wrong?'×':right?'✓':'';
     b.setAttribute('aria-label',letters[i]+'. '+current.options[i]+(wrong?' Ruled out.':right?' Correct.':''));
     b.setAttribute('aria-disabled',String(shown||wrong));
@@ -117,6 +164,7 @@ function render(){
   hide.hidden=!shown;credits.hidden=!shown;
   reveal.textContent=shown?(index===deck.length-1?'Play again':'Next picture'):'Reveal answer';
   if(index+1<deck.length){const preload=new Image();preload.src=deck[index+1].image}
+  fitChoices();
 }
 function guess(i){
   if(shown||ruledOut.has(i))return;
@@ -125,7 +173,7 @@ function guess(i){
   const left=letters.length-ruledOut.size;
   $('guess-status').textContent=letters[i]+' ruled out. '+left+(left===1?' choice left.':' choices left.');
 }
-function show(){shown=true;$('guess-status').textContent='';render()}
+function show(){const moveFocus=choices.contains(document.activeElement);shown=true;$('guess-status').textContent='';render();if(moveFocus)reveal.focus()}
 function resetGuess(){shown=false;ruledOut.clear();$('guess-status').textContent='';render()}
 function next(){
   const name=deckName();
@@ -136,8 +184,9 @@ function next(){
   position[name]=index;resetGuess();
 }
 reveal.addEventListener('click',()=>shown?next():show());
-hide.addEventListener('click',()=>{resetGuess();reveal.focus()});
-function switchDeck(){index=position[deckName()];resetGuess()}
+$('skip').addEventListener('click',()=>{tools.open=false;next();reveal.focus()});
+hide.addEventListener('click',()=>{tools.open=false;resetGuess();reveal.focus()});
+function switchDeck(){tools.open=false;index=position[deckName()];resetGuess()}
 mode.addEventListener('change',switchDeck);
 level.addEventListener('change',switchDeck);
 guessLevel.addEventListener('change',switchDeck);
@@ -161,10 +210,10 @@ credits.addEventListener('click',()=>{
  const licenseLink=$('credit-license');licenseLink.hidden=!current.licenseUrl;
  if(current.licenseUrl)licenseLink.href=current.licenseUrl;
  else licenseLink.removeAttribute('href');
- dialog.showModal();
+ tools.open=false;dialog.showModal();
 });
 document.addEventListener('keydown',e=>{
- if(dialog.open||e.altKey||e.ctrlKey||e.metaKey||e.repeat||/^(SELECT|INPUT|TEXTAREA)$/.test(e.target.tagName))return;
+ if(dialog.open||pictureDialog.open||e.altKey||e.ctrlKey||e.metaKey||e.repeat||/^(SELECT|INPUT|TEXTAREA)$/.test(e.target.tagName))return;
  const i=letters.indexOf(e.key.toUpperCase());
  if(i>=0&&!isGuess()&&!shown){e.preventDefault();guess(i);return}
  if(e.key==='ArrowRight'&&shown){e.preventDefault();next()}

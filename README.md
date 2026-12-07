@@ -1,7 +1,5 @@
 # Read the Picture
 
-A Back Pocket English classroom app.
-
 A five-minute classroom reading game. Choose Basic, Intermediate, Advanced or Poetry. Each level has 50 different artworks and matching rounds (200 total). Each level shuffles when you open or reload the game, and no picture repeats until you finish that level. Switching levels keeps your place. **Play again** starts a newly shuffled deck. Let the class call out A, B or C and explain the visual clue, then click their choice or press A, B or C. A wrong guess gets a red × and stays readable while the class tries again. A correct guess shows the clue; **Reveal answer** does the same if you want to skip the guessing. **Next picture** proceeds; **Hide answer** resets guesses on the same picture. Use **Full screen** on desktop, or the browser's full-screen control. Arrow Right advances after a reveal.
 
 ## Guess Mode
@@ -15,3 +13,30 @@ Open index.html from the extracted folder, or use the single-file offline editio
 
 ## GitHub Pages
 Publish the root of the main branch with GitHub Pages. All files are static and paths are relative to the repository. The public-domain source of each painting is recorded in art-catalog.json and accessible via **Art credit** after the reveal; the match descriptions and poems are original to this game. The Homer reproduction was brightened for classroom projection.
+
+
+## Teaching from a laptop / projector
+
+The wide layout places Match controls in a single bar below the picture and
+choices. Full screen is optional. All three modes fit the whole artwork inside
+a bounded frame. The picture stays in place during reveal; in Match and Country
+the correct answer and one clue replace the distractors. A/B/C and Right Arrow
+still work. Wrong choices keep their text contrast and get a visible ×.
+
+The **⋯** teacher menu includes a remembered **Wider answers** setting,
+**Enlarge picture**, **Skip this picture** and, after reveal, reset and credits.
+The verified child-and-tiger round also has **Show checked detail** after reveal.
+There is no automatic crop, and no card is removed by default. Classroom check:
+from the back row, verify the key clue on the smallest screen you teach on. If
+it is too small, use checked detail if available or skip it. Fitting the image
+mathematically cannot certify real-world clue legibility.
+
+Before publishing, run the Chromium release check (see the repository's tests).
+It plays every deck at four laptop/projector viewport sizes and one phone size,
+checks image decoding and inside-frame boundaries, and exercises the tiger
+round's keyboard, reveal, checked detail and reset. Run with TEST_OFFLINE=1 to
+also verify the cached app after network disconnection.
+
+Run the release check locally with Node.js:
+
+`npm install --no-save --no-package-lock playwright` then `npx playwright install chromium` and `TEST_OFFLINE=1 node tests/read-the-picture-projector.cjs`.
